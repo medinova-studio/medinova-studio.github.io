@@ -240,8 +240,8 @@
     "semantic_hash": ""
   },
   "public/robots.txt": {
-    "mtime": 1795808591.9132526,
-    "seen": 1796241753.2356234,
+    "mtime": 1796314394.9769835,
+    "seen": 1796315188.7942848,
     "ast_hash": "2f3eb077b3c22f83d0d4cbcc72cbfee9",
     "semantic_hash": ""
   },
@@ -702,9 +702,9 @@
     "semantic_hash": ""
   },
   "components/FacebookPixel.tsx": {
-    "mtime": 1787243851.6133244,
-    "seen": 1791234832.2580013,
-    "ast_hash": "69ae4084fb8112b8853de2cfc1114c87",
+    "mtime": 1796314038.8419657,
+    "seen": 1796314132.7637086,
+    "ast_hash": "baa1a551db7e1aadd21f859c6efc0b49",
     "semantic_hash": ""
   },
   "components/analytics/WhatsAppCta.tsx": {
@@ -714,9 +714,9 @@
     "semantic_hash": ""
   },
   "lib/analytics.ts": {
-    "mtime": 1791391382.3174727,
-    "seen": 1791393073.3783739,
-    "ast_hash": "1ac83a0011229df497629bf69831bc6a",
+    "mtime": 1796313904.8014908,
+    "seen": 1796314132.7638,
+    "ast_hash": "c56737df13baf1c275c1cbc7cfc3ca95",
     "semantic_hash": ""
   },
   "components/LanguageSuggestion.tsx": {
@@ -864,14 +864,14 @@
     "semantic_hash": ""
   },
   "components/ConsentAnalytics.tsx": {
-    "mtime": 1795372179.1620736,
-    "seen": 1795372226.3877304,
+    "mtime": 1796314321.7797887,
+    "seen": 1796314346.7795157,
     "ast_hash": "94339cee854e720adb1a5bc295a95593",
     "semantic_hash": ""
   },
   "components/CookieConsent.tsx": {
-    "mtime": 1795378137.9199314,
-    "seen": 1795378154.3543255,
+    "mtime": 1796314321.7785268,
+    "seen": 1796314346.77952,
     "ast_hash": "df67791d430764d50c697c228eafa6d2",
     "semantic_hash": ""
   },
@@ -1026,9 +1026,9 @@
     "semantic_hash": ""
   },
   "lib/products/tih-kawooo.ts": {
-    "mtime": 1796305329.6171057,
-    "seen": 1796305366.1611907,
-    "ast_hash": "dcc428af5adcc686b3dbd24355aaea48",
+    "mtime": 1796315157.4769757,
+    "seen": 1796315188.7941856,
+    "ast_hash": "2c64fba44ec4a4df45e58ecaeed7c913",
     "semantic_hash": ""
   },
   "public/images/tih-kawooo/manifest.json": {
@@ -1050,15 +1050,15 @@
     "semantic_hash": ""
   },
   "app/shop/tih-kawooo/order-form.tsx": {
-    "mtime": 1796306995.4871664,
-    "seen": 1796307156.3494437,
-    "ast_hash": "dac458fd05433b5bb7c69edad054c7d9",
+    "mtime": 1796315157.4926002,
+    "seen": 1796315188.794036,
+    "ast_hash": "4d755593c0de07ee09f00dbbdc2965a3",
     "semantic_hash": ""
   },
   "app/shop/tih-kawooo/page.tsx": {
-    "mtime": 1796301390.373782,
-    "seen": 1796301418.0820189,
-    "ast_hash": "6728277862a95b81625bbad7dd421cbb",
+    "mtime": 1796314321.5375717,
+    "seen": 1796314346.7795103,
+    "ast_hash": "072525c39a6b6beb20621915a8edbc2c",
     "semantic_hash": ""
   },
   "lib/googleSheetsOrders.ts": {
@@ -1068,9 +1068,9 @@
     "semantic_hash": ""
   },
   "lib/shopOrder.test.ts": {
-    "mtime": 1796309428.6050143,
-    "seen": 1796309481.971148,
-    "ast_hash": "f086ab18a5d394c8deff04b7148c5740",
+    "mtime": 1796315157.5385382,
+    "seen": 1796315188.7941895,
+    "ast_hash": "bd259256adca624a833bb02f08cca2f9",
     "semantic_hash": ""
   },
   "lib/shopOrder.ts": {
@@ -1146,15 +1146,27 @@
     "semantic_hash": ""
   },
   "lib/products/tih-kawooo.test.ts": {
-    "mtime": 1796303132.3536618,
-    "seen": 1796303159.4475682,
-    "ast_hash": "f128267aeb97f858662ce8ddd7074a4a",
+    "mtime": 1796315157.5082264,
+    "seen": 1796315188.7941837,
+    "ast_hash": "135ee154bb6335184a456598471886c4",
     "semantic_hash": ""
   },
   "lib/shopOrderDate.ts": {
     "mtime": 1796309428.5950146,
     "seen": 1796309481.9711518,
     "ast_hash": "281736c4441cf7e10b6248b1a3b4d4b8",
+    "semantic_hash": ""
+  },
+  "components/TihKawoooMetaPixel.tsx": {
+    "mtime": 1796314321.7149026,
+    "seen": 1796314346.7795453,
+    "ast_hash": "c5f51298abe3653930bda3269a1c6112",
+    "semantic_hash": ""
+  },
+  "lib/analytics.test.ts": {
+    "mtime": 1796315198.1391833,
+    "seen": 1796315261.4283862,
+    "ast_hash": "e6ffe53793d9985f78917ac82362202b",
     "semantic_hash": ""
   }
 }

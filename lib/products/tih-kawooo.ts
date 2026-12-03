@@ -26,9 +26,30 @@ export const TIH_KAWOOO_PRODUCT = {
   ],
   ingredients: ["Melatonin", "Magnesium", "Valerian", "L-Theanine", "Saffron"],
   offers: [
-    { id: "one-unit", quantity: 1, label: "1 وحدة", priceDh: 199 },
-    { id: "two-units", quantity: 2, label: "2 وحدات", priceDh: 349 },
-    { id: "three-units", quantity: 3, label: "3 وحدات", priceDh: 449 },
+    {
+      id: "one-unit",
+      quantity: 1,
+      label: "عرض علبة واحدة",
+      badge: null,
+      highlight: null,
+      priceDh: 199,
+    },
+    {
+      id: "two-units",
+      quantity: 2,
+      label: "2 علب",
+      badge: "الأكثر اختياراً",
+      highlight: "popular",
+      priceDh: 299,
+    },
+    {
+      id: "three-units",
+      quantity: 3,
+      label: "3 علب",
+      badge: "أفضل قيمة",
+      highlight: "best-value",
+      priceDh: 399,
+    },
   ],
   currency: {
     code: "MAD",

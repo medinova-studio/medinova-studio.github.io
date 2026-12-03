@@ -10,6 +10,7 @@ import {
   getTihKawoooOfferSavingsDh,
   TIH_KAWOOO_PRODUCT,
 } from "@/lib/products/tih-kawooo";
+import { trackLead, trackPurchase } from "@/lib/analytics";
 import styles from "./order-form.module.css";
 
 type SuccessfulOrderDetails = {
@@ -259,6 +260,18 @@ export default function OrderForm() {
     setPhoneError(null);
     setResult(null);
 
+    const orderValueDh = submittedOffer.priceDh + deliveryFeeDh;
+    const analyticsParams = {
+      content_name: TIH_KAWOOO_PRODUCT.name,
+      content_category: TIH_KAWOOO_PRODUCT.category,
+      content_ids: [TIH_KAWOOO_PRODUCT.sku],
+      content_type: "product",
+      num_items: parsedOrder.data.quantity,
+      value: orderValueDh,
+      currency: TIH_KAWOOO_PRODUCT.currency.code,
+    };
+    trackLead(analyticsParams);
+
     try {
       const response = await fetch("/api/shop/order", {
         method: "POST",
@@ -285,6 +298,14 @@ export default function OrderForm() {
         return;
       }
 
+      trackPurchase({
+        transactionId: body.orderId,
+        contentName: TIH_KAWOOO_PRODUCT.name,
+        contentId: TIH_KAWOOO_PRODUCT.sku,
+        value: orderValueDh,
+        numItems: parsedOrder.data.quantity,
+      });
+
       const cooldownUntil = Date.now() + ORDER_COOLDOWN_MS;
       cooldownUntilRef.current = cooldownUntil;
       setCooldownSecondsRemaining(
@@ -305,7 +326,7 @@ export default function OrderForm() {
           orderId: body.orderId,
           quantity: parsedOrder.data.quantity,
           offerLabel: submittedOffer.label,
-          totalDh: submittedOffer.priceDh + deliveryFeeDh,
+          totalDh: orderValueDh,
         },
       });
     } catch {
@@ -441,9 +462,18 @@ export default function OrderForm() {
             <div className={styles.packages}>
               {OFFERS.map((offer) => {
                 const savingsDh = getTihKawoooOfferSavingsDh(offer.quantity);
+                const highlightClass =
+                  offer.highlight === "popular"
+                    ? styles.packageOptionPopular
+                    : offer.highlight === "best-value"
+                      ? styles.packageOptionBestValue
+                      : "";
 
                 return (
-                  <label className={styles.packageOption} key={offer.id}>
+                  <label
+                    className={`${styles.packageOption} ${highlightClass}`}
+                    key={offer.id}
+                  >
                     <input
                       className={styles.packageRadio}
                       type="radio"
@@ -459,6 +489,11 @@ export default function OrderForm() {
                           <span className={styles.packageLabel}>
                             {offer.label}
                           </span>
+                          {offer.badge && (
+                            <span className={styles.packageBadge}>
+                              {offer.badge}
+                            </span>
+                          )}
                           {savingsDh > 0 && (
                             <span className={styles.packageSaving}>
                               {offer.quantity === 3

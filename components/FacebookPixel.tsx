@@ -1,10 +1,14 @@
 import Script from "next/script";
 
-const FB_PIXEL_ID =
+const DEFAULT_FB_PIXEL_ID =
   process.env.NEXT_PUBLIC_FB_PIXEL_ID ?? "2538688703272985";
 
-export default function FacebookPixel() {
-  if (!FB_PIXEL_ID) return null;
+export default function FacebookPixel({
+  pixelId = DEFAULT_FB_PIXEL_ID,
+}: {
+  pixelId?: string;
+}) {
+  if (!pixelId) return null;
   return (
     <>
       <Script
@@ -20,7 +24,7 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '${FB_PIXEL_ID}');
+fbq('init', '${pixelId}');
 fbq('track', 'PageView');
 `,
         }}
@@ -31,7 +35,7 @@ fbq('track', 'PageView');
           height="1"
           width="1"
           style={{ display: "none" }}
-          src={`https://www.facebook.com/tr?id=${FB_PIXEL_ID}&ev=PageView&noscript=1`}
+          src={`https://www.facebook.com/tr?id=${pixelId}&ev=PageView&noscript=1`}
           alt=""
         />
       </noscript>

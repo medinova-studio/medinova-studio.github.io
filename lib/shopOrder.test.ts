@@ -40,7 +40,7 @@ describe("Tih Kawooo orders", () => {
   });
 
   it("writes each selected offer's exact total into the order row", () => {
-    const prices = [199, 349, 449];
+    const prices = [199, 299, 399];
 
     for (const [index, quantity] of [1, 2, 3].entries()) {
       const order = shopOrderSchema.parse({

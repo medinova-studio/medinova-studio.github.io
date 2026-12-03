@@ -64,6 +64,20 @@ export function trackLeadOnce(params?: Record<string, unknown>) {
   }
 }
 
+export function trackLead(params?: Record<string, unknown>) {
+  try {
+    if (typeof window === "undefined") return;
+    if (typeof window.fbq === "function") {
+      window.fbq("track", "Lead", params ?? {});
+    }
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "generate_lead", params ?? {});
+    }
+  } catch {
+    /* analytics must never break the UI */
+  }
+}
+
 /**
  * Fires a PageView for a client-side route change.
  *
@@ -171,6 +185,46 @@ export function trackInitiateCheckout(params: {
             item_name: contentName,
             price: value,
             quantity: 1,
+          },
+        ],
+      });
+    }
+  } catch {
+    /* analytics must never break the UI */
+  }
+}
+
+export function trackPurchase(params: {
+  transactionId: string;
+  contentName: string;
+  contentId: string;
+  value: number;
+  numItems: number;
+}) {
+  const { transactionId, contentName, contentId, value, numItems } = params;
+  try {
+    if (typeof window === "undefined") return;
+    if (typeof window.fbq === "function") {
+      window.fbq("track", "Purchase", {
+        content_type: "product",
+        content_ids: [contentId],
+        content_name: contentName,
+        num_items: numItems,
+        value,
+        currency: "MAD",
+      });
+    }
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "purchase", {
+        transaction_id: transactionId,
+        currency: "MAD",
+        value,
+        items: [
+          {
+            item_id: contentId,
+            item_name: contentName,
+            price: value / numItems,
+            quantity: numItems,
           },
         ],
       });

@@ -4,8 +4,8 @@ import { getTihKawoooOfferSavingsDh } from "./tih-kawooo";
 describe("Tih Kawooo offer savings", () => {
   it.each([
     [1, 0],
-    [2, 49],
-    [3, 148],
+    [2, 99],
+    [3, 198],
   ])("returns %i-unit savings of %i DH", (quantity, expectedSavings) => {
     expect(getTihKawoooOfferSavingsDh(quantity)).toBe(expectedSavings);
   });

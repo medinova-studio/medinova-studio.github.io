@@ -5,6 +5,7 @@ import { Cormorant_Garamond, Noto_Naskh_Arabic } from "next/font/google";
 import OrderForm from "./order-form";
 import styles from "./page.module.css";
 import { TIH_KAWOOO_PRODUCT } from "@/lib/products/tih-kawooo";
+import TihKawoooMetaPixel from "@/components/TihKawoooMetaPixel";
 
 const arabic = Noto_Naskh_Arabic({
   subsets: ["arabic"],
@@ -117,89 +118,92 @@ export const metadata: Metadata = {
 
 export default function TihKawoooLandingPage() {
   return (
-    <main
-      className={`${styles.page} ${arabic.variable} ${english.variable}`}
-      style={productThemeStyle}
-      dir="rtl"
-    >
-      <section className={styles.hero} aria-label="الصورة الرئيسية">
-        <Image
-          src={HERO_IMAGE.src}
-          alt="طيح كاووو - الصورة الرئيسية للمنتج"
-          width={HERO_IMAGE.width}
-          height={HERO_IMAGE.height}
-          sizes="(max-width: 1024px) 100vw, 1024px"
-          priority
-          draggable={false}
-          className={styles.image}
-        />
-      </section>
-
-      <OrderForm />
-
-      <section
-        className={styles.combinedSection}
-        aria-label="أقسام الصفحة من 02 إلى 14"
+    <>
+      <main
+        className={`${styles.page} ${arabic.variable} ${english.variable}`}
+        style={productThemeStyle}
+        dir="rtl"
       >
-        <div className={styles.combinedImageStage}>
+        <section className={styles.hero} aria-label="الصورة الرئيسية">
           <Image
-            src={COMBINED_IMAGE.src}
-            alt="تصميم متصل يضم أقسام صفحة طيح كاووو من 02 إلى 14"
-            width={COMBINED_IMAGE.width}
-            height={COMBINED_IMAGE.height}
+            src={HERO_IMAGE.src}
+            alt="طيح كاووو - الصورة الرئيسية للمنتج"
+            width={HERO_IMAGE.width}
+            height={HERO_IMAGE.height}
             sizes="(max-width: 1024px) 100vw, 1024px"
-            quality={90}
-            loading="lazy"
+            priority
             draggable={false}
             className={styles.image}
           />
-          {CTA_AREAS.map((area) => (
-            <a
-              key={area.section}
-              href="#order-form"
-              aria-label={`طلب دابا، قسم ${area.section}`}
-              data-art-cta={area.section}
-              className={styles.artCta}
-              style={{
-                left: `${(area.left / COMBINED_IMAGE.width) * 100}%`,
-                top: `${(area.top / COMBINED_IMAGE.height) * 100}%`,
-                width: `${(area.width / COMBINED_IMAGE.width) * 100}%`,
-                height: `${(area.height / COMBINED_IMAGE.height) * 100}%`,
-              }}
-            >
-              <span className={styles.screenReaderOnly}>طلب دابا</span>
-            </a>
-          ))}
-        </div>
-      </section>
+        </section>
 
-      <section
-        className={styles.assuranceSection}
-        aria-labelledby="assurance-title"
-      >
-        <div className={styles.assuranceContent}>
-          <h2 className={styles.assuranceTitle} id="assurance-title">
-            {TIH_KAWOOO_PRODUCT.assurancesTitle}
-          </h2>
-          <div className={styles.assuranceList}>
-            {TIH_KAWOOO_PRODUCT.assurances.map((assurance) => (
-              <article className={styles.assuranceItem} key={assurance.id}>
-                <span className={styles.assuranceIcon}>
-                  <AssuranceIcon name={assurance.icon} />
-                </span>
-                <div>
-                  <h3 className={styles.assuranceItemTitle}>
-                    {assurance.title}
-                  </h3>
-                  <p className={styles.assuranceDescription}>
-                    {assurance.description}
-                  </p>
-                </div>
-              </article>
+        <OrderForm />
+
+        <section
+          className={styles.combinedSection}
+          aria-label="أقسام الصفحة من 02 إلى 14"
+        >
+          <div className={styles.combinedImageStage}>
+            <Image
+              src={COMBINED_IMAGE.src}
+              alt="تصميم متصل يضم أقسام صفحة طيح كاووو من 02 إلى 14"
+              width={COMBINED_IMAGE.width}
+              height={COMBINED_IMAGE.height}
+              sizes="(max-width: 1024px) 100vw, 1024px"
+              quality={90}
+              loading="lazy"
+              draggable={false}
+              className={styles.image}
+            />
+            {CTA_AREAS.map((area) => (
+              <a
+                key={area.section}
+                href="#order-form"
+                aria-label={`طلب دابا، قسم ${area.section}`}
+                data-art-cta={area.section}
+                className={styles.artCta}
+                style={{
+                  left: `${(area.left / COMBINED_IMAGE.width) * 100}%`,
+                  top: `${(area.top / COMBINED_IMAGE.height) * 100}%`,
+                  width: `${(area.width / COMBINED_IMAGE.width) * 100}%`,
+                  height: `${(area.height / COMBINED_IMAGE.height) * 100}%`,
+                }}
+              >
+                <span className={styles.screenReaderOnly}>طلب دابا</span>
+              </a>
             ))}
           </div>
-        </div>
-      </section>
-    </main>
+        </section>
+
+        <section
+          className={styles.assuranceSection}
+          aria-labelledby="assurance-title"
+        >
+          <div className={styles.assuranceContent}>
+            <h2 className={styles.assuranceTitle} id="assurance-title">
+              {TIH_KAWOOO_PRODUCT.assurancesTitle}
+            </h2>
+            <div className={styles.assuranceList}>
+              {TIH_KAWOOO_PRODUCT.assurances.map((assurance) => (
+                <article className={styles.assuranceItem} key={assurance.id}>
+                  <span className={styles.assuranceIcon}>
+                    <AssuranceIcon name={assurance.icon} />
+                  </span>
+                  <div>
+                    <h3 className={styles.assuranceItemTitle}>
+                      {assurance.title}
+                    </h3>
+                    <p className={styles.assuranceDescription}>
+                      {assurance.description}
+                    </p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      </main>
+      <TihKawoooMetaPixel />
+    </>
   );
 }
