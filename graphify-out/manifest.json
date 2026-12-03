@@ -54,15 +54,15 @@
     "semantic_hash": ""
   },
   "next-env.d.ts": {
-    "mtime": 1795378166.579214,
-    "seen": 1795378345.564107,
+    "mtime": 1796307994.3932383,
+    "seen": 1796309481.971157,
     "ast_hash": "0e4a65e8b2b9aa3ed0f8957b9406bd41",
     "semantic_hash": ""
   },
   "next.config.mjs": {
-    "mtime": 1795374122.4679036,
-    "seen": 1795374181.5684927,
-    "ast_hash": "c789bd514a7b06037824ef48f8786513",
+    "mtime": 1796247579.6458657,
+    "seen": 1796248283.826268,
+    "ast_hash": "ff4db25f149ffc0734176e56eda87c91",
     "semantic_hash": ""
   },
   "package.json": {
@@ -114,9 +114,9 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1795378391.4098153,
-    "seen": 1795378406.9316237,
-    "ast_hash": "57c028273e9cc265d8c6fc708f1f8bf6",
+    "mtime": 1795882657.0373638,
+    "seen": 1796241753.235612,
+    "ast_hash": "fa8d0235bf6d18ad3b189ef7777c5939",
     "semantic_hash": ""
   },
   "DESIGN.md": {
@@ -240,8 +240,8 @@
     "semantic_hash": ""
   },
   "public/robots.txt": {
-    "mtime": 1795807824.7741523,
-    "seen": 1795807952.2809162,
+    "mtime": 1795808591.9132526,
+    "seen": 1796241753.2356234,
     "ast_hash": "2f3eb077b3c22f83d0d4cbcc72cbfee9",
     "semantic_hash": ""
   },
@@ -882,9 +882,9 @@
     "semantic_hash": ""
   },
   "proxy.ts": {
-    "mtime": 1795806569.724996,
-    "seen": 1795806587.565962,
-    "ast_hash": "04638fa61313ea92c4538c6d54c5d75e",
+    "mtime": 1796247381.5529025,
+    "seen": 1796248283.8262734,
+    "ast_hash": "cc6c3c4a748ef9777fae20899d3bd554",
     "semantic_hash": ""
   },
   "vitest.config.mts": {
@@ -996,9 +996,9 @@
     "semantic_hash": ""
   },
   "app/api/shop/test-order/route.ts": {
-    "mtime": 1795807932.1124582,
-    "seen": 1795807952.280703,
-    "ast_hash": "93f5daa45cdd54aa568687acc41f99dd",
+    "mtime": 1796305208.8869212,
+    "seen": 1796305254.198355,
+    "ast_hash": "1f742018bcce711a7d5e1487e8003a1e",
     "semantic_hash": ""
   },
   "app/shop/layout.tsx": {
@@ -1008,21 +1008,153 @@
     "semantic_hash": ""
   },
   "app/shop/test/page.tsx": {
-    "mtime": 1795807924.5276952,
-    "seen": 1795807952.2807078,
-    "ast_hash": "fb873d3f8affc9cf2dbc8c6030e8cb04",
+    "mtime": 1795808542.5027971,
+    "seen": 1795808560.661062,
+    "ast_hash": "fe5a91474e63cdc740ef12e77d63736e",
     "semantic_hash": ""
   },
   "lib/shopTestOrder.test.ts": {
-    "mtime": 1795807300.030794,
-    "seen": 1795807363.4498243,
-    "ast_hash": "dba48350c9a2c402158b38bf03505c70",
+    "mtime": 1796309428.6150124,
+    "seen": 1796309481.971154,
+    "ast_hash": "d83f073b6369d06a44623ad36c4fab51",
     "semantic_hash": ""
   },
   "lib/shopTestOrder.ts": {
-    "mtime": 1795807299.981306,
-    "seen": 1795807363.4498258,
-    "ast_hash": "2a6329fd88473ce905789297feede7a4",
+    "mtime": 1796309428.6090145,
+    "seen": 1796309481.9711552,
+    "ast_hash": "e9ed1eab48de3fc2d18644dffc5ec4eb",
+    "semantic_hash": ""
+  },
+  "lib/products/tih-kawooo.ts": {
+    "mtime": 1796305329.6171057,
+    "seen": 1796305366.1611907,
+    "ast_hash": "dcc428af5adcc686b3dbd24355aaea48",
+    "semantic_hash": ""
+  },
+  "public/images/tih-kawooo/manifest.json": {
+    "mtime": 1796251794.295033,
+    "seen": 1796251824.739258,
+    "ast_hash": "17268d6722d05379f6d391390efe2a50",
+    "semantic_hash": ""
+  },
+  "public/images/tih-kawooo/README.md": {
+    "mtime": 1796251794.3010316,
+    "seen": 1796251824.7393153,
+    "ast_hash": "d2695a488e87d07851c66ad27ea1b47c",
+    "semantic_hash": ""
+  },
+  "app/api/shop/order/route.ts": {
+    "mtime": 1796309428.6250129,
+    "seen": 1796309481.9710157,
+    "ast_hash": "9b3699b4419eaba54ba4cc544581d364",
+    "semantic_hash": ""
+  },
+  "app/shop/tih-kawooo/order-form.tsx": {
+    "mtime": 1796306995.4871664,
+    "seen": 1796307156.3494437,
+    "ast_hash": "dac458fd05433b5bb7c69edad054c7d9",
+    "semantic_hash": ""
+  },
+  "app/shop/tih-kawooo/page.tsx": {
+    "mtime": 1796301390.373782,
+    "seen": 1796301418.0820189,
+    "ast_hash": "6728277862a95b81625bbad7dd421cbb",
+    "semantic_hash": ""
+  },
+  "lib/googleSheetsOrders.ts": {
+    "mtime": 1796305168.609973,
+    "seen": 1796305254.1984737,
+    "ast_hash": "a48ad850a657a26b0689be8c10c77c22",
+    "semantic_hash": ""
+  },
+  "lib/shopOrder.test.ts": {
+    "mtime": 1796309428.6050143,
+    "seen": 1796309481.971148,
+    "ast_hash": "f086ab18a5d394c8deff04b7148c5740",
+    "semantic_hash": ""
+  },
+  "lib/shopOrder.ts": {
+    "mtime": 1796309428.5990143,
+    "seen": 1796309481.9711502,
+    "ast_hash": "f2189f6aa0cad66d63ce0f4702370057",
+    "semantic_hash": ""
+  },
+  "public/images/tih-kawooo/1_Hero.webp": {
+    "mtime": 1796246502.916999,
+    "seen": 1796248283.8264408,
+    "ast_hash": "7eff433ecf21ce435527137345914637",
+    "semantic_hash": ""
+  },
+  "public/images/tih-kawooo/OtherELementsOFLandingPAge.jpg": {
+    "mtime": 1796246427.04036,
+    "seen": 1796248283.8264422,
+    "ast_hash": "cff47da20b6756eb00d73ba87c6265cd",
+    "semantic_hash": ""
+  },
+  "session-state/landing-mobile.png": {
+    "mtime": 1796247523.8792608,
+    "seen": 1796248283.826447,
+    "ast_hash": "8009a9552254d4f29d17da1795e7c915",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-02T22-02-01-312Z.yml": {
+    "mtime": 1796248921.3143885,
+    "seen": 1796248932.6574156,
+    "ast_hash": "54cadcd7146b85c74f8e143bcf949a15",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-02T22-02-47-360Z.yml": {
+    "mtime": 1796248967.360616,
+    "seen": 1796249099.3628707,
+    "ast_hash": "173ef02a5fa7d896507db08019d89d32",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-02T22-03-13-805Z.yml": {
+    "mtime": 1796248993.8067355,
+    "seen": 1796249099.362873,
+    "ast_hash": "6c9806a408fd8195321f98e50de06c66",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-02T22-05-47-248Z.yml": {
+    "mtime": 1796249147.2503202,
+    "seen": 1796249223.9263258,
+    "ast_hash": "6c9806a408fd8195321f98e50de06c66",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-02T22-06-50-959Z.yml": {
+    "mtime": 1796249210.9704604,
+    "seen": 1796249223.9263282,
+    "ast_hash": "a9b4a1b5749da2e527d6dd1cc1128e18",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-12-02T22-07-31-186Z.yml": {
+    "mtime": 1796249251.196394,
+    "seen": 1796249375.2067993,
+    "ast_hash": "a9b4a1b5749da2e527d6dd1cc1128e18",
+    "semantic_hash": ""
+  },
+  "public/images/tih-kawooo/product/mockup-capsule-main.png": {
+    "mtime": 1796065971.55354,
+    "seen": 1796251824.739417,
+    "ast_hash": "6e514c8504e48e06210948a5de87459d",
+    "semantic_hash": ""
+  },
+  "public/images/tih-kawooo/product/product-mockup.jpg": {
+    "mtime": 1796136663.8471158,
+    "seen": 1796251824.7394192,
+    "ast_hash": "310c4e4b5892ac36d6523a3bf006daff",
+    "semantic_hash": ""
+  },
+  "lib/products/tih-kawooo.test.ts": {
+    "mtime": 1796303132.3536618,
+    "seen": 1796303159.4475682,
+    "ast_hash": "f128267aeb97f858662ce8ddd7074a4a",
+    "semantic_hash": ""
+  },
+  "lib/shopOrderDate.ts": {
+    "mtime": 1796309428.5950146,
+    "seen": 1796309481.9711518,
+    "ast_hash": "281736c4441cf7e10b6248b1a3b4d4b8",
     "semantic_hash": ""
   }
 }

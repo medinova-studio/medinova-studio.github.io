@@ -1,0 +1,11 @@
+[   57543ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   57560ms] [LOG] [HMR] connected @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   57632ms] [WARNING] Image with src "/images/tih-kawooo/OtherELementsOFLandingPAge.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   79024ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   79044ms] [LOG] [HMR] connected @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[   79144ms] [WARNING] Image with src "/images/tih-kawooo/OtherELementsOFLandingPAge.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[48972640ms] [LOG] [HMR] connected @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[49490626ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[49491419ms] [LOG] [Fast Refresh] done in 858ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777

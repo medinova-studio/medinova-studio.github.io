@@ -29,6 +29,8 @@ export function proxy(request: NextRequest) {
     pathname.startsWith("/sitemap-") ||
     pathname === "/llms.txt" ||
     pathname === "/shop/test" ||
+    pathname === "/shop/tih-kawooo" ||
+    pathname.startsWith("/shop/tih-kawooo/") ||
     /\.(png|jpe?g|webp|svg|ico|txt|xml|json|woff2?)$/i.test(pathname)
   ) {
     return NextResponse.next();

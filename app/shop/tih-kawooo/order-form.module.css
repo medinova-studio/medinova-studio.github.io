@@ -1,0 +1,667 @@
+.section {
+  --form-green: #00845f;
+  --form-green-dark: #006e50;
+  --form-green-soft: #e8f4ef;
+  --form-mint: #eef8f3;
+  --form-surface: #fff;
+  --form-field: #f7f9fb;
+  --form-border: #d9e4df;
+  --form-text: #26342f;
+  --form-muted: #63746e;
+  --form-focus: rgb(0 132 95 / 18%);
+  --form-cta:
+    linear-gradient(
+      110deg,
+      transparent 37%,
+      rgb(255 255 255 / 26%) 49%,
+      transparent 61%
+    ),
+    linear-gradient(105deg, #00956e 0%, #008660 53%, #007453 100%);
+
+  padding: 18px 14px 24px;
+  background: var(--form-mint);
+}
+
+.card {
+  width: min(100%, 640px);
+  margin-inline: auto;
+  padding: clamp(14px, 3.8vw, 22px);
+  border: 1px solid var(--form-border);
+  border-top: 3px solid var(--form-green);
+  border-radius: 16px;
+  background: var(--form-surface);
+  box-shadow: 0 12px 32px rgb(38 52 47 / 7%);
+  scroll-margin-top: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: linear-gradient(110deg, var(--form-green), var(--form-green-dark));
+}
+
+.headerCopy {
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  color: var(--form-surface);
+  font-size: clamp(1.2rem, 4vw, 1.45rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.productName {
+  margin: 2px 0 0;
+  color: rgb(255 255 255 / 82%);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.paymentBadge {
+  flex: 0 0 auto;
+  padding: 6px 10px;
+  border: 1px solid rgb(255 255 255 / 42%);
+  border-radius: 9999px;
+  background: rgb(255 255 255 / 12%);
+  color: var(--form-surface);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+  padding-top: 12px;
+}
+
+.packageFieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.label {
+  display: block;
+  margin: 0 0 6px;
+  color: var(--form-text);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.packages {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+}
+
+.packageOption {
+  position: relative;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.packageRadio {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.packageContent {
+  display: flex;
+  min-height: 68px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--form-border);
+  border-radius: 11px;
+  background: var(--form-surface);
+  text-align: right;
+  transition:
+    border-color 150ms ease,
+    background-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.packageRadio:checked + .packageContent {
+  border-color: var(--form-green);
+  background: var(--form-green-soft);
+  box-shadow: inset 0 0 0 1px var(--form-green);
+}
+
+.packageRadio:focus-visible + .packageContent {
+  outline: 3px solid var(--form-focus);
+  outline-offset: 2px;
+}
+
+.packageDetails {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.packageInfo {
+  display: grid;
+  min-width: 0;
+  align-content: center;
+  justify-items: start;
+  gap: 5px;
+}
+
+.packageLabel {
+  color: var(--form-text);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.packageSaving {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  background: var(--form-green);
+  color: var(--form-surface);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.packagePriceBlock {
+  display: grid;
+  justify-items: start;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.packageOriginalPrice {
+  color: var(--form-muted);
+  font-family: var(--font-tih-english), serif;
+  font-size: 0.8rem;
+  line-height: 1;
+  text-decoration-thickness: 1px;
+}
+
+.packagePrice {
+  color: var(--form-green-dark);
+  font-family: var(--font-tih-english), serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.savingsBasis {
+  margin: 6px 1px 0;
+  color: var(--form-muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.radioMark {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  border: 1.5px solid rgb(99 116 110 / 42%);
+  border-radius: 50%;
+}
+
+.packageRadio:checked + .packageContent .radioMark {
+  border-color: var(--form-green);
+}
+
+.packageRadio:checked + .packageContent .radioMark::after {
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: var(--form-green);
+  content: "";
+}
+
+.priceSummary {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding: 9px 11px;
+  border: 1px solid var(--form-border);
+  border-radius: 11px;
+  background: var(--form-mint);
+  color: var(--form-text);
+  font-size: 0.86rem;
+}
+
+.summaryRow,
+.summaryTotal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.summarySaving {
+  color: var(--form-green-dark);
+  font-weight: 700;
+}
+
+.summaryRow dd,
+.summaryTotal dd {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.summaryTotal {
+  margin-top: 2px;
+  padding-top: 6px;
+  border-top: 1px solid var(--form-border);
+  color: var(--form-green-dark);
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.summaryTotal dd {
+  font-family: var(--font-tih-english), serif;
+  font-size: 1.2rem;
+  white-space: nowrap;
+}
+
+.field {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 11px;
+  border: 1px solid var(--form-border);
+  border-radius: 11px;
+  background: var(--form-field);
+  direction: rtl;
+}
+
+.field:focus-within {
+  border-color: var(--form-green);
+  outline: 3px solid var(--form-focus);
+  outline-offset: 1px;
+}
+
+.fieldIcon {
+  width: 18px;
+  height: 18px;
+  color: var(--form-muted);
+}
+
+.input {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  padding: 8px 0;
+  border: 0;
+  border-radius: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--form-text);
+  font: inherit;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.input::placeholder {
+  color: var(--form-muted);
+  opacity: 1;
+}
+
+.input[dir="ltr"] {
+  text-align: right;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.fieldError,
+.errorMessage {
+  margin: 0;
+  color: #a3211b;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.fieldError {
+  grid-column: 1 / -1;
+}
+
+.submitButton {
+  position: relative;
+  overflow: hidden;
+  min-height: 48px;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 11px;
+  background: var(--form-cta);
+  box-shadow: 0 6px 12px rgb(0 132 95 / 24%);
+  color: var(--form-surface);
+  cursor: pointer;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  transition:
+    filter 150ms ease,
+    opacity 150ms ease;
+}
+
+.submitButton:hover:not(:disabled) {
+  filter: brightness(0.92);
+}
+
+.submitButton:focus-visible {
+  outline: 3px solid var(--form-focus);
+  outline-offset: 3px;
+}
+
+.submitButton:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.stickyPurchaseBar {
+  position: fixed;
+  z-index: 40;
+  bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+  left: 50%;
+  display: flex;
+  width: min(640px, calc(100% - 20px));
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  transform: translateX(-50%);
+  border: 1px solid rgb(200 159 118 / 48%);
+  border-radius: 14px;
+  background: rgb(255 253 248 / 96%);
+  box-shadow: 0 10px 28px rgb(41 36 51 / 18%);
+  color: var(--tih-dark-charcoal);
+  backdrop-filter: blur(12px);
+}
+
+.stickyPurchaseDetails {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+}
+
+.stickyProductName {
+  overflow: hidden;
+  color: var(--tih-deep-purple);
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.stickyOffer {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--tih-dark-charcoal);
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.stickyPurchaseButton {
+  min-height: 44px;
+  flex: 0 0 auto;
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 11px;
+  background: var(--form-cta);
+  box-shadow: 0 4px 12px rgb(0 132 95 / 22%);
+  color: var(--form-surface);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.stickyPurchaseButton:focus-visible {
+  outline: 3px solid var(--form-focus);
+  outline-offset: 3px;
+}
+
+.successSection {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  place-items: center;
+  padding-block: 24px;
+}
+
+.successCard {
+  width: min(100%, 520px);
+}
+
+.successView {
+  display: grid;
+  gap: 12px;
+}
+
+.successConfetti {
+  height: 7px;
+  border-radius: 9999px;
+  background: repeating-linear-gradient(
+    90deg,
+    #f16b7e 0 4px,
+    transparent 4px 14px,
+    #4388f5 14px 18px,
+    transparent 18px 28px,
+    #f3bb35 28px 32px,
+    transparent 32px 42px,
+    #8b5cf6 42px 46px,
+    transparent 46px 56px,
+    #34a853 56px 60px,
+    transparent 60px 70px
+  );
+}
+
+.successIcon {
+  display: grid;
+  width: 60px;
+  height: 60px;
+  place-items: center;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: var(--form-green-soft);
+  color: var(--form-green);
+}
+
+.successIcon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.successTitle {
+  margin: 0;
+  color: var(--form-text);
+  font-size: clamp(1.3rem, 5vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.successLead {
+  margin: -6px 0 0;
+  color: var(--form-text);
+  font-size: 0.98rem;
+  line-height: 1.55;
+  text-align: center;
+}
+
+.successSteps {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 13px;
+  border: 1px solid var(--form-border);
+  border-radius: 12px;
+  background: var(--form-mint);
+  list-style: none;
+}
+
+.successSteps li {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  align-items: start;
+  gap: 7px;
+  color: var(--form-text);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.phoneReminder {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  border: 1px solid rgb(200 159 118 / 48%);
+  border-radius: 12px;
+  background: var(--tih-beige);
+  text-align: center;
+}
+
+.phoneReminder h2,
+.orderDetails h2 {
+  margin: 0;
+  color: var(--tih-deep-purple);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.phoneReminder p {
+  margin: 0;
+  color: var(--form-text);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.orderDetails {
+  padding: 12px 14px;
+  border: 1px solid rgb(0 132 95 / 20%);
+  border-radius: 12px;
+  background: var(--form-green-soft);
+}
+
+.orderDetailsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 5px;
+}
+
+.productThumbnail {
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--form-border);
+  border-radius: 9px;
+  object-fit: cover;
+}
+
+.orderDetailsList {
+  display: grid;
+  margin: 0;
+}
+
+.orderDetailsList > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid rgb(0 132 95 / 14%);
+}
+
+.orderDetailsList > div:last-child {
+  border-bottom: 0;
+}
+
+.orderDetailsList dt {
+  color: var(--form-muted);
+  font-size: 0.86rem;
+}
+
+.orderDetailsList dd {
+  max-width: 65%;
+  margin: 0;
+  color: var(--form-text);
+  font-size: 0.88rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+
+.orderDetailsTotal dd {
+  color: var(--form-green-dark);
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.errorMessage {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 11px;
+  border: 1px solid rgb(163 33 27 / 22%);
+  background: rgb(163 33 27 / 6%);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 380px) {
+  .section {
+    padding-inline: 10px;
+  }
+
+  .card {
+    padding: 13px;
+  }
+
+  .paymentBadge {
+    padding-inline: 8px;
+    font-size: 0.74rem;
+  }
+
+  .packageContent {
+    padding-inline: 10px;
+  }
+
+  .stickyPurchaseBar {
+    gap: 8px;
+    padding-inline: 10px;
+  }
+
+  .stickyPurchaseButton {
+    padding-inline: 12px;
+    font-size: 0.88rem;
+  }
+}

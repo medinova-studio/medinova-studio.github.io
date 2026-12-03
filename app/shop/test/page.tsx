@@ -14,6 +14,8 @@ const ERROR_MESSAGES: Record<string, string> = {
     "عناوين الأعمدة لا تطابق القالب. تأكد أن العناوين موجودة في الصف الأول، كل عنوان في عمود منفصل، وأن التبويب اسمه Orders.",
   google_sheets_config_missing:
     "إعدادات Google Sheets غير مكتملة في Vercel.",
+  sheet_tab_not_found:
+    "لم يتم العثور على التبويب. اجعل اسم التبويب أسفل الجدول مطابقًا لقيمة GOOGLE_SHEETS_ORDERS_TAB (Orders).",
   google_sheets_write_failed:
     "تعذر الكتابة إلى Google Sheets. تحقق من صلاحية حساب الخدمة ومشاركة الجدول معه.",
 };

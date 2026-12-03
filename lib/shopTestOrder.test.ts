@@ -16,20 +16,21 @@ describe("shop connection test order", () => {
     });
     const row = createTestOrderRow(
       "TEST-123",
-      "https://example.test/shop/test",
       new Date("2026-01-02T03:04:05.000Z"),
       lead
     );
 
     expect(row).toHaveLength(ORDER_HEADERS.length);
-    expect(row[1]).toBe("TEST-123");
-    expect(row[3]).toBe("سارة علي");
-    expect(row[4]).toBe("0911234567");
-    expect(row[5]).toBe("Test city: طرابلس");
-    expect(row[7]).toBe("TEST-PRODUCT-001");
-    expect(row[9]).toBe("3");
-    expect(row[10]).toBe("0");
-    expect(row[12]).toContain("TEST ROW");
+    expect(row[0]).toBe("02/01/2026");
+    expect(row[1]).toBe("سارة علي");
+    expect(row[2]).toBe("0911234567");
+    expect(row[3]).toBe("Test city: طرابلس");
+    expect(row[4]).toBe("TEST-PRODUCT-001");
+    expect(row[5]).toBe("3");
+    expect(row[6]).toBe("0");
+    expect(row[7]).toContain("TEST-123");
+    expect(row[7]).toContain("TEST ROW");
+    expect(row[8]).toContain("TEST DATA");
   });
 
   it("accepts Arabic-Indic phone digits and rejects invalid lead data", () => {
@@ -53,10 +54,9 @@ describe("shop connection test order", () => {
   });
 
   it("quotes worksheet names safely in A1 ranges", () => {
-    expect(quoteSheetRange("Orders", "A1:M1")).toBe("'Orders'!A1:M1");
-    expect(quoteSheetRange("Customer's Orders", "A:M")).toBe(
-      "'Customer''s Orders'!A:M"
+    expect(quoteSheetRange("Orders", "A1:I1")).toBe("Orders!A1:I1");
+    expect(quoteSheetRange("Customer's Orders", "A:I")).toBe(
+      "'Customer''s Orders'!A:I"
     );
   });
-
 });

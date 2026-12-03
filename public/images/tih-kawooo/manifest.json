@@ -1,0 +1,46 @@
+{
+  "product": "tih-kawooo",
+  "assets": [
+    {
+      "id": "hero-artwork",
+      "section": "hero",
+      "filename": "1_Hero.webp",
+      "path": "/images/tih-kawooo/1_Hero.webp",
+      "width": 1024,
+      "height": 1536,
+      "loading": "eager",
+      "status": "present"
+    },
+    {
+      "id": "sections-02-to-14-artwork",
+      "section": "sections-02-to-14",
+      "filename": "OtherELementsOFLandingPAge.jpg",
+      "path": "/images/tih-kawooo/OtherELementsOFLandingPAge.jpg",
+      "width": 1024,
+      "height": 19739,
+      "loading": "lazy",
+      "ctaOverlayCount": 12,
+      "status": "present"
+    },
+    {
+      "id": "order-confirmation-product",
+      "section": "order-confirmation",
+      "filename": "product-mockup.jpg",
+      "path": "/images/tih-kawooo/product/product-mockup.jpg",
+      "width": 1024,
+      "height": 1024,
+      "loading": "lazy",
+      "status": "present"
+    },
+    {
+      "id": "transparent-product-mockup",
+      "section": "product-assets",
+      "filename": "mockup-capsule-main.png",
+      "path": "/images/tih-kawooo/product/mockup-capsule-main.png",
+      "width": 2048,
+      "height": 2048,
+      "loading": "lazy",
+      "status": "present"
+    }
+  ]
+}

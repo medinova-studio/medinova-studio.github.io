@@ -1,0 +1,12 @@
+[     525ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[     543ms] [LOG] [HMR] connected @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  157255ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  157509ms] [LOG] [Fast Refresh] done in 315ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  157625ms] [LOG] [Fast Refresh] done in 315ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  171206ms] [LOG] [Fast Refresh] done in 315ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  178880ms] [LOG] [Fast Refresh] done in 315ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  185945ms] [LOG] [Fast Refresh] done in 315ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  227872ms] [LOG] [Fast Refresh] done in 315ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  281054ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  281182ms] [LOG] [Fast Refresh] done in 194ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  281306ms] [LOG] [Fast Refresh] done in 194ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777

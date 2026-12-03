@@ -1,19 +1,16 @@
 import { z } from "zod";
+import { formatShopOrderDate } from "@/lib/shopOrderDate";
 
 export const ORDER_HEADERS = [
-  "Order Date",
-  "Order ID",
-  "Country",
-  "Full Name",
-  "Phone",
-  "Address",
-  "Product Url",
-  "Sku",
-  "Product name",
-  "Quantity",
-  "Total price",
-  "Currency",
-  "Notes",
+  "date_order",
+  "full_name",
+  "phone",
+  "address",
+  "sku",
+  "qte",
+  "price",
+  "note",
+  "delivery_note",
 ] as const;
 
 const normalizeText = (value: string) =>
@@ -47,28 +44,26 @@ export type TestLead = z.infer<typeof testLeadSchema>;
 
 export function createTestOrderRow(
   orderId: string,
-  productUrl: string,
   orderDate: Date,
   lead: TestLead
 ): string[] {
   return [
-    orderDate.toISOString(),
-    orderId,
-    "Libya",
+    formatShopOrderDate(orderDate),
     lead.name,
     lead.phone,
     `Test city: ${lead.city}`,
-    productUrl,
     "TEST-PRODUCT-001",
-    "Product 1 (TEST ONLY)",
     String(lead.quantity),
     "0",
-    "LYD",
-    "TEST ROW - safe to delete after connection test",
+    `${orderId} | TEST ROW - safe to delete after connection test`,
+    "TEST DATA - no real delivery",
   ];
 }
 
 export function quoteSheetRange(tabName: string, range: string): string {
+  if (/^[A-Za-z0-9_]+$/.test(tabName)) {
+    return `${tabName}!${range}`;
+  }
   return `'${tabName.replace(/'/g, "''")}'!${range}`;
 }
 

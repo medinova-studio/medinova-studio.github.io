@@ -1,0 +1,92 @@
+- generic [active] [ref=f11e1]:
+  - main [ref=f11e2]:
+    - region "الصورة الرئيسية" [ref=f11e3]:
+      - img "طيح كاووو - الصورة الرئيسية للمنتج" [ref=f11e4]
+    - region "معلومات الطلب" [ref=f11e5]:
+      - generic [ref=f11e6]:
+        - generic [ref=f11e7]:
+          - generic [ref=f11e8]:
+            - heading "معلومات الطلب" [level=1] [ref=f11e9]
+            - paragraph [ref=f11e10]: طيح كاووو
+          - generic [ref=f11e11]: الدفع عند الاستلام
+        - generic [ref=f11e12]:
+          - group "اختار العرض ديالك" [ref=f11e13]:
+            - generic [ref=f11e15]:
+              - generic [ref=f11e16] [cursor=pointer]:
+                - radio "1 وحدة 199 DH" [checked] [ref=f11e17]
+                - generic [ref=f11e19]:
+                  - generic [ref=f11e20]: 1 وحدة
+                  - generic [ref=f11e21]: 199 DH
+              - generic [ref=f11e23] [cursor=pointer]:
+                - radio "2 وحدات 349 DH" [ref=f11e24]
+                - generic [ref=f11e26]:
+                  - generic [ref=f11e27]: 2 وحدات
+                  - generic [ref=f11e28]: 349 DH
+              - generic [ref=f11e30] [cursor=pointer]:
+                - radio "3 وحدات 449 DH" [ref=f11e31]
+                - generic [ref=f11e33]:
+                  - generic [ref=f11e34]: 3 وحدات
+                  - generic [ref=f11e35]: 449 DH
+          - generic [ref=f11e37]:
+            - generic [ref=f11e38]:
+              - term [ref=f11e39]: ثمن المنتج
+              - definition [ref=f11e40]: 199 DH
+            - generic [ref=f11e41]:
+              - term [ref=f11e42]: التوصيل
+              - definition [ref=f11e43]: مجاني
+            - generic [ref=f11e44]:
+              - term [ref=f11e45]: المجموع
+              - definition [ref=f11e46]: 199 DH
+          - generic [ref=f11e47]:
+            - generic [ref=f11e48]: الاسم الكامل
+            - textbox "الاسم الكامل" [ref=f11e52]
+          - generic [ref=f11e53]:
+            - generic [ref=f11e54]: رقم الهاتف المغربي
+            - textbox "رقم الهاتف المغربي" [ref=f11e57]:
+              - /placeholder: "0612345678"
+          - generic [ref=f11e58]:
+            - generic [ref=f11e59]: المدينة
+            - textbox "المدينة" [ref=f11e63]:
+              - /placeholder: "مثال: الدار البيضاء"
+          - button "طلب دابا" [ref=f11e64] [cursor=pointer]
+    - region "أقسام الصفحة من 02 إلى 14" [ref=f11e65]:
+      - generic [ref=f11e66]:
+        - img "تصميم متصل يضم أقسام صفحة طيح كاووو من 02 إلى 14" [ref=f11e67]
+        - link "طلب دابا، قسم 02" [ref=f11e68] [cursor=pointer]:
+          - /url: "#order-form"
+          - generic [ref=f11e69]: طلب دابا
+        - link "طلب دابا، قسم 03" [ref=f11e70] [cursor=pointer]:
+          - /url: "#order-form"
+          - generic [ref=f11e71]: طلب دابا
+        - link "طلب دابا، قسم 04" [ref=f11e72] [cursor=pointer]:
+          - /url: "#order-form"
+          - generic [ref=f11e73]: طلب دابا
+        - link "طلب دابا، قسم 05" [ref=f11e74] [cursor=pointer]:
+          - /url: "#order-form"
+          - generic [ref=f11e75]: طلب دابا
+        - link "طلب دابا، قسم 06" [ref=f11e76] [cursor=pointer]:
+          - /url: "#order-form"
+          - generic [ref=f11e77]: طلب دابا
+        - link "طلب دابا، قسم 08" [ref=f11e78] [cursor=pointer]:
+          - /url: "#order-form"
+          - generic [ref=f11e79]: طلب دابا
+        - link "طلب دابا، قسم 09" [ref=f11e80] [cursor=pointer]:
+          - /url: "#order-form"
+          - generic [ref=f11e81]: طلب دابا
+        - link "طلب دابا، قسم 10" [ref=f11e82] [cursor=pointer]:
+          - /url: "#order-form"
+          - generic [ref=f11e83]: طلب دابا
+        - link "طلب دابا، قسم 11" [ref=f11e84] [cursor=pointer]:
+          - /url: "#order-form"
+          - generic [ref=f11e85]: طلب دابا
+        - link "طلب دابا، قسم 12" [ref=f11e86] [cursor=pointer]:
+          - /url: "#order-form"
+          - generic [ref=f11e87]: طلب دابا
+        - link "طلب دابا، قسم 13" [ref=f11e88] [cursor=pointer]:
+          - /url: "#order-form"
+          - generic [ref=f11e89]: طلب دابا
+        - link "طلب دابا، قسم 14" [ref=f11e90] [cursor=pointer]:
+          - /url: "#order-form"
+          - generic [ref=f11e91]: طلب دابا
+  - button "Open Next.js Dev Tools" [ref=f11e97] [cursor=pointer]
+  - alert [ref=f11e101]
