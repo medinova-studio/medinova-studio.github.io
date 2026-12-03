@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { useRouter } from "next/navigation";
 import { FormEvent, useEffect, useRef, useState } from "react";
 import {
   moroccanPhoneSchema,
@@ -13,21 +13,12 @@ import {
 import { trackLead, trackPurchase } from "@/lib/analytics";
 import styles from "./order-form.module.css";
 
-type SuccessfulOrderDetails = {
-  orderId: string;
-  quantity: number;
-  offerLabel: string;
-  totalDh: number;
-};
-
-type OrderResult =
-  | { kind: "success"; order: SuccessfulOrderDetails }
-  | { kind: "error"; message: string }
-  | null;
+type OrderResult = { kind: "error"; message: string } | null;
 
 type OrderResponse = {
   success?: unknown;
   orderId?: unknown;
+  totalDh?: unknown;
   error?: unknown;
 };
 
@@ -89,6 +80,7 @@ function getActiveOrderCooldownUntil(value: string | null): number {
 }
 
 export default function OrderForm() {
+  const router = useRouter();
   const [quantity, setQuantity] = useState<number>(OFFERS[0].quantity);
   const [isBelowOrderForm, setIsBelowOrderForm] = useState(false);
   const [phone, setPhone] = useState("");
@@ -187,7 +179,7 @@ export default function OrderForm() {
   }, []);
 
   useEffect(() => {
-    if (!cooldownSecondsRemaining || result?.kind === "success") return;
+    if (!cooldownSecondsRemaining) return;
 
     const intervalId = window.setInterval(() => {
       const remaining = Math.max(
@@ -207,7 +199,7 @@ export default function OrderForm() {
     }, 1000);
 
     return () => window.clearInterval(intervalId);
-  }, [cooldownSecondsRemaining, result?.kind]);
+  }, [cooldownSecondsRemaining]);
 
   async function submitOrder(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -285,7 +277,9 @@ export default function OrderForm() {
       if (
         !response.ok ||
         body.success !== true ||
-        typeof body.orderId !== "string"
+        typeof body.orderId !== "string" ||
+        typeof body.totalDh !== "number" ||
+        !Number.isFinite(body.totalDh)
       ) {
         const errorCode =
           typeof body.error === "string" ? body.error : "order_submission_failed";
@@ -302,7 +296,7 @@ export default function OrderForm() {
         transactionId: body.orderId,
         contentName: TIH_KAWOOO_PRODUCT.name,
         contentId: TIH_KAWOOO_PRODUCT.sku,
-        value: orderValueDh,
+        value: body.totalDh,
         numItems: parsedOrder.data.quantity,
       });
 
@@ -320,15 +314,12 @@ export default function OrderForm() {
         console.error("Could not save the browser order cooldown.", error);
       }
 
-      setResult({
-        kind: "success",
-        order: {
-          orderId: body.orderId,
-          quantity: parsedOrder.data.quantity,
-          offerLabel: submittedOffer.label,
-          totalDh: orderValueDh,
-        },
+      const thankYouParams = new URLSearchParams({
+        orderId: body.orderId,
+        quantity: String(parsedOrder.data.quantity),
+        totalDh: String(body.totalDh),
       });
+      router.push(`/shop/tih-kawooo/thank-you?${thankYouParams.toString()}`);
     } catch {
       setResult({
         kind: "error",
@@ -341,109 +332,8 @@ export default function OrderForm() {
   }
 
   return (
-    <section
-      className={`${styles.section} ${result?.kind === "success" ? styles.successSection : ""}`}
-      aria-labelledby="order-form-title"
-    >
-      <div
-        className={`${styles.card} ${result?.kind === "success" ? styles.successCard : ""}`}
-        id="order-form"
-        ref={orderFormRef}
-      >
-        {result?.kind === "success" ? (
-          <div className={styles.successView} role="status" aria-live="polite">
-            <div className={styles.successConfetti} aria-hidden="true" />
-            <div className={styles.successIcon} aria-hidden="true">
-              <svg viewBox="0 0 48 48" fill="none">
-                <circle cx="24" cy="24" r="21" stroke="currentColor" strokeWidth="2.5" />
-                <path
-                  d="m14.5 24.5 6.2 6.2 13-14"
-                  stroke="currentColor"
-                  strokeWidth="3"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            </div>
-            <h1 className={styles.successTitle} id="order-form-title">
-              شكراً على ثقتك! 🎉
-            </h1>
-            <p className={styles.successLead}>
-              توصلنا بمعلومات طلبك بنجاح
-            </p>
-
-            <ol className={styles.successSteps}>
-              <li>
-                <span aria-hidden="true">✅</span>
-                <span>تم إرسال معلوماتك بنجاح.</span>
-              </li>
-              <li>
-                <span aria-hidden="true">📞</span>
-                <span>غادي نتاصلو بيك قريباً لتأكيد الطلب.</span>
-              </li>
-              <li>
-                <span aria-hidden="true">🚚</span>
-                <span>من بعد التأكيد، نوجدو طلبك للتوصيل.</span>
-              </li>
-            </ol>
-
-            <aside className={styles.phoneReminder}>
-              <h2>📱 خلي تلفونك قريب منك!</h2>
-              <p>
-                باش نأكدو معاك الطلب ونتافقو على تفاصيل التوصيل.
-              </p>
-            </aside>
-
-            <section
-              className={styles.orderDetails}
-              aria-labelledby="submitted-order-title"
-            >
-              <div className={styles.orderDetailsHeader}>
-                <Image
-                  className={styles.productThumbnail}
-                  src={TIH_KAWOOO_PRODUCT.images.orderConfirmation}
-                  alt={`صورة ${TIH_KAWOOO_PRODUCT.name}`}
-                  width={1024}
-                  height={1024}
-                  sizes="56px"
-                  loading="lazy"
-                />
-                <h2 id="submitted-order-title">تفاصيل الطلب</h2>
-              </div>
-              <dl className={styles.orderDetailsList}>
-                <div>
-                  <dt>رقم الطلب</dt>
-                  <dd dir="ltr">
-                    <bdi>{result.order.orderId}</bdi>
-                  </dd>
-                </div>
-                <div>
-                  <dt>المنتج</dt>
-                  <dd>{TIH_KAWOOO_PRODUCT.name}</dd>
-                </div>
-                <div>
-                  <dt>العرض</dt>
-                  <dd>{result.order.offerLabel}</dd>
-                </div>
-                <div>
-                  <dt>عدد الوحدات</dt>
-                  <dd dir="ltr">
-                    <bdi>{result.order.quantity}</bdi>
-                  </dd>
-                </div>
-                <div className={styles.orderDetailsTotal}>
-                  <dt>المجموع</dt>
-                  <dd dir="ltr">
-                    <bdi>
-                      {result.order.totalDh} {TIH_KAWOOO_PRODUCT.currency.label}
-                    </bdi>
-                  </dd>
-                </div>
-              </dl>
-            </section>
-          </div>
-        ) : (
-          <>
+    <section className={styles.section} aria-labelledby="order-form-title">
+      <div className={styles.card} id="order-form" ref={orderFormRef}>
         <header className={styles.header}>
           <div className={styles.headerCopy}>
             <h1 className={styles.title} id="order-form-title">
@@ -647,10 +537,8 @@ export default function OrderForm() {
             </p>
           )}
         </form>
-          </>
-        )}
       </div>
-      {isBelowOrderForm && result?.kind !== "success" && (
+      {isBelowOrderForm && (
         <aside
           className={styles.stickyPurchaseBar}
           aria-label={`طلب ${TIH_KAWOOO_PRODUCT.name}`}

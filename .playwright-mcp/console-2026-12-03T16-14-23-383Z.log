@@ -3,3 +3,9 @@
 [ 2318900ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
 [ 2318934ms] [LOG] [HMR] connected @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
 [ 2350171ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://connect.facebook.net/en_US/fbevents.js:1
+[ 2588315ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 2588335ms] [LOG] [HMR] connected @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 2589277ms] [WARNING] Image with src "/images/tih-kawooo/OtherELementsOFLandingPAge.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 2589508ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 2589509ms] [LOG] [Fast Refresh] done in 111ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777

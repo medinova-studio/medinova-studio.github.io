@@ -1,7 +1,7 @@
 # Graph Report - medinova-studio.github.io  (2026-12-03)
 
 ## Corpus Check
-- 123 files · ~477,498 words
+- 123 files · ~478,197 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary

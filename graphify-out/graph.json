@@ -4,82 +4,30 @@
   "graph": {},
   "nodes": [
     {
-      "id": "app_lang_academy_courses_slug_page_pageprops",
-      "label": "PageProps",
+      "id": "lib_gtablog_gtadraft",
+      "label": "GtaDraft",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
+      "community": 17,
+      "community_name": "gtaBlog.ts",
       "file_type": "code",
-      "norm_label": "pageprops",
-      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
-      "source_location": "L46"
+      "norm_label": "gtadraft",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L5"
     },
     {
-      "id": "app_lang_blog_slug_page_pageprops",
-      "label": "PageProps",
+      "id": "lib_gtablog_gtamedia",
+      "label": "GtaMedia",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
+      "community": 17,
+      "community_name": "gtaBlog.ts",
       "file_type": "code",
-      "norm_label": "pageprops",
-      "source_file": "app/[lang]/blog/[slug]/page.tsx",
-      "source_location": "L17"
-    },
-    {
-      "id": "components_jsonld_jsonldprops",
-      "label": "JsonLdProps",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "jsonldprops",
-      "source_file": "components/JsonLd.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "lib_courses_coursedetail",
-      "label": "CourseDetail",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "coursedetail",
-      "source_file": "lib/courses.ts",
-      "source_location": "L15"
-    },
-    {
-      "id": "lib_courses_coursemap",
-      "label": "CourseMap",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "coursemap",
-      "source_file": "lib/courses.ts",
-      "source_location": "L22"
-    },
-    {
-      "id": "lib_courses_courseslug",
-      "label": "CourseSlug",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "courseslug",
-      "source_file": "lib/courses.ts",
-      "source_location": "L13"
+      "norm_label": "gtamedia",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L6"
     },
     {
       "id": "components_contact_formvalues",
@@ -119,6 +67,19 @@
       "norm_label": "sectionheaderprops",
       "source_file": "components/growth/SectionHeader.tsx",
       "source_location": "L3"
+    },
+    {
+      "id": "components_jsonld_jsonldprops",
+      "label": "JsonLdProps",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "useLang",
+      "file_type": "code",
+      "norm_label": "jsonldprops",
+      "source_file": "components/JsonLd.tsx",
+      "source_location": "L1"
     },
     {
       "id": "components_portfolio_game",
@@ -196,7 +157,7 @@
       "file_type": "code",
       "norm_label": "formiconname",
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L34"
+      "source_location": "L25"
     },
     {
       "id": "app_shop_tih_kawooo_order_form_orderresponse",
@@ -209,7 +170,7 @@
       "file_type": "code",
       "norm_label": "orderresponse",
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L28"
+      "source_location": "L18"
     },
     {
       "id": "app_shop_tih_kawooo_order_form_orderresult",
@@ -221,19 +182,6 @@
       "community_name": "order-form.tsx",
       "file_type": "code",
       "norm_label": "orderresult",
-      "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L23"
-    },
-    {
-      "id": "app_shop_tih_kawooo_order_form_successfulorderdetails",
-      "label": "SuccessfulOrderDetails",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 29,
-      "community_name": "order-form.tsx",
-      "file_type": "code",
-      "norm_label": "successfulorderdetails",
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
       "source_location": "L16"
     },
@@ -248,10 +196,23 @@
       "file_type": "code",
       "norm_label": "assuranceiconname",
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L54"
+      "source_location": "L36"
     },
     {
-      "id": "app_shop_tih_kawooo_page_productthemestyle",
+      "id": "app_shop_tih_kawooo_thank_you_page_thankyoupageprops",
+      "label": "ThankYouPageProps",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "order-form.tsx",
+      "file_type": "code",
+      "norm_label": "thankyoupageprops",
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "app_shop_tih_kawooo_theme_productthemestyle",
       "label": "ProductThemeStyle",
       "_callable": true,
       "_callable_class": true,
@@ -260,8 +221,8 @@
       "community_name": "order-form.tsx",
       "file_type": "code",
       "norm_label": "productthemestyle",
-      "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L36"
+      "source_file": "app/shop/tih-kawooo/theme.ts",
+      "source_location": "L4"
     },
     {
       "id": "lib_googlesheetsorders_googlesheetsordererror",
@@ -316,6 +277,19 @@
       "source_location": "L43"
     },
     {
+      "id": "app_lang_blog_slug_page_pageprops",
+      "label": "PageProps",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "blog/[slug]/page.tsx",
+      "file_type": "code",
+      "norm_label": "pageprops",
+      "source_file": "app/[lang]/blog/[slug]/page.tsx",
+      "source_location": "L17"
+    },
+    {
       "id": "lib_blog_blogpost",
       "label": "BlogPost",
       "_callable": true,
@@ -342,32 +316,6 @@
       "source_location": "L4"
     },
     {
-      "id": "lib_gtablog_gtadraft",
-      "label": "GtaDraft",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "gtadraft",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L5"
-    },
-    {
-      "id": "lib_gtablog_gtamedia",
-      "label": "GtaMedia",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "gtamedia",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L6"
-    },
-    {
       "id": "app_shop_test_page_testresult",
       "label": "TestResult",
       "_callable": true,
@@ -379,6 +327,45 @@
       "norm_label": "testresult",
       "source_file": "app/shop/test/page.tsx",
       "source_location": "L6"
+    },
+    {
+      "id": "lib_courses_coursedetail",
+      "label": "CourseDetail",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "courses.ts",
+      "file_type": "code",
+      "norm_label": "coursedetail",
+      "source_file": "lib/courses.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "lib_courses_coursemap",
+      "label": "CourseMap",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "courses.ts",
+      "file_type": "code",
+      "norm_label": "coursemap",
+      "source_file": "lib/courses.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "lib_courses_courseslug",
+      "label": "CourseSlug",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "courses.ts",
+      "file_type": "code",
+      "norm_label": "courseslug",
+      "source_file": "lib/courses.ts",
+      "source_location": "L13"
     },
     {
       "id": "app_lang_blog_page_pageprops",
@@ -524,13 +511,26 @@
       "source_location": "L22"
     },
     {
+      "id": "app_lang_academy_courses_slug_page_pageprops",
+      "label": "PageProps",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "pageprops",
+      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
+      "source_location": "L46"
+    },
+    {
       "id": "lib_analytics_analyticsevent",
       "label": "AnalyticsEvent",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "analyticsevent",
       "source_file": "lib/analytics.ts",
@@ -543,7 +543,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "window",
       "source_file": "lib/analytics.ts",
@@ -556,143 +556,23 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "pricingplan",
       "source_file": "lib/pricing.ts",
       "source_location": "L46"
     },
     {
-      "id": "app_lang_academy_courses_slug_page_coursepage",
-      "label": "CoursePage()",
+      "id": "app_lang_layout_rootlayout",
+      "label": "RootLayout()",
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
-      "norm_label": "coursepage()",
-      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
-      "source_location": "L85"
-    },
-    {
-      "id": "app_lang_academy_courses_slug_page_generatemetadata",
-      "label": "generateMetadata()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "generatemetadata()",
-      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
-      "source_location": "L57"
-    },
-    {
-      "id": "app_lang_academy_courses_slug_page_generatestaticparams",
-      "label": "generateStaticParams()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "generatestaticparams()",
-      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
-      "source_location": "L50"
-    },
-    {
-      "id": "app_lang_academy_page_academypage",
-      "label": "AcademyPage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "academypage()",
-      "source_file": "app/[lang]/academy/page.tsx",
-      "source_location": "L32"
-    },
-    {
-      "id": "app_lang_agency_page_agencypage",
-      "label": "AgencyPage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "agencypage()",
-      "source_file": "app/[lang]/agency/page.tsx",
-      "source_location": "L28"
-    },
-    {
-      "id": "app_lang_blog_slug_page_blogpostpage",
-      "label": "BlogPostPage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "blogpostpage()",
-      "source_file": "app/[lang]/blog/[slug]/page.tsx",
-      "source_location": "L56"
-    },
-    {
-      "id": "app_lang_blog_slug_page_generatemetadata",
-      "label": "generateMetadata()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "generatemetadata()",
-      "source_file": "app/[lang]/blog/[slug]/page.tsx",
-      "source_location": "L28"
-    },
-    {
-      "id": "app_lang_blog_slug_page_generatestaticparams",
-      "label": "generateStaticParams()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "generatestaticparams()",
-      "source_file": "app/[lang]/blog/[slug]/page.tsx",
-      "source_location": "L21"
-    },
-    {
-      "id": "app_lang_game_development_page_gamedevelopmentpage",
-      "label": "GameDevelopmentPage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "gamedevelopmentpage()",
-      "source_file": "app/[lang]/game-development/page.tsx",
-      "source_location": "L26"
-    },
-    {
-      "id": "app_lang_page_home",
-      "label": "Home()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "home()",
-      "source_file": "app/[lang]/page.tsx",
-      "source_location": "L24"
-    },
-    {
-      "id": "app_lang_who_we_are_page_generatemetadata",
-      "label": "generateMetadata()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "generatemetadata()",
-      "source_file": "app/[lang]/who-we-are/page.tsx",
-      "source_location": "L9"
+      "norm_label": "rootlayout()",
+      "source_file": "app/[lang]/layout.tsx",
+      "source_location": "L48"
     },
     {
       "id": "app_lang_who_we_are_page_whowearepage",
@@ -700,119 +580,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "whowearepage()",
       "source_file": "app/[lang]/who-we-are/page.tsx",
       "source_location": "L18"
-    },
-    {
-      "id": "components_about_about",
-      "label": "About()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "about()",
-      "source_file": "components/About.tsx",
-      "source_location": "L6"
-    },
-    {
-      "id": "components_academy_faq_faq",
-      "label": "FAQ()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "faq()",
-      "source_file": "components/academy/FAQ.tsx",
-      "source_location": "L7"
-    },
-    {
-      "id": "components_academy_founder_founder",
-      "label": "Founder()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "founder()",
-      "source_file": "components/academy/Founder.tsx",
-      "source_location": "L7"
-    },
-    {
-      "id": "components_academy_teaching_teaching",
-      "label": "Teaching()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "teaching()",
-      "source_file": "components/academy/Teaching.tsx",
-      "source_location": "L8"
-    },
-    {
-      "id": "components_analytics_viewcontent_viewcontent",
-      "label": "ViewContent()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "viewcontent()",
-      "source_file": "components/analytics/ViewContent.tsx",
-      "source_location": "L12"
-    },
-    {
-      "id": "components_jsonld_jsonld",
-      "label": "JsonLd()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "jsonld()",
-      "source_file": "components/JsonLd.tsx",
-      "source_location": "L5"
-    },
-    {
-      "id": "lib_analytics_trackviewcontent",
-      "label": "trackViewContent()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "trackviewcontent()",
-      "source_file": "lib/analytics.ts",
-      "source_location": "L113"
-    },
-    {
-      "id": "lib_blog_blogpostbyslug",
-      "label": "blogPostBySlug()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "blogpostbyslug()",
-      "source_file": "lib/blog.ts",
-      "source_location": "L1897"
-    },
-    {
-      "id": "lib_courses_iscourseslug",
-      "label": "isCourseSlug()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "iscourseslug()",
-      "source_file": "lib/courses.ts",
-      "source_location": "L501"
     },
     {
       "id": "lib_jsonld_academynode",
@@ -820,7 +592,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "academynode()",
       "source_file": "lib/jsonLd.ts",
@@ -832,95 +604,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "academyschema()",
       "source_file": "lib/jsonLd.ts",
       "source_location": "L233"
-    },
-    {
-      "id": "lib_jsonld_articleschema",
-      "label": "articleSchema()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "articleschema()",
-      "source_file": "lib/jsonLd.ts",
-      "source_location": "L295"
-    },
-    {
-      "id": "lib_jsonld_breadcrumbschema",
-      "label": "breadcrumbSchema()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "breadcrumbschema()",
-      "source_file": "lib/jsonLd.ts",
-      "source_location": "L379"
-    },
-    {
-      "id": "lib_jsonld_courseschema",
-      "label": "courseSchema()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "courseschema()",
-      "source_file": "lib/jsonLd.ts",
-      "source_location": "L241"
-    },
-    {
-      "id": "lib_jsonld_faqschema",
-      "label": "faqSchema()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "faqschema()",
-      "source_file": "lib/jsonLd.ts",
-      "source_location": "L392"
-    },
-    {
-      "id": "lib_jsonld_gamedevserviceschema",
-      "label": "gameDevServiceSchema()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "gamedevserviceschema()",
-      "source_file": "lib/jsonLd.ts",
-      "source_location": "L352"
-    },
-    {
-      "id": "lib_jsonld_gamelistschema",
-      "label": "gameListSchema()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "gamelistschema()",
-      "source_file": "lib/jsonLd.ts",
-      "source_location": "L205"
-    },
-    {
-      "id": "lib_jsonld_gamenode",
-      "label": "gameNode()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "gamenode()",
-      "source_file": "lib/jsonLd.ts",
-      "source_location": "L182"
     },
     {
       "id": "lib_jsonld_graphschema",
@@ -928,7 +616,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "graphschema()",
       "source_file": "lib/jsonLd.ts",
@@ -940,7 +628,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "organizationschema()",
       "source_file": "lib/jsonLd.ts",
@@ -952,7 +640,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "orgnode()",
       "source_file": "lib/jsonLd.ts",
@@ -964,7 +652,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "personnode()",
       "source_file": "lib/jsonLd.ts",
@@ -976,23 +664,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "personschema()",
       "source_file": "lib/jsonLd.ts",
       "source_location": "L237"
-    },
-    {
-      "id": "lib_jsonld_serviceschema",
-      "label": "serviceSchema()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "serviceschema()",
-      "source_file": "lib/jsonLd.ts",
-      "source_location": "L324"
     },
     {
       "id": "lib_jsonld_websitenode",
@@ -1000,7 +676,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "websitenode()",
       "source_file": "lib/jsonLd.ts",
@@ -1012,71 +688,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "websiteschema()",
       "source_file": "lib/jsonLd.ts",
       "source_location": "L229"
     },
     {
-      "id": "components_footer_academy_hrefs",
-      "label": "ACADEMY_HREFS()",
+      "id": "lib_gtablog_withgtamedia",
+      "label": "withGtaMedia()",
       "_callable": true,
       "_origin": "ast",
       "community": 17,
-      "community_name": "Footer.tsx",
+      "community_name": "gtaBlog.ts",
       "file_type": "code",
-      "norm_label": "academy_hrefs()",
-      "source_file": "components/Footer.tsx",
-      "source_location": "L22"
-    },
-    {
-      "id": "components_footer_agency_hrefs",
-      "label": "AGENCY_HREFS()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "Footer.tsx",
-      "file_type": "code",
-      "norm_label": "agency_hrefs()",
-      "source_file": "components/Footer.tsx",
-      "source_location": "L8"
-    },
-    {
-      "id": "components_footer_footer",
-      "label": "Footer()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "Footer.tsx",
-      "file_type": "code",
-      "norm_label": "footer()",
-      "source_file": "components/Footer.tsx",
-      "source_location": "L55"
-    },
-    {
-      "id": "components_footer_game_dev_hrefs",
-      "label": "GAME_DEV_HREFS()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "Footer.tsx",
-      "file_type": "code",
-      "norm_label": "game_dev_hrefs()",
-      "source_file": "components/Footer.tsx",
-      "source_location": "L15"
-    },
-    {
-      "id": "components_footer_legal_hrefs",
-      "label": "LEGAL_HREFS()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "Footer.tsx",
-      "file_type": "code",
-      "norm_label": "legal_hrefs()",
-      "source_file": "components/Footer.tsx",
-      "source_location": "L30"
+      "norm_label": "withgtamedia()",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L131"
     },
     {
       "id": "proxy_getpreferredlocale",
@@ -1403,6 +1031,18 @@
       "source_location": "L6"
     },
     {
+      "id": "components_about_about",
+      "label": "About()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "useLang",
+      "file_type": "code",
+      "norm_label": "about()",
+      "source_file": "components/About.tsx",
+      "source_location": "L6"
+    },
+    {
       "id": "components_academy_announcementbar_announcementbar",
       "label": "AnnouncementBar()",
       "_callable": true,
@@ -1413,6 +1053,18 @@
       "norm_label": "announcementbar()",
       "source_file": "components/academy/AnnouncementBar.tsx",
       "source_location": "L5"
+    },
+    {
+      "id": "components_academy_founder_founder",
+      "label": "Founder()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "useLang",
+      "file_type": "code",
+      "norm_label": "founder()",
+      "source_file": "components/academy/Founder.tsx",
+      "source_location": "L7"
     },
     {
       "id": "components_academy_hero_hero",
@@ -1667,6 +1319,18 @@
       "source_location": "L8"
     },
     {
+      "id": "components_jsonld_jsonld",
+      "label": "JsonLd()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "useLang",
+      "file_type": "code",
+      "norm_label": "jsonld()",
+      "source_file": "components/JsonLd.tsx",
+      "source_location": "L5"
+    },
+    {
       "id": "components_portfolio_gamecard",
       "label": "GameCard()",
       "_callable": true,
@@ -1796,7 +1460,7 @@
       "file_type": "code",
       "norm_label": "formicon()",
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L36"
+      "source_location": "L27"
     },
     {
       "id": "app_shop_tih_kawooo_order_form_getactiveordercooldownuntil",
@@ -1808,7 +1472,7 @@
       "file_type": "code",
       "norm_label": "getactiveordercooldownuntil()",
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L84"
+      "source_location": "L75"
     },
     {
       "id": "app_shop_tih_kawooo_order_form_orderform",
@@ -1820,19 +1484,7 @@
       "file_type": "code",
       "norm_label": "orderform()",
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L91"
-    },
-    {
-      "id": "app_shop_tih_kawooo_order_form_orderform_submitorder",
-      "label": "submitOrder()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 29,
-      "community_name": "order-form.tsx",
-      "file_type": "code",
-      "norm_label": "submitorder()",
-      "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L212"
+      "source_location": "L82"
     },
     {
       "id": "app_shop_tih_kawooo_page_assuranceicon",
@@ -1844,7 +1496,7 @@
       "file_type": "code",
       "norm_label": "assuranceicon()",
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L56"
+      "source_location": "L38"
     },
     {
       "id": "app_shop_tih_kawooo_page_tihkawooolandingpage",
@@ -1856,31 +1508,19 @@
       "file_type": "code",
       "norm_label": "tihkawooolandingpage()",
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L119"
+      "source_location": "L101"
     },
     {
-      "id": "lib_analytics_tracklead",
-      "label": "trackLead()",
+      "id": "app_shop_tih_kawooo_thank_you_page_thankyoupage",
+      "label": "ThankYouPage()",
       "_callable": true,
       "_origin": "ast",
       "community": 29,
       "community_name": "order-form.tsx",
       "file_type": "code",
-      "norm_label": "tracklead()",
-      "source_file": "lib/analytics.ts",
-      "source_location": "L67"
-    },
-    {
-      "id": "lib_analytics_trackpurchase",
-      "label": "trackPurchase()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 29,
-      "community_name": "order-form.tsx",
-      "file_type": "code",
-      "norm_label": "trackpurchase()",
-      "source_file": "lib/analytics.ts",
-      "source_location": "L197"
+      "norm_label": "thankyoupage()",
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L34"
     },
     {
       "id": "lib_googlesheetsorders_appendgooglesheetsorder",
@@ -2015,6 +1655,126 @@
       "source_location": "L63"
     },
     {
+      "id": "app_lang_academy_page_academypage",
+      "label": "AcademyPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "blog/[slug]/page.tsx",
+      "file_type": "code",
+      "norm_label": "academypage()",
+      "source_file": "app/[lang]/academy/page.tsx",
+      "source_location": "L32"
+    },
+    {
+      "id": "app_lang_agency_page_agencypage",
+      "label": "AgencyPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "blog/[slug]/page.tsx",
+      "file_type": "code",
+      "norm_label": "agencypage()",
+      "source_file": "app/[lang]/agency/page.tsx",
+      "source_location": "L28"
+    },
+    {
+      "id": "app_lang_blog_slug_page_blogpostpage",
+      "label": "BlogPostPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "blog/[slug]/page.tsx",
+      "file_type": "code",
+      "norm_label": "blogpostpage()",
+      "source_file": "app/[lang]/blog/[slug]/page.tsx",
+      "source_location": "L56"
+    },
+    {
+      "id": "app_lang_blog_slug_page_generatemetadata",
+      "label": "generateMetadata()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "blog/[slug]/page.tsx",
+      "file_type": "code",
+      "norm_label": "generatemetadata()",
+      "source_file": "app/[lang]/blog/[slug]/page.tsx",
+      "source_location": "L28"
+    },
+    {
+      "id": "app_lang_blog_slug_page_generatestaticparams",
+      "label": "generateStaticParams()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "blog/[slug]/page.tsx",
+      "file_type": "code",
+      "norm_label": "generatestaticparams()",
+      "source_file": "app/[lang]/blog/[slug]/page.tsx",
+      "source_location": "L21"
+    },
+    {
+      "id": "lib_blog_blogpostbyslug",
+      "label": "blogPostBySlug()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "blog/[slug]/page.tsx",
+      "file_type": "code",
+      "norm_label": "blogpostbyslug()",
+      "source_file": "lib/blog.ts",
+      "source_location": "L1897"
+    },
+    {
+      "id": "lib_jsonld_articleschema",
+      "label": "articleSchema()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "blog/[slug]/page.tsx",
+      "file_type": "code",
+      "norm_label": "articleschema()",
+      "source_file": "lib/jsonLd.ts",
+      "source_location": "L295"
+    },
+    {
+      "id": "lib_jsonld_breadcrumbschema",
+      "label": "breadcrumbSchema()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "blog/[slug]/page.tsx",
+      "file_type": "code",
+      "norm_label": "breadcrumbschema()",
+      "source_file": "lib/jsonLd.ts",
+      "source_location": "L379"
+    },
+    {
+      "id": "lib_jsonld_faqschema",
+      "label": "faqSchema()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "blog/[slug]/page.tsx",
+      "file_type": "code",
+      "norm_label": "faqschema()",
+      "source_file": "lib/jsonLd.ts",
+      "source_location": "L392"
+    },
+    {
+      "id": "lib_jsonld_serviceschema",
+      "label": "serviceSchema()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "blog/[slug]/page.tsx",
+      "file_type": "code",
+      "norm_label": "serviceschema()",
+      "source_file": "lib/jsonLd.ts",
+      "source_location": "L324"
+    },
+    {
       "id": "components_analytics_routetracker_routetracker",
       "label": "RouteTracker()",
       "_callable": true,
@@ -2075,6 +1835,66 @@
       "source_location": "L6"
     },
     {
+      "id": "components_footer_academy_hrefs",
+      "label": "ACADEMY_HREFS()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "LanguageSuggestion.tsx",
+      "file_type": "code",
+      "norm_label": "academy_hrefs()",
+      "source_file": "components/Footer.tsx",
+      "source_location": "L22"
+    },
+    {
+      "id": "components_footer_agency_hrefs",
+      "label": "AGENCY_HREFS()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "LanguageSuggestion.tsx",
+      "file_type": "code",
+      "norm_label": "agency_hrefs()",
+      "source_file": "components/Footer.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "components_footer_footer",
+      "label": "Footer()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "LanguageSuggestion.tsx",
+      "file_type": "code",
+      "norm_label": "footer()",
+      "source_file": "components/Footer.tsx",
+      "source_location": "L55"
+    },
+    {
+      "id": "components_footer_game_dev_hrefs",
+      "label": "GAME_DEV_HREFS()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "LanguageSuggestion.tsx",
+      "file_type": "code",
+      "norm_label": "game_dev_hrefs()",
+      "source_file": "components/Footer.tsx",
+      "source_location": "L15"
+    },
+    {
+      "id": "components_footer_legal_hrefs",
+      "label": "LEGAL_HREFS()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "LanguageSuggestion.tsx",
+      "file_type": "code",
+      "norm_label": "legal_hrefs()",
+      "source_file": "components/Footer.tsx",
+      "source_location": "L30"
+    },
+    {
       "id": "components_languagesuggestion_detectlang",
       "label": "detectLang()",
       "_callable": true,
@@ -2109,6 +1929,30 @@
       "norm_label": "languagesuggestion()",
       "source_file": "components/LanguageSuggestion.tsx",
       "source_location": "L44"
+    },
+    {
+      "id": "components_layout_sitechrome_sitechrome",
+      "label": "SiteChrome()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "LanguageSuggestion.tsx",
+      "file_type": "code",
+      "norm_label": "sitechrome()",
+      "source_file": "components/layout/SiteChrome.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "components_navbar_navbar",
+      "label": "Navbar()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "LanguageSuggestion.tsx",
+      "file_type": "code",
+      "norm_label": "navbar()",
+      "source_file": "components/Navbar.tsx",
+      "source_location": "L19"
     },
     {
       "id": "components_tihkawooometapixel_tihkawooometapixel",
@@ -2159,18 +2003,6 @@
       "source_location": "L1908"
     },
     {
-      "id": "lib_gtablog_withgtamedia",
-      "label": "withGtaMedia()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "withgtamedia()",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L131"
-    },
-    {
       "id": "app_shop_layout_shoptestlayout",
       "label": "ShopTestLayout()",
       "_callable": true,
@@ -2205,6 +2037,114 @@
       "norm_label": "submittest()",
       "source_file": "app/shop/test/page.tsx",
       "source_location": "L31"
+    },
+    {
+      "id": "app_lang_academy_courses_slug_page_coursepage",
+      "label": "CoursePage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "courses.ts",
+      "file_type": "code",
+      "norm_label": "coursepage()",
+      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
+      "source_location": "L85"
+    },
+    {
+      "id": "lib_courses_iscourseslug",
+      "label": "isCourseSlug()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "courses.ts",
+      "file_type": "code",
+      "norm_label": "iscourseslug()",
+      "source_file": "lib/courses.ts",
+      "source_location": "L501"
+    },
+    {
+      "id": "lib_jsonld_courseschema",
+      "label": "courseSchema()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "courses.ts",
+      "file_type": "code",
+      "norm_label": "courseschema()",
+      "source_file": "lib/jsonLd.ts",
+      "source_location": "L241"
+    },
+    {
+      "id": "app_lang_game_development_page_gamedevelopmentpage",
+      "label": "GameDevelopmentPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 40,
+      "community_name": "gameListSchema",
+      "file_type": "code",
+      "norm_label": "gamedevelopmentpage()",
+      "source_file": "app/[lang]/game-development/page.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "app_lang_page_home",
+      "label": "Home()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 40,
+      "community_name": "gameListSchema",
+      "file_type": "code",
+      "norm_label": "home()",
+      "source_file": "app/[lang]/page.tsx",
+      "source_location": "L24"
+    },
+    {
+      "id": "lib_jsonld_gamedevserviceschema",
+      "label": "gameDevServiceSchema()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 40,
+      "community_name": "gameListSchema",
+      "file_type": "code",
+      "norm_label": "gamedevserviceschema()",
+      "source_file": "lib/jsonLd.ts",
+      "source_location": "L352"
+    },
+    {
+      "id": "lib_jsonld_gamelistschema",
+      "label": "gameListSchema()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 40,
+      "community_name": "gameListSchema",
+      "file_type": "code",
+      "norm_label": "gamelistschema()",
+      "source_file": "lib/jsonLd.ts",
+      "source_location": "L205"
+    },
+    {
+      "id": "lib_jsonld_gamenode",
+      "label": "gameNode()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 40,
+      "community_name": "gameListSchema",
+      "file_type": "code",
+      "norm_label": "gamenode()",
+      "source_file": "lib/jsonLd.ts",
+      "source_location": "L182"
+    },
+    {
+      "id": "app_lang_academy_courses_slug_page_generatemetadata",
+      "label": "generateMetadata()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "i18n.ts",
+      "file_type": "code",
+      "norm_label": "generatemetadata()",
+      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
+      "source_location": "L57"
     },
     {
       "id": "app_lang_academy_page_generatemetadata",
@@ -2289,18 +2229,6 @@
       "norm_label": "generatestaticparams()",
       "source_file": "app/[lang]/layout.tsx",
       "source_location": "L31"
-    },
-    {
-      "id": "app_lang_layout_rootlayout",
-      "label": "RootLayout()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "i18n.ts",
-      "file_type": "code",
-      "norm_label": "rootlayout()",
-      "source_file": "app/[lang]/layout.tsx",
-      "source_location": "L48"
     },
     {
       "id": "app_lang_page_generatemetadata",
@@ -2423,28 +2351,16 @@
       "source_location": "L14"
     },
     {
-      "id": "components_layout_sitechrome_sitechrome",
-      "label": "SiteChrome()",
+      "id": "app_lang_who_we_are_page_generatemetadata",
+      "label": "generateMetadata()",
       "_callable": true,
       "_origin": "ast",
       "community": 5,
       "community_name": "i18n.ts",
       "file_type": "code",
-      "norm_label": "sitechrome()",
-      "source_file": "components/layout/SiteChrome.tsx",
-      "source_location": "L8"
-    },
-    {
-      "id": "components_navbar_navbar",
-      "label": "Navbar()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "i18n.ts",
-      "file_type": "code",
-      "norm_label": "navbar()",
-      "source_file": "components/Navbar.tsx",
-      "source_location": "L19"
+      "norm_label": "generatemetadata()",
+      "source_file": "app/[lang]/who-we-are/page.tsx",
+      "source_location": "L9"
     },
     {
       "id": "components_shop_productpagetemplate_productpagetemplate",
@@ -2555,16 +2471,52 @@
       "source_location": "L40"
     },
     {
+      "id": "app_lang_academy_courses_slug_page_generatestaticparams",
+      "label": "generateStaticParams()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "generatestaticparams()",
+      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
+      "source_location": "L50"
+    },
+    {
+      "id": "app_shop_tih_kawooo_order_form_orderform_submitorder",
+      "label": "submitOrder()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "submitorder()",
+      "source_file": "app/shop/tih-kawooo/order-form.tsx",
+      "source_location": "L204"
+    },
+    {
       "id": "components_academy_courses_courses",
       "label": "Courses()",
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "courses()",
       "source_file": "components/academy/Courses.tsx",
       "source_location": "L26"
+    },
+    {
+      "id": "components_academy_faq_faq",
+      "label": "FAQ()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "faq()",
+      "source_file": "components/academy/FAQ.tsx",
+      "source_location": "L7"
     },
     {
       "id": "components_academy_finalcta_finalcta",
@@ -2572,7 +2524,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "finalcta()",
       "source_file": "components/academy/FinalCta.tsx",
@@ -2584,7 +2536,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "handlesubmit()",
       "source_file": "components/academy/FinalCta.tsx",
@@ -2596,7 +2548,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "pricing()",
       "source_file": "components/academy/Pricing.tsx",
@@ -2608,7 +2560,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "trackcheckout()",
       "source_file": "components/academy/Pricing.tsx",
@@ -2620,11 +2572,35 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "stickycta()",
       "source_file": "components/academy/StickyCta.tsx",
       "source_location": "L16"
+    },
+    {
+      "id": "components_academy_teaching_teaching",
+      "label": "Teaching()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "teaching()",
+      "source_file": "components/academy/Teaching.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "components_analytics_viewcontent_viewcontent",
+      "label": "ViewContent()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "viewcontent()",
+      "source_file": "components/analytics/ViewContent.tsx",
+      "source_location": "L12"
     },
     {
       "id": "components_analytics_whatsappcta_whatsappcta",
@@ -2632,7 +2608,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "whatsappcta()",
       "source_file": "components/analytics/WhatsAppCta.tsx",
@@ -2644,7 +2620,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "whatsappicon()",
       "source_file": "components/WhatsAppIcon.tsx",
@@ -2656,7 +2632,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "whatsappwidget()",
       "source_file": "components/WhatsAppWidget.tsx",
@@ -2668,7 +2644,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "academyleadwhatsappurl()",
       "source_file": "lib/academy.ts",
@@ -2680,7 +2656,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "academyplanwhatsappurl()",
       "source_file": "lib/academy.ts",
@@ -2692,7 +2668,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "academytrialwhatsappurl()",
       "source_file": "lib/academy.ts",
@@ -2704,7 +2680,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "academywhatsappurl()",
       "source_file": "lib/academy.ts",
@@ -2716,7 +2692,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "getsessioneventid()",
       "source_file": "lib/analytics.ts",
@@ -2728,7 +2704,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "trackevent()",
       "source_file": "lib/analytics.ts",
@@ -2740,11 +2716,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "trackinitiatecheckout()",
       "source_file": "lib/analytics.ts",
       "source_location": "L158"
+    },
+    {
+      "id": "lib_analytics_tracklead",
+      "label": "trackLead()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "tracklead()",
+      "source_file": "lib/analytics.ts",
+      "source_location": "L67"
     },
     {
       "id": "lib_analytics_trackleadonce",
@@ -2752,11 +2740,35 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "trackleadonce()",
       "source_file": "lib/analytics.ts",
       "source_location": "L50"
+    },
+    {
+      "id": "lib_analytics_trackpurchase",
+      "label": "trackPurchase()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "trackpurchase()",
+      "source_file": "lib/analytics.ts",
+      "source_location": "L197"
+    },
+    {
+      "id": "lib_analytics_trackviewcontent",
+      "label": "trackViewContent()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "trackviewcontent()",
+      "source_file": "lib/analytics.ts",
+      "source_location": "L113"
     },
     {
       "id": "lib_pricing_fill",
@@ -2764,7 +2776,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "fill()",
       "source_file": "lib/pricing.ts",
@@ -2776,7 +2788,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "formatprice()",
       "source_file": "lib/pricing.ts",
@@ -2788,7 +2800,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "formatsessionlength()",
       "source_file": "lib/pricing.ts",
@@ -2800,7 +2812,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "decode()",
       "source_file": "lib/pricing.test.ts",
@@ -2819,176 +2831,11 @@
       "source_location": "L12"
     },
     {
-      "id": "app_lang_academy_courses_slug_page",
-      "label": "courses/[slug]/page.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "courses/[slug]/page.tsx",
-      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "app_lang_academy_courses_slug_page_course_accents",
-      "label": "COURSE_ACCENTS",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "course_accents",
-      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
-      "source_location": "L36"
-    },
-    {
-      "id": "app_lang_academy_courses_slug_page_course_images",
-      "label": "COURSE_IMAGES",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "course_images",
-      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
-      "source_location": "L26"
-    },
-    {
-      "id": "app_lang_academy_page",
-      "label": "academy/page.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "academy/page.tsx",
-      "source_file": "app/[lang]/academy/page.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "app_lang_blog_slug_page",
-      "label": "blog/[slug]/page.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "blog/[slug]/page.tsx",
-      "source_file": "app/[lang]/blog/[slug]/page.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "app_lang_who_we_are_page",
-      "label": "who-we-are/page.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "who-we-are/page.tsx",
-      "source_file": "app/[lang]/who-we-are/page.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "components_academy_faq",
-      "label": "academy/FAQ.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "academy/faq.tsx",
-      "source_file": "components/academy/FAQ.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "components_academy_teaching",
-      "label": "Teaching.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "teaching.tsx",
-      "source_file": "components/academy/Teaching.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "components_academy_teaching_stepicons",
-      "label": "stepIcons",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "stepicons",
-      "source_file": "components/academy/Teaching.tsx",
-      "source_location": "L6"
-    },
-    {
-      "id": "components_analytics_viewcontent",
-      "label": "ViewContent.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "viewcontent.tsx",
-      "source_file": "components/analytics/ViewContent.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "components_jsonld",
-      "label": "JsonLd.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "jsonld.tsx",
-      "source_file": "components/JsonLd.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "lib_courses",
-      "label": "courses.ts",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "courses.ts",
-      "source_file": "lib/courses.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "lib_courses_ar",
-      "label": "AR",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "ar",
-      "source_file": "lib/courses.ts",
-      "source_location": "L338"
-    },
-    {
-      "id": "lib_courses_en",
-      "label": "EN",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "en",
-      "source_file": "lib/courses.ts",
-      "source_location": "L24"
-    },
-    {
-      "id": "lib_courses_fr",
-      "label": "FR",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "academy/page.tsx",
-      "file_type": "code",
-      "norm_label": "fr",
-      "source_file": "lib/courses.ts",
-      "source_location": "L181"
-    },
-    {
       "id": "lib_jsonld",
       "label": "jsonLd.ts",
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "jsonld.ts",
       "source_file": "lib/jsonLd.ts",
@@ -2999,7 +2846,7 @@
       "label": "ACADEMY_ID",
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "academy_id",
       "source_file": "lib/jsonLd.ts",
@@ -3010,7 +2857,7 @@
       "label": "FOUNDER_ID",
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "founder_id",
       "source_file": "lib/jsonLd.ts",
@@ -3021,7 +2868,7 @@
       "label": "ORG_ID",
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "org_id",
       "source_file": "lib/jsonLd.ts",
@@ -3032,7 +2879,7 @@
       "label": "sameAs",
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "sameas",
       "source_file": "lib/jsonLd.ts",
@@ -3043,7 +2890,7 @@
       "label": "SITE_URL",
       "_origin": "ast",
       "community": 0,
-      "community_name": "academy/page.tsx",
+      "community_name": "jsonLd.ts",
       "file_type": "code",
       "norm_label": "site_url",
       "source_file": "lib/jsonLd.ts",
@@ -4046,26 +3893,136 @@
       "source_location": "L1"
     },
     {
-      "id": "components_footer",
-      "label": "Footer.tsx",
+      "id": "lib_gtablog",
+      "label": "gtaBlog.ts",
       "_origin": "ast",
       "community": 17,
-      "community_name": "Footer.tsx",
+      "community_name": "gtaBlog.ts",
       "file_type": "code",
-      "norm_label": "footer.tsx",
-      "source_file": "components/Footer.tsx",
+      "norm_label": "gtablog.ts",
+      "source_file": "lib/gtaBlog.ts",
       "source_location": "L1"
     },
     {
-      "id": "components_footer_social_links",
-      "label": "SOCIAL_LINKS",
+      "id": "lib_gtablog_ar",
+      "label": "AR",
       "_origin": "ast",
       "community": 17,
-      "community_name": "Footer.tsx",
+      "community_name": "gtaBlog.ts",
       "file_type": "code",
-      "norm_label": "social_links",
-      "source_file": "components/Footer.tsx",
-      "source_location": "L32"
+      "norm_label": "ar",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L1252"
+    },
+    {
+      "id": "lib_gtablog_cover_art_reveal",
+      "label": "COVER_ART_REVEAL",
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "gtaBlog.ts",
+      "file_type": "code",
+      "norm_label": "cover_art_reveal",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "lib_gtablog_en",
+      "label": "EN",
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "gtaBlog.ts",
+      "file_type": "code",
+      "norm_label": "en",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L474"
+    },
+    {
+      "id": "lib_gtablog_extended_look",
+      "label": "EXTENDED_LOOK",
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "gtaBlog.ts",
+      "file_type": "code",
+      "norm_label": "extended_look",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "lib_gtablog_extra_sections",
+      "label": "EXTRA_SECTIONS",
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "gtaBlog.ts",
+      "file_type": "code",
+      "norm_label": "extra_sections",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L225"
+    },
+    {
+      "id": "lib_gtablog_fr",
+      "label": "FR",
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "gtaBlog.ts",
+      "file_type": "code",
+      "norm_label": "fr",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L868"
+    },
+    {
+      "id": "lib_gtablog_gta_media",
+      "label": "GTA_MEDIA",
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "gtaBlog.ts",
+      "file_type": "code",
+      "norm_label": "gta_media",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L46"
+    },
+    {
+      "id": "lib_gtablog_launch_trailer",
+      "label": "LAUNCH_TRAILER",
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "gtaBlog.ts",
+      "file_type": "code",
+      "norm_label": "launch_trailer",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "lib_gtablog_out_now",
+      "label": "OUT_NOW",
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "gtaBlog.ts",
+      "file_type": "code",
+      "norm_label": "out_now",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "lib_gtablog_sources",
+      "label": "sources",
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "gtaBlog.ts",
+      "file_type": "code",
+      "norm_label": "sources",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L168"
+    },
+    {
+      "id": "lib_gtablog_thumbnails",
+      "label": "THUMBNAILS",
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "gtaBlog.ts",
+      "file_type": "code",
+      "norm_label": "thumbnails",
+      "source_file": "lib/gtaBlog.ts",
+      "source_location": "L38"
     },
     {
       "id": "academy_funnel_handoff",
@@ -5199,6 +5156,17 @@
       "source_location": "L1"
     },
     {
+      "id": "app_lang_who_we_are_page",
+      "label": "who-we-are/page.tsx",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "useLang",
+      "file_type": "code",
+      "norm_label": "who-we-are/page.tsx",
+      "source_file": "app/[lang]/who-we-are/page.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "components_about",
       "label": "About.tsx",
       "_origin": "ast",
@@ -5474,6 +5442,17 @@
       "source_location": "L1"
     },
     {
+      "id": "components_jsonld",
+      "label": "JsonLd.tsx",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "useLang",
+      "file_type": "code",
+      "norm_label": "jsonld.tsx",
+      "source_file": "components/JsonLd.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "components_portfolio",
       "label": "Portfolio.tsx",
       "_origin": "ast",
@@ -5647,7 +5626,7 @@
       "file_type": "code",
       "norm_label": "error_messages",
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L68"
+      "source_location": "L59"
     },
     {
       "id": "app_shop_tih_kawooo_page",
@@ -5691,7 +5670,7 @@
       "file_type": "code",
       "norm_label": "cta_areas",
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L95"
+      "source_location": "L77"
     },
     {
       "id": "app_shop_tih_kawooo_page_english",
@@ -5724,17 +5703,50 @@
       "file_type": "code",
       "norm_label": "metadata",
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L110"
+      "source_location": "L92"
     },
     {
-      "id": "lib_analytics_test",
-      "label": "analytics.test.ts",
+      "id": "app_shop_tih_kawooo_thank_you_page",
+      "label": "thank-you/page.tsx",
       "_origin": "ast",
       "community": 29,
       "community_name": "order-form.tsx",
       "file_type": "code",
-      "norm_label": "analytics.test.ts",
-      "source_file": "lib/analytics.test.ts",
+      "norm_label": "thank-you/page.tsx",
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_shop_tih_kawooo_thank_you_page_arabic",
+      "label": "arabic",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "order-form.tsx",
+      "file_type": "code",
+      "norm_label": "arabic",
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L11"
+    },
+    {
+      "id": "app_shop_tih_kawooo_thank_you_page_metadata",
+      "label": "metadata",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "order-form.tsx",
+      "file_type": "code",
+      "norm_label": "metadata",
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L18"
+    },
+    {
+      "id": "app_shop_tih_kawooo_theme",
+      "label": "theme.ts",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "order-form.tsx",
+      "file_type": "code",
+      "norm_label": "theme.ts",
+      "source_file": "app/shop/tih-kawooo/theme.ts",
       "source_location": "L1"
     },
     {
@@ -6360,6 +6372,17 @@
       "source_location": "L5"
     },
     {
+      "id": "app_lang_blog_slug_page",
+      "label": "blog/[slug]/page.tsx",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "blog/[slug]/page.tsx",
+      "file_type": "code",
+      "norm_label": "blog/[slug]/page.tsx",
+      "source_file": "app/[lang]/blog/[slug]/page.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "components_analytics_routetracker",
       "label": "RouteTracker.tsx",
       "_origin": "ast",
@@ -6426,6 +6449,28 @@
       "source_location": "L1"
     },
     {
+      "id": "components_footer",
+      "label": "Footer.tsx",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "LanguageSuggestion.tsx",
+      "file_type": "code",
+      "norm_label": "footer.tsx",
+      "source_file": "components/Footer.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_footer_social_links",
+      "label": "SOCIAL_LINKS",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "LanguageSuggestion.tsx",
+      "file_type": "code",
+      "norm_label": "social_links",
+      "source_file": "components/Footer.tsx",
+      "source_location": "L32"
+    },
+    {
       "id": "components_languagesuggestion",
       "label": "LanguageSuggestion.tsx",
       "_origin": "ast",
@@ -6479,6 +6524,17 @@
       "norm_label": "native_labels",
       "source_file": "components/LanguageSuggestion.tsx",
       "source_location": "L13"
+    },
+    {
+      "id": "components_layout_sitechrome",
+      "label": "SiteChrome.tsx",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "LanguageSuggestion.tsx",
+      "file_type": "code",
+      "norm_label": "sitechrome.tsx",
+      "source_file": "components/layout/SiteChrome.tsx",
+      "source_location": "L1"
     },
     {
       "id": "components_tihkawooometapixel",
@@ -6705,83 +6761,6 @@
       "source_location": "L495"
     },
     {
-      "id": "lib_gtablog",
-      "label": "gtaBlog.ts",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "gtablog.ts",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "lib_gtablog_ar",
-      "label": "AR",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "ar",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L1252"
-    },
-    {
-      "id": "lib_gtablog_cover_art_reveal",
-      "label": "COVER_ART_REVEAL",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "cover_art_reveal",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L21"
-    },
-    {
-      "id": "lib_gtablog_en",
-      "label": "EN",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "en",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L474"
-    },
-    {
-      "id": "lib_gtablog_extended_look",
-      "label": "EXTENDED_LOOK",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "extended_look",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L25"
-    },
-    {
-      "id": "lib_gtablog_extra_sections",
-      "label": "EXTRA_SECTIONS",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "extra_sections",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L225"
-    },
-    {
-      "id": "lib_gtablog_fr",
-      "label": "FR",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "fr",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L868"
-    },
-    {
       "id": "lib_gtablog_gta_articles",
       "label": "GTA_ARTICLES",
       "_origin": "ast",
@@ -6791,61 +6770,6 @@
       "norm_label": "gta_articles",
       "source_file": "lib/gtaBlog.ts",
       "source_location": "L1636"
-    },
-    {
-      "id": "lib_gtablog_gta_media",
-      "label": "GTA_MEDIA",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "gta_media",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L46"
-    },
-    {
-      "id": "lib_gtablog_launch_trailer",
-      "label": "LAUNCH_TRAILER",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "launch_trailer",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L33"
-    },
-    {
-      "id": "lib_gtablog_out_now",
-      "label": "OUT_NOW",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "out_now",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L29"
-    },
-    {
-      "id": "lib_gtablog_sources",
-      "label": "sources",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "sources",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L168"
-    },
-    {
-      "id": "lib_gtablog_thumbnails",
-      "label": "THUMBNAILS",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "blog.ts",
-      "file_type": "code",
-      "norm_label": "thumbnails",
-      "source_file": "lib/gtaBlog.ts",
-      "source_location": "L38"
     },
     {
       "id": "app_shop_layout",
@@ -6923,6 +6847,50 @@
       "norm_label": "error_messages",
       "source_file": "app/shop/test/page.tsx",
       "source_location": "L11"
+    },
+    {
+      "id": "lib_courses",
+      "label": "courses.ts",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "courses.ts",
+      "file_type": "code",
+      "norm_label": "courses.ts",
+      "source_file": "lib/courses.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_courses_ar",
+      "label": "AR",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "courses.ts",
+      "file_type": "code",
+      "norm_label": "ar",
+      "source_file": "lib/courses.ts",
+      "source_location": "L338"
+    },
+    {
+      "id": "lib_courses_en",
+      "label": "EN",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "courses.ts",
+      "file_type": "code",
+      "norm_label": "en",
+      "source_file": "lib/courses.ts",
+      "source_location": "L24"
+    },
+    {
+      "id": "lib_courses_fr",
+      "label": "FR",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": "courses.ts",
+      "file_type": "code",
+      "norm_label": "fr",
+      "source_file": "lib/courses.ts",
+      "source_location": "L181"
     },
     {
       "id": "package",
@@ -7486,17 +7454,6 @@
       "source_location": "L1"
     },
     {
-      "id": "components_layout_sitechrome",
-      "label": "SiteChrome.tsx",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "i18n.ts",
-      "file_type": "code",
-      "norm_label": "sitechrome.tsx",
-      "source_file": "components/layout/SiteChrome.tsx",
-      "source_location": "L1"
-    },
-    {
       "id": "components_navbar",
       "label": "Navbar.tsx",
       "_origin": "ast",
@@ -7585,17 +7542,6 @@
       "source_location": "L13"
     },
     {
-      "id": "lib_i18n_translations",
-      "label": "translations",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "i18n.ts",
-      "file_type": "code",
-      "norm_label": "translations",
-      "source_file": "lib/i18n.ts",
-      "source_location": "L501"
-    },
-    {
       "id": "lib_metadata",
       "label": "metadata.ts",
       "_origin": "ast",
@@ -7662,11 +7608,55 @@
       "source_location": "L34"
     },
     {
+      "id": "app_lang_academy_courses_slug_page",
+      "label": "courses/[slug]/page.tsx",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "courses/[slug]/page.tsx",
+      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_lang_academy_courses_slug_page_course_accents",
+      "label": "COURSE_ACCENTS",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "course_accents",
+      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
+      "source_location": "L36"
+    },
+    {
+      "id": "app_lang_academy_courses_slug_page_course_images",
+      "label": "COURSE_IMAGES",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "course_images",
+      "source_file": "app/[lang]/academy/courses/[slug]/page.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "app_lang_academy_page",
+      "label": "academy/page.tsx",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "academy/page.tsx",
+      "source_file": "app/[lang]/academy/page.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "components_academy_courses",
       "label": "Courses.tsx",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "courses.tsx",
       "source_file": "components/academy/Courses.tsx",
@@ -7677,18 +7667,29 @@
       "label": "COURSE_IMAGES",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "course_images",
       "source_file": "components/academy/Courses.tsx",
       "source_location": "L16"
     },
     {
+      "id": "components_academy_faq",
+      "label": "academy/FAQ.tsx",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "academy/faq.tsx",
+      "source_file": "components/academy/FAQ.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "components_academy_finalcta",
       "label": "FinalCta.tsx",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "finalcta.tsx",
       "source_file": "components/academy/FinalCta.tsx",
@@ -7699,7 +7700,7 @@
       "label": "academy/Pricing.tsx",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "academy/pricing.tsx",
       "source_file": "components/academy/Pricing.tsx",
@@ -7710,10 +7711,43 @@
       "label": "StickyCta.tsx",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "stickycta.tsx",
       "source_file": "components/academy/StickyCta.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_academy_teaching",
+      "label": "Teaching.tsx",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "teaching.tsx",
+      "source_file": "components/academy/Teaching.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_academy_teaching_stepicons",
+      "label": "stepIcons",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "stepicons",
+      "source_file": "components/academy/Teaching.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "components_analytics_viewcontent",
+      "label": "ViewContent.tsx",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "viewcontent.tsx",
+      "source_file": "components/analytics/ViewContent.tsx",
       "source_location": "L1"
     },
     {
@@ -7721,7 +7755,7 @@
       "label": "WhatsAppCta.tsx",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "whatsappcta.tsx",
       "source_file": "components/analytics/WhatsAppCta.tsx",
@@ -7732,7 +7766,7 @@
       "label": "WhatsAppIcon.tsx",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "whatsappicon.tsx",
       "source_file": "components/WhatsAppIcon.tsx",
@@ -7743,7 +7777,7 @@
       "label": "WhatsAppWidget.tsx",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "whatsappwidget.tsx",
       "source_file": "components/WhatsAppWidget.tsx",
@@ -7754,7 +7788,7 @@
       "label": "academy.ts",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "academy.ts",
       "source_file": "lib/academy.ts",
@@ -7765,7 +7799,7 @@
       "label": "ACADEMY_WHATSAPP_MESSAGE",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "academy_whatsapp_message",
       "source_file": "lib/academy.ts",
@@ -7776,7 +7810,7 @@
       "label": "ACADEMY_WHATSAPP_NUMBER",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "academy_whatsapp_number",
       "source_file": "lib/academy.ts",
@@ -7787,10 +7821,21 @@
       "label": "analytics.ts",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "analytics.ts",
       "source_file": "lib/analytics.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_analytics_test",
+      "label": "analytics.test.ts",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "analytics.test.ts",
+      "source_file": "lib/analytics.test.ts",
       "source_location": "L1"
     },
     {
@@ -7798,18 +7843,29 @@
       "label": "COURSE_SLUGS",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "course_slugs",
       "source_file": "lib/courses.ts",
       "source_location": "L3"
     },
     {
+      "id": "lib_i18n_translations",
+      "label": "translations",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "academy/page.tsx",
+      "file_type": "code",
+      "norm_label": "translations",
+      "source_file": "lib/i18n.ts",
+      "source_location": "L501"
+    },
+    {
       "id": "lib_pricing",
       "label": "pricing.ts",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "pricing.ts",
       "source_file": "lib/pricing.ts",
@@ -7820,7 +7876,7 @@
       "label": "PER_SESSION_MONTHLY",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "per_session_monthly",
       "source_file": "lib/pricing.ts",
@@ -7831,7 +7887,7 @@
       "label": "PER_SESSION_TERM",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "per_session_term",
       "source_file": "lib/pricing.ts",
@@ -7842,7 +7898,7 @@
       "label": "PRICING",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "pricing",
       "source_file": "lib/pricing.ts",
@@ -7853,7 +7909,7 @@
       "label": "TERM_LIST_COST",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "term_list_cost",
       "source_file": "lib/pricing.ts",
@@ -7864,7 +7920,7 @@
       "label": "TERM_SAVING",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "term_saving",
       "source_file": "lib/pricing.ts",
@@ -7875,7 +7931,7 @@
       "label": "TERM_SESSIONS",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "term_sessions",
       "source_file": "lib/pricing.ts",
@@ -7886,7 +7942,7 @@
       "label": "pricing.test.ts",
       "_origin": "ast",
       "community": 6,
-      "community_name": "academy/Pricing.tsx",
+      "community_name": "academy/page.tsx",
       "file_type": "code",
       "norm_label": "pricing.test.ts",
       "source_file": "lib/pricing.test.ts",
@@ -8793,7 +8849,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L108",
+      "source_location": "L100",
       "weight": 1.0
     },
     {
@@ -8805,7 +8861,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L149",
+      "source_location": "L141",
       "weight": 1.0
     },
     {
@@ -8817,7 +8873,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L273",
+      "source_location": "L265",
       "weight": 1.0
     },
     {
@@ -8829,7 +8885,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L301",
+      "source_location": "L295",
       "weight": 1.0
     },
     {
@@ -12069,7 +12125,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L5",
+      "source_location": "L4",
       "weight": 1.0
     },
     {
@@ -12081,7 +12137,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L7",
+      "source_location": "L6",
       "weight": 1.0
     },
     {
@@ -12093,7 +12149,55 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "app/shop/tih-kawooo/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_page",
+      "target": "app_shop_tih_kawooo_theme_productthemestyle",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/shop/tih-kawooo/page.tsx",
       "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_thank_you_page",
+      "target": "lib_products_tih_kawooo_tih_kawooo_product",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_thank_you_page",
+      "target": "app_shop_tih_kawooo_theme_productthemestyle",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_theme",
+      "target": "lib_products_tih_kawooo_tih_kawooo_product",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/shop/tih-kawooo/theme.ts",
+      "source_location": "L2",
       "weight": 1.0
     },
     {
@@ -16018,7 +16122,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L5",
+      "source_location": "L4",
       "weight": 1.0
     },
     {
@@ -16030,7 +16134,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L7",
+      "source_location": "L6",
       "weight": 1.0
     },
     {
@@ -16042,7 +16146,55 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "app/shop/tih-kawooo/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_page",
+      "target": "app_shop_tih_kawooo_theme",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/shop/tih-kawooo/page.tsx",
       "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_thank_you_page",
+      "target": "lib_products_tih_kawooo",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_thank_you_page",
+      "target": "app_shop_tih_kawooo_theme",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_theme",
+      "target": "lib_products_tih_kawooo",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/shop/tih-kawooo/theme.ts",
+      "source_location": "L2",
       "weight": 1.0
     },
     {
@@ -18813,7 +18965,7 @@
     },
     {
       "source": "app_shop_tih_kawooo_order_form",
-      "target": "app_shop_tih_kawooo_order_form_successfulorderdetails",
+      "target": "app_shop_tih_kawooo_order_form_orderresult",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -18824,24 +18976,13 @@
     },
     {
       "source": "app_shop_tih_kawooo_order_form",
-      "target": "app_shop_tih_kawooo_order_form_orderresult",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L23",
-      "weight": 1.0
-    },
-    {
-      "source": "app_shop_tih_kawooo_order_form",
       "target": "app_shop_tih_kawooo_order_form_orderresponse",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L28",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -18852,7 +18993,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L34",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -18863,7 +19004,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L36",
+      "source_location": "L27",
       "weight": 1.0
     },
     {
@@ -18874,7 +19015,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L68",
+      "source_location": "L59",
       "weight": 1.0
     },
     {
@@ -18885,7 +19026,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L84",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -18896,7 +19037,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L91",
+      "source_location": "L82",
       "weight": 1.0
     },
     {
@@ -18907,7 +19048,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L212",
+      "source_location": "L204",
       "weight": 1.0
     },
     {
@@ -18923,24 +19064,13 @@
     },
     {
       "source": "app_shop_tih_kawooo_page",
-      "target": "app_shop_tih_kawooo_page_metadata",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L110",
-      "weight": 1.0
-    },
-    {
-      "source": "app_shop_tih_kawooo_page",
       "target": "app_shop_tih_kawooo_page_tihkawooolandingpage",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L119",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -18978,24 +19108,13 @@
     },
     {
       "source": "app_shop_tih_kawooo_page",
-      "target": "app_shop_tih_kawooo_page_productthemestyle",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L45",
-      "weight": 1.0
-    },
-    {
-      "source": "app_shop_tih_kawooo_page",
       "target": "app_shop_tih_kawooo_page_assuranceiconname",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L54",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -19006,7 +19125,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L56",
+      "source_location": "L38",
       "weight": 1.0
     },
     {
@@ -19017,7 +19136,73 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/shop/tih-kawooo/page.tsx",
-      "source_location": "L95",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_page",
+      "target": "app_shop_tih_kawooo_page_metadata",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/shop/tih-kawooo/page.tsx",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_thank_you_page",
+      "target": "app_shop_tih_kawooo_thank_you_page_arabic",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_thank_you_page",
+      "target": "app_shop_tih_kawooo_thank_you_page_metadata",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_thank_you_page",
+      "target": "app_shop_tih_kawooo_thank_you_page_thankyoupageprops",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_thank_you_page",
+      "target": "app_shop_tih_kawooo_thank_you_page_thankyoupage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/shop/tih-kawooo/thank-you/page.tsx",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "app_shop_tih_kawooo_theme",
+      "target": "app_shop_tih_kawooo_theme_productthemestyle",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/shop/tih-kawooo/theme.ts",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -23424,5 +23609,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "acb274d18001aaf6633ae76c20f604ee24b17a48"
+  "built_at_commit": "885b89e50adab2003ecb7792dad883703f20c964"
 }

@@ -1,4 +1,3 @@
-import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Cormorant_Garamond, Noto_Naskh_Arabic } from "next/font/google";
@@ -6,6 +5,7 @@ import OrderForm from "./order-form";
 import styles from "./page.module.css";
 import { TIH_KAWOOO_PRODUCT } from "@/lib/products/tih-kawooo";
 import TihKawoooMetaPixel from "@/components/TihKawoooMetaPixel";
+import { productThemeStyle } from "./theme";
 
 const arabic = Noto_Naskh_Arabic({
   subsets: ["arabic"],
@@ -32,24 +32,6 @@ const COMBINED_IMAGE = {
   width: 1024,
   height: 19739,
 } as const;
-
-type ProductThemeStyle = CSSProperties & {
-  "--tih-beige": string;
-  "--tih-warm-brown": string;
-  "--tih-deep-purple": string;
-  "--tih-sage-green": string;
-  "--tih-warm-white": string;
-  "--tih-dark-charcoal": string;
-};
-
-const productThemeStyle: ProductThemeStyle = {
-  "--tih-beige": TIH_KAWOOO_PRODUCT.brand.colors.beige,
-  "--tih-warm-brown": TIH_KAWOOO_PRODUCT.brand.colors.warmBrown,
-  "--tih-deep-purple": TIH_KAWOOO_PRODUCT.brand.colors.deepPurple,
-  "--tih-sage-green": TIH_KAWOOO_PRODUCT.brand.colors.sageGreen,
-  "--tih-warm-white": TIH_KAWOOO_PRODUCT.brand.colors.warmWhite,
-  "--tih-dark-charcoal": TIH_KAWOOO_PRODUCT.brand.colors.darkCharcoal,
-};
 
 type AssuranceIconName = "support" | "delivery" | "cash";
 

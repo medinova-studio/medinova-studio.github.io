@@ -656,6 +656,30 @@
   font-weight: 700;
 }
 
+.thankYouLink {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border-radius: 11px;
+  background: var(--form-green);
+  color: var(--form-surface);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: filter 150ms ease;
+}
+
+.thankYouLink:hover {
+  filter: brightness(0.92);
+}
+
+.thankYouLink:focus-visible {
+  outline: 3px solid var(--form-focus);
+  outline-offset: 3px;
+}
+
 .errorMessage {
   margin: 0;
   padding: 12px 14px;
