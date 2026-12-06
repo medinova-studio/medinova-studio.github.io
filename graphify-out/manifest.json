@@ -1056,9 +1056,9 @@
     "semantic_hash": ""
   },
   "app/shop/tih-kawooo/page.tsx": {
-    "mtime": 1796318385.5957665,
-    "seen": 1796318432.6344926,
-    "ast_hash": "500204a6bf1183b2cd03402eb8f32cb6",
+    "mtime": 1796579028.8611548,
+    "seen": 1796579077.9020689,
+    "ast_hash": "fdc05cda7f10e28ed1a16fc8f61e972e",
     "semantic_hash": ""
   },
   "lib/googleSheetsOrders.ts": {
@@ -1158,8 +1158,8 @@
     "semantic_hash": ""
   },
   "components/TihKawoooMetaPixel.tsx": {
-    "mtime": 1796314321.7149026,
-    "seen": 1796314346.7795453,
+    "mtime": 1796322502.4134383,
+    "seen": 1796322516.3647888,
     "ast_hash": "c5f51298abe3653930bda3269a1c6112",
     "semantic_hash": ""
   },
@@ -1181,10 +1181,10 @@
     "ast_hash": "459f0527cb45fd012f5ea0accd146d84",
     "semantic_hash": ""
   },
-  ".playwright-mcp/page-2026-12-03T17-05-59-391Z.yml": {
-    "mtime": 1796317559.3932183,
-    "seen": 1796318432.6347795,
-    "ast_hash": "8b8fab27880a3148ba6fc446bfb21f93",
+  "app/shop/tih-kawooo/product-whatsapp-button.tsx": {
+    "mtime": 1796579028.8541553,
+    "seen": 1796579077.9020717,
+    "ast_hash": "7382cb0da9dcc65d7c15241a2ef3fa36",
     "semantic_hash": ""
   }
 }

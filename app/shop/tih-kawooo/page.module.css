@@ -118,9 +118,52 @@
   border: 0;
 }
 
+.whatsappButton {
+  position: fixed;
+  z-index: 50;
+  right: 18px;
+  bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border: 3px solid var(--tih-warm-white);
+  border-radius: 50%;
+  background: #25d366;
+  box-shadow: 0 5px 16px rgb(41 36 51 / 24%);
+  color: #fff;
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease;
+}
+
+.whatsappButton:hover {
+  transform: scale(1.06);
+  background: #1fb458;
+}
+
+.whatsappButton:active {
+  transform: scale(0.96);
+}
+
+.whatsappButton:focus-visible {
+  outline: 3px solid var(--tih-deep-purple);
+  outline-offset: 4px;
+}
+
+.whatsappIcon {
+  width: 31px;
+  height: 31px;
+}
+
 @media (max-width: 480px) {
   .assuranceSection {
     padding-inline: 14px;
+  }
+
+  .whatsappButton {
+    right: 14px;
+    bottom: calc(88px + env(safe-area-inset-bottom, 0px));
   }
 
   .assuranceItem {

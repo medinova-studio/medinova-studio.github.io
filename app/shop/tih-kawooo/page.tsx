@@ -5,6 +5,7 @@ import OrderForm from "./order-form";
 import styles from "./page.module.css";
 import { TIH_KAWOOO_PRODUCT } from "@/lib/products/tih-kawooo";
 import TihKawoooMetaPixel from "@/components/TihKawoooMetaPixel";
+import ProductWhatsAppButton from "./product-whatsapp-button";
 import { productThemeStyle } from "./theme";
 
 const arabic = Noto_Naskh_Arabic({
@@ -186,6 +187,7 @@ export default function TihKawoooLandingPage() {
         </section>
       </main>
       <TihKawoooMetaPixel />
+      <ProductWhatsAppButton />
     </>
   );
 }
