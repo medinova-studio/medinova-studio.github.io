@@ -1,11 +1,11 @@
 {
-  "0": "academy/page.tsx",
+  "0": "jsonLd.ts",
   "1": "compilerOptions",
   "2": "dependencies",
   "3": "DESIGN.md",
   "4": "devDependencies",
   "5": "shop/[slug]/page.tsx",
-  "6": "academy/Pricing.tsx",
+  "6": "courses/[slug]/page.tsx",
   "7": "vercel.json",
   "8": "graphify.js",
   "9": "next.config.mjs",
@@ -16,7 +16,7 @@
   "14": "Web Deployment Diagnostics",
   "15": "opencode.json",
   "16": "AGENTS.md",
-  "17": "blog.ts",
+  "17": "gtaBlog.ts",
   "18": "Handoff — Medinova Academy funnel audit + build",
   "19": "proxy.ts",
   "20": "agency-contact/route.ts",
@@ -41,5 +41,10 @@
   "39": "LanguageSuggestion.tsx",
   "40": "i18n.ts",
   "41": "alternatesFor",
-  "42": "Footer.tsx"
+  "42": "Footer.tsx",
+  "43": "blog.ts",
+  "44": "courses.ts",
+  "45": "who-we-are/page.tsx",
+  "46": "blog/[slug]/page.tsx",
+  "47": "gameListSchema"
 }

@@ -54,8 +54,8 @@
     "semantic_hash": ""
   },
   "next-env.d.ts": {
-    "mtime": 1796307994.3932383,
-    "seen": 1796309481.971157,
+    "mtime": 1796579263.6806405,
+    "seen": 1796580978.9259408,
     "ast_hash": "0e4a65e8b2b9aa3ed0f8957b9406bd41",
     "semantic_hash": ""
   },
@@ -90,9 +90,9 @@
     "semantic_hash": ""
   },
   "vercel.json": {
-    "mtime": 1795369422.7263417,
-    "seen": 1795369500.0336382,
-    "ast_hash": "26ee23bfc810ae882003ec9e75f699fc",
+    "mtime": 1796580960.463979,
+    "seen": 1796580978.9259698,
+    "ast_hash": "7845aba42923fa5b254605c97a97c140",
     "semantic_hash": ""
   },
   "components/GameServices.tsx": {
@@ -240,8 +240,8 @@
     "semantic_hash": ""
   },
   "public/robots.txt": {
-    "mtime": 1796315291.3289769,
-    "seen": 1796318432.634799,
+    "mtime": 1796579738.0001693,
+    "seen": 1796580978.9260898,
     "ast_hash": "2f3eb077b3c22f83d0d4cbcc72cbfee9",
     "semantic_hash": ""
   },
@@ -1056,9 +1056,9 @@
     "semantic_hash": ""
   },
   "app/shop/tih-kawooo/page.tsx": {
-    "mtime": 1796318385.5957665,
-    "seen": 1796318432.6344926,
-    "ast_hash": "500204a6bf1183b2cd03402eb8f32cb6",
+    "mtime": 1796579028.8611548,
+    "seen": 1796579077.9020689,
+    "ast_hash": "fdc05cda7f10e28ed1a16fc8f61e972e",
     "semantic_hash": ""
   },
   "lib/googleSheetsOrders.ts": {
@@ -1179,6 +1179,12 @@
     "mtime": 1796318385.5907652,
     "seen": 1796318432.6344972,
     "ast_hash": "459f0527cb45fd012f5ea0accd146d84",
+    "semantic_hash": ""
+  },
+  "app/shop/tih-kawooo/product-whatsapp-button.tsx": {
+    "mtime": 1796579028.8541553,
+    "seen": 1796579077.9020717,
+    "ast_hash": "7382cb0da9dcc65d7c15241a2ef3fa36",
     "semantic_hash": ""
   }
 }

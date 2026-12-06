@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Cormorant_Garamond, Noto_Naskh_Arabic } from "next/font/google";
+import { Noto_Naskh_Arabic } from "next/font/google";
 import OrderForm from "./order-form";
 import styles from "./page.module.css";
 import { TIH_KAWOOO_PRODUCT } from "@/lib/products/tih-kawooo";
@@ -12,13 +12,6 @@ const arabic = Noto_Naskh_Arabic({
   subsets: ["arabic"],
   weight: ["400", "500", "600", "700"],
   variable: "--font-tih-arabic",
-  display: "swap",
-});
-
-const english = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-tih-english",
   display: "swap",
 });
 
@@ -103,7 +96,7 @@ export default function TihKawoooLandingPage() {
   return (
     <>
       <main
-        className={`${styles.page} ${arabic.variable} ${english.variable}`}
+        className={`${styles.page} ${arabic.variable}`}
         style={productThemeStyle}
         dir="rtl"
       >

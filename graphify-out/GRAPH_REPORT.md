@@ -1,27 +1,27 @@
 # Graph Report - medinova-studio.github.io  (2026-12-06)
 
 ## Corpus Check
-- 126 files · ~485,644 words
+- 126 files · ~485,627 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 700 nodes · 1344 edges · 43 communities (31 shown, 7 thin omitted)
+- 699 nodes · 1343 edges · 48 communities (36 shown, 7 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 4 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6103df32`
+- Built from commit: `e5b343b1`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- academy/page.tsx
+- jsonLd.ts
 - compilerOptions
 - dependencies
 - DESIGN.md
 - devDependencies
 - shop/[slug]/page.tsx
-- academy/Pricing.tsx
+- courses/[slug]/page.tsx
 - vercel.json
 - graphify.js
 - next.config.mjs
@@ -32,7 +32,7 @@
 - Web Deployment Diagnostics
 - opencode.json
 - AGENTS.md
-- blog.ts
+- gtaBlog.ts
 - Handoff — Medinova Academy funnel audit + build
 - proxy.ts
 - agency-contact/route.ts
@@ -53,6 +53,11 @@
 - i18n.ts
 - alternatesFor
 - Footer.tsx
+- blog.ts
+- courses.ts
+- who-we-are/page.tsx
+- blog/[slug]/page.tsx
+- gameListSchema
 
 ## God Nodes (most connected - your core abstractions)
 1. `useLang()` - 67 edges
@@ -69,23 +74,23 @@
 ## Surprising Connections (you probably didn't know these)
 - `generateMetadata()` --calls--> `alternatesFor()`  [EXTRACTED]
   app/[lang]/academy/courses/[slug]/page.tsx → lib/metadata.ts
-- `RootLayout()` --calls--> `graphSchema()`  [EXTRACTED]
-  app/[lang]/layout.tsx → lib/jsonLd.ts
 - `generateMetadata()` --calls--> `buildPageMetadata()`  [EXTRACTED]
-  app/[lang]/who-we-are/page.tsx → lib/metadata.ts
+  app/[lang]/privacy/page.tsx → lib/metadata.ts
+- `ShopPage()` --calls--> `activeShopProducts()`  [EXTRACTED]
+  app/[lang]/shop/page.tsx → lib/shop.ts
+- `CoursePage()` --calls--> `isCourseSlug()`  [EXTRACTED]
+  app/[lang]/academy/courses/[slug]/page.tsx → lib/courses.ts
 - `generateMetadata()` --calls--> `buildPageMetadata()`  [EXTRACTED]
   app/[lang]/academy/page.tsx → lib/metadata.ts
-- `generateMetadata()` --calls--> `buildPageMetadata()`  [EXTRACTED]
-  app/[lang]/agency/page.tsx → lib/metadata.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (43 total, 7 thin omitted)
+## Communities (48 total, 7 thin omitted)
 
-### Community 0 - "academy/page.tsx"
-Cohesion: 0.06
-Nodes (56): COURSE_ACCENTS, COURSE_IMAGES, CoursePage(), generateMetadata(), PageProps, AcademyPage(), AgencyPage(), BlogPostPage() (+48 more)
+### Community 0 - "jsonLd.ts"
+Cohesion: 0.15
+Nodes (18): AcademyPage(), AgencyPage(), RootLayout(), ACADEMY_ID, academyNode(), academySchema(), faqSchema(), FOUNDER_ID (+10 more)
 
 ### Community 1 - "compilerOptions"
 Cohesion: 0.07
@@ -104,12 +109,12 @@ Cohesion: 0.05
 Nodes (39): autoprefixer, eslint, eslint-config-next, devDependencies, autoprefixer, eslint, eslint-config-next, next-sitemap (+31 more)
 
 ### Community 5 - "shop/[slug]/page.tsx"
-Cohesion: 0.16
-Nodes (16): PageProps, ShopPage(), dynamicParams, generateMetadata(), generateStaticParams(), PageProps, ProductPage(), PRICE_LOCALES (+8 more)
+Cohesion: 0.18
+Nodes (14): dynamicParams, generateMetadata(), generateStaticParams(), PageProps, ProductPage(), PRICE_LOCALES, ProductPageTemplate(), Props (+6 more)
 
-### Community 6 - "academy/Pricing.tsx"
-Cohesion: 0.12
-Nodes (36): ProductWhatsAppButton(), COURSE_IMAGES, Courses(), FinalCta(), handleSubmit(), Pricing(), trackCheckout(), StickyCta() (+28 more)
+### Community 6 - "courses/[slug]/page.tsx"
+Cohesion: 0.10
+Nodes (42): COURSE_ACCENTS, COURSE_IMAGES, generateMetadata(), PageProps, ProductWhatsAppButton(), COURSE_IMAGES, Courses(), FinalCta() (+34 more)
 
 ### Community 7 - "vercel.json"
 Cohesion: 0.33
@@ -127,9 +132,9 @@ Nodes (4): lsp, plugin, $schema, .opencode/plugins/graphify.js
 Cohesion: 0.50
 Nodes (3): graphify, This is NOT the Next.js you know, UI Design
 
-### Community 17 - "blog.ts"
-Cohesion: 0.09
-Nodes (23): AR, BlogPost, BlogSection, EN, FR, HERO, RELATED_STOP_WORDS, relatedBlogPostsFor() (+15 more)
+### Community 17 - "gtaBlog.ts"
+Cohesion: 0.13
+Nodes (13): AR, COVER_ART_REVEAL, EN, EXTENDED_LOOK, EXTRA_SECTIONS, FR, GTA_MEDIA, GtaDraft (+5 more)
 
 ### Community 18 - "Handoff — Medinova Academy funnel audit + build"
 Cohesion: 0.22
@@ -160,16 +165,16 @@ Cohesion: 0.29
 Nodes (5): logoPng, logoSvgPath, match, root, svg
 
 ### Community 28 - "useLang"
-Cohesion: 0.08
-Nodes (42): AnnouncementBar(), Hero(), trustIcons, itemIcons, Why(), GAME_IMAGES, Work(), buildSchema() (+34 more)
+Cohesion: 0.07
+Nodes (47): About(), AnnouncementBar(), FAQ(), Founder(), Hero(), trustIcons, stepIcons, Teaching() (+39 more)
 
 ### Community 29 - "tih-kawooo/page.tsx"
 Cohesion: 0.05
-Nodes (43): ERROR_STATUS, POST(), runtime, ERROR_STATUS, POST(), runtime, ERROR_MESSAGES, FormIconName (+35 more)
+Nodes (42): ERROR_STATUS, POST(), runtime, ERROR_STATUS, POST(), runtime, ERROR_MESSAGES, FormIconName (+34 more)
 
 ### Community 30 - "[lang]/layout.tsx"
 Cohesion: 0.15
-Nodes (12): geist, geistMono, jakarta, RootLayout(), viewport, SiteChrome(), Navbar(), ProductCard (+4 more)
+Nodes (12): geist, geistMono, jakarta, viewport, CookieConsent(), SiteChrome(), Navbar(), ProductCard (+4 more)
 
 ### Community 31 - "ConsentAnalytics.tsx"
 Cohesion: 0.27
@@ -192,40 +197,60 @@ Cohesion: 0.40
 Nodes (3): ERROR_MESSAGES, ShopConnectionTestPage(), TestResult
 
 ### Community 39 - "LanguageSuggestion.tsx"
-Cohesion: 0.25
-Nodes (9): CookieConsent(), COPY, detectLang(), FLAGS, hasLangCookie(), LANGUAGE_PROMPT_DISMISSED_EVENT, LANGUAGE_PROMPT_KEY, LanguageSuggestion() (+1 more)
+Cohesion: 0.29
+Nodes (8): COPY, detectLang(), FLAGS, hasLangCookie(), LANGUAGE_PROMPT_DISMISSED_EVENT, LANGUAGE_PROMPT_KEY, LanguageSuggestion(), NATIVE_LABELS
 
 ### Community 40 - "i18n.ts"
-Cohesion: 0.33
-Nodes (5): AcademyTranslation, DATE_LOCALES, Lang, Translation, translations
+Cohesion: 0.29
+Nodes (6): generateMetadata(), AcademyTranslation, DATE_LOCALES, Lang, Translation, translations
 
 ### Community 41 - "alternatesFor"
-Cohesion: 0.38
-Nodes (6): BlogPage(), generateMetadata(), PageProps, generateMetadata(), blogPostsFor(), alternatesFor()
+Cohesion: 0.27
+Nodes (8): BlogPage(), generateMetadata(), PageProps, generateMetadata(), PageProps, ShopPage(), blogPostsFor(), alternatesFor()
 
 ### Community 42 - "Footer.tsx"
 Cohesion: 0.48
 Nodes (6): ACADEMY_HREFS(), AGENCY_HREFS(), Footer(), GAME_DEV_HREFS(), LEGAL_HREFS(), SOCIAL_LINKS
 
+### Community 43 - "blog.ts"
+Cohesion: 0.18
+Nodes (11): ALL_BLOG_SLUGS, AR, BlogPost, BlogSection, EN, FR, HERO, RELATED_STOP_WORDS (+3 more)
+
+### Community 44 - "courses.ts"
+Cohesion: 0.27
+Nodes (8): AR, COURSE_CATALOG, COURSE_SLUGS, CourseDetail, CourseMap, EN, FR, isCourseSlug()
+
+### Community 45 - "who-we-are/page.tsx"
+Cohesion: 0.31
+Nodes (7): CoursePage(), WhoWeArePage(), JsonLd(), JsonLdProps, breadcrumbSchema(), courseSchema(), personSchema()
+
+### Community 46 - "blog/[slug]/page.tsx"
+Cohesion: 0.36
+Nodes (6): BlogPostPage(), generateMetadata(), PageProps, BLOG_POSTS, blogPostBySlug(), articleSchema()
+
+### Community 47 - "gameListSchema"
+Cohesion: 0.40
+Nodes (5): GameDevelopmentPage(), Home(), gameDevServiceSchema(), gameListSchema(), gameNode()
+
 ## Knowledge Gaps
-- **290 isolated node(s):** `$schema`, `.opencode/plugins/graphify.js`, `lsp`, `COURSE_IMAGES`, `COURSE_ACCENTS` (+285 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 326 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **289 isolated node(s):** `$schema`, `.opencode/plugins/graphify.js`, `lsp`, `COURSE_IMAGES`, `COURSE_ACCENTS` (+284 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 325 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **7 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `useLang()` connect `useLang` to `academy/page.tsx`, `academy/Pricing.tsx`, `LanguageSuggestion.tsx`, `Footer.tsx`, `[lang]/layout.tsx`?**
+- **Why does `useLang()` connect `useLang` to `Footer.tsx`, `[lang]/layout.tsx`, `courses/[slug]/page.tsx`, `LanguageSuggestion.tsx`?**
   _High betweenness centrality (0.036) - this node is a cross-community bridge._
-- **Why does `Lang` connect `i18n.ts` to `academy/page.tsx`, `metadata.ts`, `shop/[slug]/page.tsx`, `academy/Pricing.tsx`, `LanguageSuggestion.tsx`, `alternatesFor`, `blog.ts`, `useLang`, `[lang]/layout.tsx`?**
+- **Why does `Lang` connect `i18n.ts` to `jsonLd.ts`, `metadata.ts`, `shop/[slug]/page.tsx`, `courses/[slug]/page.tsx`, `LanguageSuggestion.tsx`, `alternatesFor`, `blog.ts`, `courses.ts`, `who-we-are/page.tsx`, `blog/[slug]/page.tsx`, `gtaBlog.ts`, `useLang`, `[lang]/layout.tsx`?**
   _High betweenness centrality (0.035) - this node is a cross-community bridge._
 - **What connects `$schema`, `.opencode/plugins/graphify.js`, `lsp` to the rest of the system?**
-  _290 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `academy/page.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.05541346973572037 - nodes in this community are weakly interconnected._
+  _289 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._
 - **Should `dependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.06060606060606061 - nodes in this community are weakly interconnected._
 - **Should `DESIGN.md` be split into smaller, more focused modules?**
   _Cohesion score 0.05128205128205128 - nodes in this community are weakly interconnected._
+- **Should `devDependencies` be split into smaller, more focused modules?**
+  _Cohesion score 0.05 - nodes in this community are weakly interconnected._
