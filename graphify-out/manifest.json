@@ -1056,9 +1056,9 @@
     "semantic_hash": ""
   },
   "app/shop/tih-kawooo/page.tsx": {
-    "mtime": 1796581147.3448524,
-    "seen": 1796581183.5741327,
-    "ast_hash": "35405720cf2e8afd334585815a49d000",
+    "mtime": 1797020566.525062,
+    "seen": 1797020596.696414,
+    "ast_hash": "9816ba1568a565be75515a190c083430",
     "semantic_hash": ""
   },
   "lib/googleSheetsOrders.ts": {
@@ -1179,12 +1179,6 @@
     "mtime": 1796318385.5907652,
     "seen": 1796318432.6344972,
     "ast_hash": "459f0527cb45fd012f5ea0accd146d84",
-    "semantic_hash": ""
-  },
-  "app/shop/tih-kawooo/product-whatsapp-button.tsx": {
-    "mtime": 1796579028.8541553,
-    "seen": 1796579077.9020717,
-    "ast_hash": "7382cb0da9dcc65d7c15241a2ef3fa36",
     "semantic_hash": ""
   }
 }
