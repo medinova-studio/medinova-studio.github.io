@@ -714,9 +714,9 @@
     "semantic_hash": ""
   },
   "lib/analytics.ts": {
-    "mtime": 1797604900.377712,
-    "seen": 1797604934.7937796,
-    "ast_hash": "c56737df13baf1c275c1cbc7cfc3ca95",
+    "mtime": 1797616035.5640945,
+    "seen": 1797616060.3040876,
+    "ast_hash": "100408819f373213ddc0f946f5c677d5",
     "semantic_hash": ""
   },
   "components/LanguageSuggestion.tsx": {
@@ -1164,9 +1164,9 @@
     "semantic_hash": ""
   },
   "lib/analytics.test.ts": {
-    "mtime": 1797604900.5867116,
-    "seen": 1797604934.7937775,
-    "ast_hash": "e6ffe53793d9985f78917ac82362202b",
+    "mtime": 1797616035.5730913,
+    "seen": 1797616060.3040855,
+    "ast_hash": "2fe11229154c5ca563f290f847900182",
     "semantic_hash": ""
   },
   "app/shop/tih-kawooo/thank-you/page.tsx": {
@@ -1182,9 +1182,9 @@
     "semantic_hash": ""
   },
   "components/TihKawoooTikTokPixel.tsx": {
-    "mtime": 1797604757.7584667,
-    "seen": 1797604797.114873,
-    "ast_hash": "272ab60632330f579d3cd2d0cc6823d3",
+    "mtime": 1797616035.5690935,
+    "seen": 1797616060.3040164,
+    "ast_hash": "16076ea6c3f9671dcd6f63083d9362c5",
     "semantic_hash": ""
   }
 }

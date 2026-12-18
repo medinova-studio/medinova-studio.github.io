@@ -547,7 +547,7 @@
       "file_type": "code",
       "norm_label": "window",
       "source_file": "lib/analytics.ts",
-      "source_location": "L245"
+      "source_location": "L238"
     },
     {
       "id": "lib_pricing_pricingplan",
@@ -692,7 +692,7 @@
       "file_type": "code",
       "norm_label": "trackviewcontent()",
       "source_file": "lib/analytics.ts",
-      "source_location": "L120"
+      "source_location": "L113"
     },
     {
       "id": "lib_jsonld_academynode",
@@ -1772,7 +1772,7 @@
       "file_type": "code",
       "norm_label": "trackpurchase()",
       "source_file": "lib/analytics.ts",
-      "source_location": "L204"
+      "source_location": "L197"
     },
     {
       "id": "lib_googlesheetsorders_appendgooglesheetsorder",
@@ -2192,7 +2192,7 @@
       "file_type": "code",
       "norm_label": "trackpageview()",
       "source_file": "lib/analytics.ts",
-      "source_location": "L96"
+      "source_location": "L89"
     },
     {
       "id": "app_lang_academy_courses_slug_page_coursepage",
@@ -2768,7 +2768,7 @@
       "file_type": "code",
       "norm_label": "trackinitiatecheckout()",
       "source_file": "lib/analytics.ts",
-      "source_location": "L165"
+      "source_location": "L158"
     },
     {
       "id": "lib_analytics_trackleadonce",
@@ -8885,7 +8885,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/shop/tih-kawooo/order-form.tsx",
-      "source_location": "L294",
+      "source_location": "L265",
       "weight": 1.0
     },
     {
@@ -20569,7 +20569,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/analytics.ts",
-      "source_location": "L120",
+      "source_location": "L113",
       "weight": 1.0
     },
     {
@@ -20580,7 +20580,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/analytics.ts",
-      "source_location": "L165",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
@@ -20591,7 +20591,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/analytics.ts",
-      "source_location": "L204",
+      "source_location": "L197",
       "weight": 1.0
     },
     {
@@ -20602,7 +20602,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/analytics.ts",
-      "source_location": "L245",
+      "source_location": "L238",
       "weight": 1.0
     },
     {
@@ -20657,7 +20657,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/analytics.ts",
-      "source_location": "L96",
+      "source_location": "L89",
       "weight": 1.0
     },
     {

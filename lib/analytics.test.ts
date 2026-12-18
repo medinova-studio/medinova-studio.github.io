@@ -1,11 +1,24 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { trackLead, trackPurchase } from "@/lib/analytics";
+import { filterTikTokContents, trackLead, trackPurchase } from "@/lib/analytics";
 
 afterEach(() => {
   vi.unstubAllGlobals();
 });
 
 describe("order analytics", () => {
+  it("filters TikTok contents without a non-empty string content_id", () => {
+    expect(
+      filterTikTokContents([
+        { content_id: " melatonine30 " },
+        { content_id: "" },
+        { content_id: "   " },
+        { content_id: null },
+        { price: 199 },
+        null,
+      ])
+    ).toEqual([{ content_id: "melatonine30" }]);
+  });
+
   it("tracks a lead in Meta and GA4 without sending customer fields", () => {
     const fbq = vi.fn();
     const gtag = vi.fn();

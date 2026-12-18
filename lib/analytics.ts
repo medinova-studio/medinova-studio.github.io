@@ -1,7 +1,25 @@
 type AnalyticsEvent = string;
+type TikTokContent = Record<string, unknown> & { content_id: string };
 
 const LEAD_FLAG_KEY = "medinova-fb-lead-sent";
 const LEAD_EVENT_ID_KEY = "medinova-fb-lead-event-id";
+
+function hasTikTokContentId(value: unknown): value is TikTokContent {
+  return (
+    typeof value === "object" &&
+    value !== null &&
+    !Array.isArray(value) &&
+    "content_id" in value &&
+    typeof value.content_id === "string" &&
+    value.content_id.trim().length > 0
+  );
+}
+
+export function filterTikTokContents(contents: readonly unknown[]) {
+  return contents
+    .filter(hasTikTokContentId)
+    .map((content) => ({ ...content, content_id: content.content_id.trim() }));
+}
 
 function getSessionEventId(): string {
   if (typeof window === "undefined") return "";

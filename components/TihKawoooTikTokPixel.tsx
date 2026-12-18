@@ -1,7 +1,21 @@
 import Script from "next/script";
+import { filterTikTokContents } from "@/lib/analytics";
+import { TIH_KAWOOO_PRODUCT } from "@/lib/products/tih-kawooo";
 
 const TIKTOK_PIXEL_ID =
   process.env.NEXT_PUBLIC_TIKTOK_PIXEL_ID ?? "DCIKA23C77U3A586BM30";
+const VIEW_CONTENTS = filterTikTokContents([
+  { content_id: TIH_KAWOOO_PRODUCT.sku },
+]);
+const VIEW_CONTENT_EVENT =
+  VIEW_CONTENTS.length > 0
+    ? `ttq.track('ViewContent', {
+  contents: ${JSON.stringify(VIEW_CONTENTS)},
+  content_type: 'product',
+  value: ${TIH_KAWOOO_PRODUCT.offers[0].priceDh},
+  currency: '${TIH_KAWOOO_PRODUCT.currency.code}'
+});`
+    : "";
 
 export default function TihKawoooTikTokPixel() {
   if (!TIKTOK_PIXEL_ID) return null;
@@ -37,6 +51,7 @@ export default function TihKawoooTikTokPixel() {
   };
   ttq.load('${TIKTOK_PIXEL_ID}');
   ttq.page();
+  ${VIEW_CONTENT_EVENT}
 }(window, document, 'ttq');
 `,
       }}
