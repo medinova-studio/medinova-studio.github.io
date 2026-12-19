@@ -591,7 +591,7 @@ export const translations: Record<Lang, Translation> = {
       subtitle: "Mounir — Founder & Lead Systems Engineer",
       bio: "Specializing in custom Unity C# pipelines, game physics, high-performance WebGL builds, and published mobile titles. Building high-octane interactive experiences directly with publishers, brands, and studio partners.",
       linkedin: "https://www.linkedin.com/in/mouunirdev/",
-      instagram: "https://www.instagram.com/medinova.studio",
+      instagram: "https://www.instagram.com/medinova.academy/",
     },
     portfolio: {
       badge: "Playable & Published",
@@ -1537,7 +1537,7 @@ export const translations: Record<Lang, Translation> = {
       subtitle: "Mounir — Fondateur & Ingénieur Systèmes Principal",
       bio: "Spécialisé dans les pipelines Unity C# sur mesure, la physique de jeu, les builds WebGL haute performance et les titres mobiles publiés. Il crée des expériences interactives à forte adrénaline directement avec éditeurs, marques et partenaires studio.",
       linkedin: "https://www.linkedin.com/in/mouunirdev/",
-      instagram: "https://www.instagram.com/medinova.studio",
+      instagram: "https://www.instagram.com/medinova.academy/",
     },
     portfolio: {
       badge: "Jouable & Publié",
@@ -2483,7 +2483,7 @@ q: "Les cours sont-ils en ligne ou en présentiel ?",
       subtitle: "منير — مؤسس ومهندس أنظمة رئيسي",
       bio: "متخصص في خطوط إنتاج Unity C# المخصصة، وفيزياء الألعاب، وإصدارات WebGL عالية الأداء، والألعاب المنشورة للجوال. يبني تجارب تفاعلية عالية الإثارة مباشرة مع الناشرين والعلامات التجارية وشركاء الاستوديو.",
       linkedin: "https://www.linkedin.com/in/mouunirdev/",
-      instagram: "https://www.instagram.com/medinova.studio",
+      instagram: "https://www.instagram.com/medinova.academy/",
     },
     portfolio: {
       badge: "قابلة للعب ومنشورة",

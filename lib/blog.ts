@@ -55,7 +55,7 @@ const EN: BlogPost[] = [
     slug: "what-age-should-kids-start-coding",
     title: "What Age Should Kids Start Coding?",
     description:
-      "There is no single 'right' age to start coding — but there is a smart way to start. Here's how children develop coding skills from age 7, and what to expect at every stage.",
+      "There is no single right age to start coding. Learn how children build skills from age 7 and what to expect at each stage.",
     date: "2026-03-10",
     category: "Kids & Coding",
     readingTime: "5 min read",
@@ -163,7 +163,7 @@ const EN: BlogPost[] = [
     slug: "coding-classes-for-kids-online-live",
     title: "Coding Courses for Kids — Live Online, Worldwide",
     description:
-      "Looking for live coding classes for kids? Medinova Academy teaches online in small groups, for learners anywhere in the world — what to look for and how to start.",
+      "Compare live online coding classes for kids: what to look for, how small groups work and how to choose a course worldwide.",
     date: "2026-06-08",
     category: "Medinova Academy",
     readingTime: "5 min read",
@@ -235,7 +235,7 @@ const EN: BlogPost[] = [
     slug: "what-is-scratch",
     title: "What Is Scratch? A Visual Programming Language for Kids",
     description:
-      "Scratch is a free visual programming language from MIT that teaches kids real coding logic through drag-and-drop blocks. Here's how it works and why it's the perfect first language.",
+      "Discover how Scratch, MIT's free visual programming language, teaches kids coding logic through blocks, games, stories and animations.",
     date: "2026-07-28",
     category: "Scratch",
     readingTime: "5 min read",
@@ -687,7 +687,7 @@ const FR: BlogPost[] = [
     slug: "what-age-should-kids-start-coding",
     title: "À Quel Âge Commencer la Programmation pour Enfants ?",
     description:
-      "Il n'existe pas d'âge 'idéal' pour commencer à coder — mais il existe une façon intelligente de commencer. Découvrez comment les enfants développent des compétences dès 7 ans.",
+      "Il n'existe pas d'âge idéal pour commencer le code. Découvrez comment les enfants progressent dès 7 ans et les étapes à prévoir.",
     date: "2026-03-10",
     category: "Enfants & Code",
     readingTime: "5 min de lecture",
@@ -759,7 +759,7 @@ const FR: BlogPost[] = [
     slug: "unity-vs-roblox-which-should-kids-learn",
     title: "Unity ou Roblox : Lequel Apprendre pour les Enfants ?",
     description:
-      "Roblox et Unity enseignent tous deux le vrai développement de jeux — mais par des chemins très différents. Un guide pour choisir entre Roblox Studio et Unity C#.",
+      "Roblox et Unity enseignent le développement de jeux par des approches différentes. Comparez Roblox Studio et Unity C# pour choisir.",
     date: "2026-05-15",
     category: "Développement de Jeux",
     readingTime: "6 min de lecture",
@@ -795,7 +795,7 @@ const FR: BlogPost[] = [
     slug: "coding-classes-for-kids-online-live",
     title: "Cours de Code pour Enfants — En Ligne et En Direct, Partout dans le Monde",
     description:
-      "Vous cherchez des cours de code pour enfants ? Medinova Academy enseigne en ligne en petits groupes, pour les apprenants partout dans le monde — ce qu'il faut rechercher et comment commencer.",
+      "Cours de code en direct pour enfants : critères de choix, petits groupes et parcours en ligne accessibles partout dans le monde.",
     date: "2026-06-08",
     category: "Medinova Academy",
     readingTime: "5 min de lecture",
@@ -903,7 +903,7 @@ const FR: BlogPost[] = [
     slug: "what-is-python-programming",
     title: "Qu'est-ce que Python ? Le Langage Idéal pour Commencer le Vrai Code",
     description:
-      "Python est un véritable langage de programmation utilisé par des entreprises comme Google et Netflix. Découvrez pourquoi c'est le premier langage de texte idéal.",
+      "Python est utilisé par Google et Netflix. Découvrez pourquoi il constitue un premier langage de programmation textuel accessible.",
     date: "2026-08-01",
     category: "Python",
     readingTime: "6 min de lecture",
@@ -975,7 +975,7 @@ const FR: BlogPost[] = [
     slug: "what-is-unity-game-development",
     title: "Qu'est-ce que le Développement de Jeux Unity ? Le Moteur Derrière les Vrais Jeux",
     description:
-      "Unity est le moteur professionnel utilisé par les studios du monde entier — et il repose sur C#. Découvrez comment les adolescents apprennent le vrai développement de jeux.",
+      "Unity est un moteur de jeu professionnel basé sur C#. Découvrez comment les adolescents apprennent à créer de vrais jeux.",
     date: "2026-08-10",
     category: "Développement de Jeux",
     readingTime: "7 min de lecture",
@@ -1119,7 +1119,7 @@ const FR: BlogPost[] = [
     slug: "english-coding-classes-for-kids-online",
     title: "Cours de programmation pour enfants en anglais, partout dans le monde | Medinova Academy",
     description:
-      "Cours de programmation pour enfants en anglais et en direct. Scratch, Roblox, Python, développement web et Unity avec Medinova Academy — en ligne, partout dans le monde.",
+      "Cours de programmation en anglais pour enfants : Scratch, Roblox, Python, web et Unity en direct, partout dans le monde.",
     date: "2026-09-16",
     category: "Medinova Academy",
     readingTime: "8 min de lecture",

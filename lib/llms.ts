@@ -157,7 +157,7 @@ ${gamingLines.join("\n")}
 - X: https://x.com/medinovastudio
 - YouTube: https://www.youtube.com/@MedinovaStudio
 - GitHub: https://github.com/medinova-studio
-- Instagram: https://www.instagram.com/medinova.studio
+- Instagram: https://www.instagram.com/medinova.academy/
 - Itch.io: https://medinova.itch.io/
 `;
 }

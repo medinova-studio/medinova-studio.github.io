@@ -6,9 +6,12 @@ import {
   courseSchema,
   academyId,
   FOUNDER_ID,
+  graphSchema,
 } from "@/lib/jsonLd";
 import { llmsTxt } from "@/lib/llms";
 import { localizedPageMeta, localizedSiteMeta } from "@/lib/metadata";
+import { ogCardContent } from "@/lib/og";
+import { activeShopProducts } from "@/lib/shop";
 import { translations } from "@/lib/i18n";
 import { PRICING } from "@/lib/pricing";
 
@@ -22,18 +25,23 @@ const EDUCATION_PATHS = [
   "/terms",
 ];
 
+function expectSearchDescription(description: string, context: string) {
+  expect(description.length, context).toBeGreaterThanOrEqual(25);
+  expect(description.length, context).toBeLessThanOrEqual(160);
+}
+
 describe("SEO metadata", () => {
   it("keeps homepage titles and descriptions within search-friendly lengths", () => {
     for (const lang of ["en", "fr", "ar"] as const) {
       const meta = localizedSiteMeta(lang);
       expect(meta.title.length, `${lang} / title`).toBeLessThanOrEqual(65);
-      expect(meta.description.length, `${lang} / description`).toBeLessThanOrEqual(170);
+      expectSearchDescription(meta.description, `${lang} / description`);
     }
     for (const path of EDUCATION_PATHS) {
       for (const lang of ["en", "fr", "ar"] as const) {
         const meta = localizedPageMeta(lang, path);
         expect(meta.title.length, `${lang} ${path} title`).toBeLessThanOrEqual(65);
-        expect(meta.description.length, `${lang} ${path} description`).toBeLessThanOrEqual(170);
+        expectSearchDescription(meta.description, `${lang} ${path} description`);
       }
     }
   });
@@ -53,7 +61,48 @@ describe("SEO metadata", () => {
     for (const slug of COURSE_SLUGS) {
       const meta = COURSE_CATALOG.en[slug].meta;
       expect(meta.title.length).toBeLessThanOrEqual(60);
-      expect(meta.description.length).toBeLessThanOrEqual(170);
+      expectSearchDescription(meta.description, `en course ${slug}`);
+    }
+  });
+
+  it("keeps every localized course and blog description within 160 characters", () => {
+    for (const lang of ["en", "fr", "ar"] as const) {
+      expectSearchDescription(
+        translations[lang].blog.metaDescription,
+        `${lang} blog listing`
+      );
+      expectSearchDescription(
+        translations[lang].shop.metaDescription,
+        `${lang} shop listing`
+      );
+      for (const slug of COURSE_SLUGS) {
+        expectSearchDescription(
+          COURSE_CATALOG[lang][slug].meta.description,
+          `${lang} course ${slug}`
+        );
+      }
+      for (const post of BLOG_POSTS[lang]) {
+        expectSearchDescription(post.description, `${lang} blog ${post.slug}`);
+      }
+      for (const product of activeShopProducts()) {
+        expectSearchDescription(
+          product.description[lang],
+          `${lang} shop product ${product.slug}`
+        );
+      }
+    }
+  });
+
+  it("uses render-safe English copy for Arabic Open Graph images", () => {
+    const pages = [
+      "home",
+      "academy",
+      "agency",
+      "game-development",
+      "who-we-are",
+    ] as const;
+    for (const page of pages) {
+      expect(ogCardContent("ar", page)).toEqual(ogCardContent("en", page));
     }
   });
 });
@@ -78,6 +127,15 @@ describe("blog SEO", () => {
 
 describe("llms.txt", () => {
   const text = llmsTxt();
+
+  it("uses the current Academy Instagram profile throughout site metadata", () => {
+    const instagram = "https://www.instagram.com/medinova.academy/";
+    for (const lang of ["en", "fr", "ar"] as const) {
+      expect(translations[lang].founder.instagram).toBe(instagram);
+    }
+    expect(text).toContain(`- Instagram: ${instagram}`);
+    expect(JSON.stringify(graphSchema())).toContain(instagram);
+  });
 
   it("uses the current academy format and pricing", () => {
     expect(text).toContain(`${PRICING.sessionMinutes} minutes`);

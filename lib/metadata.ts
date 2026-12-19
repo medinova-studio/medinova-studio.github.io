@@ -53,7 +53,7 @@ const PAGE_META: Record<
     fr: {
       title: "Agence de croissance B2B — Sites web, publicité & IA",
       description:
-        "Sites web à forte conversion, publicité performante et automatisation WhatsApp par IA pour marques B2B — une agence full-funnel au service de clients du monde entier.",
+        "Sites web, publicité performante et automatisation WhatsApp par IA pour les marques B2B — agence de croissance au service de clients du monde entier.",
     },
     ar: {
       title: "وكالة نمو B2B — مواقع ويب وإعلانات وأتمتة بالذكاء الاصطناعي",

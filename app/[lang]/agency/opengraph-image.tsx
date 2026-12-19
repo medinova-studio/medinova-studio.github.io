@@ -1,7 +1,12 @@
 import { ImageResponse } from "next/og";
+import { LANGS } from "@/lib/i18n";
 import { BrandCard, ogCardContent, ogFonts } from "@/lib/og";
 
 export const runtime = "nodejs";
+
+export function generateStaticParams() {
+  return LANGS.map((lang) => ({ lang }));
+}
 
 export const alt =
   "Medinova Growth — 360° Digital Growth & AI Automation Agency";

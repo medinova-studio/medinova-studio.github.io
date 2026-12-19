@@ -34,7 +34,7 @@ const sameAs = [
   "https://x.com/medinovastudio",
   "https://www.youtube.com/@MedinovaStudio",
   "https://github.com/medinova-studio",
-  "https://www.instagram.com/medinova.studio",
+  "https://www.instagram.com/medinova.academy/",
   "https://medinova.itch.io/",
 ];
 
@@ -58,7 +58,7 @@ function personNode() {
     image: `${SITE_URL}/images/Founder.webp`,
     sameAs: [
       "https://www.linkedin.com/in/mouunirdev/",
-      "https://www.instagram.com/medinova.studio",
+      "https://www.instagram.com/medinova.academy/",
     ],
     knowsAbout: [
       "Unity C# Game Development",

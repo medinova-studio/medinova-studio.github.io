@@ -70,7 +70,7 @@ const EN: CourseMap = {
     meta: {
       title: "Python Programming for Kids & Teens (11+) | Medinova Academy",
       description:
-        "Live online Python courses for kids and teens aged 11+ worldwide. Learn real text-based programming, build games and applications, and prepare for advanced tech.",
+        "Live online Python for ages 11+: build games and apps, learn text-based coding and prepare for advanced technology.",
     },
     hero: {
       sub: "From visual blocks to real text code — Python builds structured thinking and gives learners a powerful tool to turn ideas into working programs.",
@@ -183,7 +183,7 @@ const FR: CourseMap = {
     meta: {
       title: "Cours d'Initiation au Numérique pour Enfants (7+) | Medinova Academy",
       description:
-        "Un cours de compétences numériques en ligne pour enfants dès 7 ans, partout dans le monde. Informatique de base, Word, Excel, PowerPoint et usage sûr d'Internet.",
+        "Cours numérique en ligne dès 7 ans : bases informatiques, Word, Excel, PowerPoint et navigation sûre sur Internet, partout dans le monde.",
     },
     hero: {
       sub: "Les compétences numériques essentielles dont chaque enfant a besoin pour l'école, la sécurité et la confiance en ligne.",
@@ -205,7 +205,7 @@ const FR: CourseMap = {
     meta: {
       title: "Programmation Scratch pour Enfants (7+) | Medinova Academy",
       description:
-        "Apprendre la programmation Scratch pour enfants dès 7 ans en cours en ligne avec Medinova Academy. Créer des jeux, des histoires et des animations en apprenant la vraie logique de programmation.",
+        "Cours Scratch en ligne dès 7 ans : créez jeux, histoires et animations tout en découvrant les bases de la programmation.",
     },
     hero: {
       sub: "La programmation visuelle qui transforme les enfants curieux en créateurs — logique, séquencement et résolution de problèmes à travers jeux et histoires.",
@@ -227,7 +227,7 @@ const FR: CourseMap = {
     meta: {
       title: "Programmation Python pour Enfants & Ados (11+) | Medinova Academy",
       description:
-        "Cours de Python en ligne pour enfants et adolescents dès 11 ans, partout dans le monde. Programmation réelle en texte, création de jeux et d'applications, préparation aux technologies avancées.",
+        "Cours Python en ligne dès 11 ans : programmation textuelle, jeux et applications pour se préparer aux technologies avancées.",
     },
     hero: {
       sub: "Des blocs visuels au vrai code texte — Python développe la pensée structurée et donne un outil puissant pour transformer les idées en programmes fonctionnels.",
@@ -249,7 +249,7 @@ const FR: CourseMap = {
     meta: {
       title: "Développement de Jeux Roblox pour Enfants (9+) | Medinova Academy",
       description:
-        "Cours en ligne de développement de jeux Roblox pour enfants dès 9 ans, partout dans le monde. Conception de mondes 3D, script Lua et publication de vraies expériences Roblox.",
+        "Cours Roblox en ligne dès 9 ans : concevez des mondes 3D, programmez en Lua et publiez vos expériences de jeu.",
     },
     hero: {
       sub: "L'imagination devient des mondes 3D interactifs. Les apprenants conçoivent, construisent et programment leurs propres expériences Roblox — créativité, pensée spatiale et codage réels.",
@@ -271,7 +271,7 @@ const FR: CourseMap = {
     meta: {
       title: "Développement de Jeux Unity & C# pour Ados (12+) | Medinova Academy",
       description:
-        "Cours en ligne Unity C# pour adolescents dès 12 ans, partout dans le monde. Développement de jeux professionnel : mécaniques, jeux 2D et 3D, et portfolios jouables.",
+        "Cours Unity et C# en ligne dès 12 ans : créez des mécaniques, des jeux 2D et 3D et un portfolio jouable.",
     },
     hero: {
       sub: "Le développement de jeux professionnel avec Unity et C# — les mêmes outils que les vrais studios. Les apprenants conçoivent des mécaniques, codent le gameplay et livrent des projets jouables.",
@@ -293,7 +293,7 @@ const FR: CourseMap = {
     meta: {
       title: "Cours de Développement Web pour Enfants & Ados (11+) | Medinova Academy",
       description:
-        "Apprendre le développement web en ligne : HTML, CSS, JavaScript, PHP et MySQL. Cours en direct dès 11 ans pour créer de vrais sites connectés à des bases de données.",
+        "Cours web en direct dès 11 ans : HTML, CSS, JavaScript, PHP et MySQL pour créer des sites reliés à des bases de données.",
     },
     hero: {
       sub: "De la première balise HTML à des sites complets avec bases de données. Les apprenants maîtrisent toute la stack du web, étape par étape.",
@@ -315,7 +315,7 @@ const FR: CourseMap = {
     meta: {
       title: "Cours de Design Créatif pour Enfants (10+) | Medinova Academy",
       description:
-        "Cours de design créatif en ligne pour enfants dès 10 ans, partout dans le monde. Création 3D, retouche photo et montage vidéo — transformer les idées en projets numériques originaux.",
+        "Cours de design en ligne dès 10 ans : création 3D, retouche photo et montage vidéo pour réaliser des projets originaux.",
     },
     hero: {
       sub: "Là où la technologie rencontre l'imagination. Les apprenants explorent la création 3D, la retouche photo et la production vidéo pour donner vie à des idées originales.",

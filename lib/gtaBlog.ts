@@ -476,7 +476,7 @@ const EN: GtaDraft[] = [
     slug: "gta-6-pc-port-news",
     title: "GTA 6 PC Port: Official Updates and What PC Players Need to Know",
     description:
-      "Looking for GTA 6 PC port news? Here is what Rockstar officially lists, what remains unconfirmed for PC, and how to avoid fake downloads and misleading release claims.",
+      "GTA 6 PC port: what Rockstar officially lists, what remains unconfirmed, and how to avoid fake downloads and release claims.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "GTA 6 Updates",
@@ -512,7 +512,7 @@ const EN: GtaDraft[] = [
     slug: "gta-6-ps5-vs-xbox-performance",
     title: "GTA 6 PS5 vs Xbox Series X|S Performance: What Is Actually Confirmed?",
     description:
-      "Compare GTA 6 on PS5, PS5 Pro, Xbox Series X, and Series S using confirmed platform information—and learn why unverified FPS claims are not a real performance test.",
+      "Compare GTA 6 on PS5, PS5 Pro and Xbox Series X|S using confirmed platform details; learn why unverified FPS claims are unreliable.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "GTA 6 Performance",
@@ -548,7 +548,7 @@ const EN: GtaDraft[] = [
     slug: "gta-6-price-in-morocco",
     title: "GTA 6 Price in Morocco: How to Check PS5 and Xbox Editions Safely",
     description:
-      "Need the GTA 6 price in Morocco? Learn how to check the correct regional PS5 or Xbox listing, compare editions, and avoid misleading reseller or account-region offers.",
+      "Check GTA 6's price in Morocco using the official PS5 or Xbox store. Compare editions and avoid misleading reseller or account-region offers.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "GTA 6 Morocco",
@@ -584,7 +584,7 @@ const EN: GtaDraft[] = [
     slug: "gta-6-beginners-tips",
     title: "GTA 6 Beginner Tips: Exploration, Vehicles, Weapons, and Useful Settings",
     description:
-      "Starting GTA 6? These practical beginner tips cover exploration cues, collectibles, vehicle condition, weapon management, and navigation settings without relying on unverified tricks.",
+      "Starting GTA 6? Explore practical tips for map cues, collectibles, vehicles, weapons and navigation without relying on unverified tricks.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "GTA 6 Guides",
@@ -625,7 +625,7 @@ const EN: GtaDraft[] = [
     slug: "gta-6-hidden-locations-secrets",
     title: "GTA 6 Secrets and Hidden Locations: Collectibles Worth Exploring For",
     description:
-      "Find more to do across Leonida with this spoiler-aware GTA 6 secrets guide to WAiNK scans, Ahol Street Art, hidden weapon variants, standout vehicles, and underwater treasures.",
+      "Discover Leonida's hidden activities, WAiNK scans, Ahol Street Art, weapon variants, standout vehicles and underwater treasures.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "GTA 6 Secrets",
@@ -673,7 +673,7 @@ const EN: GtaDraft[] = [
     slug: "gta-6-giveaways-free-codes",
     title: "Top GTA 6 Giveaways: How to Verify Free Codes and YouTuber Claims",
     description:
-      "Looking for a free GTA 6 code? We could not verify an active giveaway from a major YouTuber through official rules. Learn how to check creator claims and avoid fake links.",
+      "Searching for a free GTA 6 code? Verify giveaway rules through official creator channels and avoid fake links or unconfirmed claims.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "GTA 6 Giveaways",
@@ -714,7 +714,7 @@ const EN: GtaDraft[] = [
     slug: "gta-6-editions-standard-vs-ultimate",
     title: "GTA 6 Standard vs Ultimate Edition: What Do You Actually Get?",
     description:
-      "Compare the GTA 6 Standard and Ultimate editions using the official PlayStation listing. See what the Ultimate extras include and how to decide whether they suit your play style.",
+      "Compare GTA 6 Standard and Ultimate editions using PlayStation's official listing, including Ultimate extras and how to choose.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "GTA 6 Buying Guide",
@@ -760,7 +760,7 @@ const EN: GtaDraft[] = [
     slug: "gta-6-online-multiplayer-status",
     title: "Is GTA 6 Online Multiplayer? Single-Player, Offline Play, and Confirmed Details",
     description:
-      "Wondering whether GTA 6 has online multiplayer? Check what the official PlayStation listing confirms about single-player and offline play, and what it does not promise.",
+      "Does GTA 6 have online multiplayer? See what PlayStation confirms about single-player and offline play—and what remains unannounced.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "GTA 6 Explained",
@@ -806,7 +806,7 @@ const EN: GtaDraft[] = [
     slug: "gta-6-leonida-pc-recompilation-project",
     title: "GTA 6 PC Port: What Leonida Can (and Can’t) Do Yet",
     description:
-      "A look at Leonida, Xbox2Windows, and other community efforts to run GTA VI on Windows—and what their own status reports say about whether the game actually boots.",
+      "Explore Leonida, Xbox2Windows and other fan projects running GTA VI on Windows, with status updates on whether the game boots.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "GTA 6 Updates",
@@ -870,7 +870,7 @@ const FR: GtaDraft[] = [
     slug: "gta-6-pc-port-news",
     title: "GTA 6 sur PC : dernières informations officielles sur le portage",
     description:
-      "Vous cherchez des nouvelles du portage PC de GTA 6 ? Voici les plateformes officiellement indiquées par Rockstar, les informations PC encore non confirmées et les précautions contre les faux téléchargements.",
+      "Portage PC de GTA 6 : plateformes confirmées par Rockstar, informations encore inconnues et conseils pour éviter les faux téléchargements.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "Actualités GTA 6",
@@ -906,7 +906,7 @@ const FR: GtaDraft[] = [
     slug: "gta-6-ps5-vs-xbox-performance",
     title: "GTA 6 sur PS5 ou Xbox Series X|S : que sait-on vraiment des performances ?",
     description:
-      "Comparez GTA 6 sur PS5, PS5 Pro, Xbox Series X et Series S à partir des informations confirmées, et découvrez pourquoi des FPS non vérifiés ne constituent pas un test fiable.",
+      "Comparez GTA 6 sur PS5, PS5 Pro et Xbox Series X|S avec les informations officielles, et méfiez-vous des FPS non vérifiés.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "Performances GTA 6",
@@ -942,7 +942,7 @@ const FR: GtaDraft[] = [
     slug: "gta-6-price-in-morocco",
     title: "Prix de GTA 6 au Maroc : vérifier les éditions PS5 et Xbox sans risque",
     description:
-      "Vous cherchez le prix de GTA 6 au Maroc ? Apprenez à vérifier la boutique régionale PS5 ou Xbox, comparer les éditions et éviter les offres de revendeurs trompeuses.",
+      "Prix de GTA 6 au Maroc : consultez les boutiques PS5 ou Xbox, comparez les éditions et évitez les offres de revendeurs trompeuses.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "GTA 6 au Maroc",
@@ -978,7 +978,7 @@ const FR: GtaDraft[] = [
     slug: "gta-6-beginners-tips",
     title: "Conseils pour débuter dans GTA 6 : exploration, véhicules et armes",
     description:
-      "Vous débutez dans GTA 6 ? Découvrez des conseils pratiques sur la carte, les scans, les véhicules, la gestion des armes et les réglages de navigation, sans astuces non vérifiées.",
+      "Vous débutez dans GTA 6 ? Conseils sur la carte, les véhicules, les armes et la navigation, sans astuces non vérifiées.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "Guides GTA 6",
@@ -1067,7 +1067,7 @@ const FR: GtaDraft[] = [
     slug: "gta-6-giveaways-free-codes",
     title: "Concours GTA 6 : vérifier les codes gratuits et les annonces de YouTubeurs",
     description:
-      "Vous cherchez un code GTA 6 gratuit ? Nous n'avons pas pu vérifier de concours actif organisé par un grand YouTubeur avec des règles officielles. Voici comment contrôler les annonces et éviter les faux liens.",
+      "Code GTA 6 gratuit : comment vérifier les concours de créateurs et leurs règles officielles, et éviter les faux liens.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "Concours GTA 6",
@@ -1108,7 +1108,7 @@ const FR: GtaDraft[] = [
     slug: "gta-6-editions-standard-vs-ultimate",
     title: "GTA 6 Standard ou Ultimate : que contient chaque édition ?",
     description:
-      "Comparez les éditions Standard et Ultimate de GTA 6 à partir de la fiche officielle PlayStation. Découvrez les bonus Ultimate et comment choisir selon votre façon de jouer.",
+      "Comparez les éditions Standard et Ultimate de GTA 6 avec la fiche officielle PlayStation et découvrez les bonus Ultimate.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "Guide d'achat GTA 6",
@@ -1154,7 +1154,7 @@ const FR: GtaDraft[] = [
     slug: "gta-6-online-multiplayer-status",
     title: "GTA 6 est-il multijoueur en ligne ? Mode solo, hors ligne et faits confirmés",
     description:
-      "Vous vous demandez si GTA 6 propose du multijoueur en ligne ? Découvrez ce que la fiche PlayStation confirme sur le mode solo et le jeu hors ligne, et ce qu'elle ne promet pas.",
+      "GTA 6 propose-t-il le multijoueur en ligne ? Découvrez ce que PlayStation confirme sur le mode solo et le jeu hors ligne.",
     date: UPDATED,
     updatedAt: UPDATED,
     category: "GTA 6 expliqué",
