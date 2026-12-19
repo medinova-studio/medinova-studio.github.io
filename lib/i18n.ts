@@ -88,23 +88,28 @@ export type AcademyTranslation = {
     badge: string;
     title: string;
     subtitle: string;
-    academicYearNote: string;
+    billingNote: string;
+    contactNote: string;
     monthlyLabel: string;
     termLabel: string;
     perMonth: string;
     termTotal: string;
+    monthlyEquivalent: string;
     featured: string;
     saveBadge: string;
-    monthlySessions: string;
+    sessionsPerMonth: string;
     perSessionLabel: string;
-    termSessions: string;
+    sessionsTerm: string;
     includesTitle: string;
     includes: string[];
     ctaMonthly: string;
     ctaTerm: string;
-    ctaMonthlyLead: string;
-    ctaTermLead: string;
-    trialNote: string;
+    intensityOne: string;
+    intensityTwo: string;
+    intensityOneShort: string;
+    intensityTwoShort: string;
+    intensityOneNote: string;
+    intensityTwoNote: string;
     sessionLengthLabel: string;
     frequencyLabel: string;
     stickyNote: string;
@@ -116,12 +121,6 @@ export type AcademyTranslation = {
     steps: { title: string; desc: string }[];
     model: string[];
   };
-  finalCta: {
-    title: string;
-    subtitle: string;
-    cta: string;
-    scarcity: string;
-  };
   leadForm: {
     badge: string;
     title: string;
@@ -131,8 +130,14 @@ export type AcademyTranslation = {
     parentNamePlaceholder: string;
     studentAge: string;
     studentAgePlaceholder: string;
+    course: string;
+    coursePlaceholder: string;
+    requiredCourse: string;
+    intensity: string;
+    cadence: string;
     submit: string;
     note: string;
+    emailPrefix: string;
     requiredName: string;
     invalidAge: string;
     whatsappMessage: string;
@@ -149,16 +154,6 @@ export type AcademyTranslation = {
     aria: string;
     quickQuestion: string;
     cta: string;
-    trialMessage: string;
-    monthlyMessage: string;
-    termMessage: string;
-    /**
-     * Variants used when no course is in scope — the academy index and the
-     * floating widget. Without these, the course-scoped templates produced
-     * nonsense such as "for the Explore Our Courses course".
-     */
-    monthlyGeneralMessage: string;
-    termGeneralMessage: string;
   };
 };
 
@@ -534,7 +529,7 @@ export const translations: Record<Lang, Translation> = {
     blog: {
       metaTitle: "Coding Blog for Kids & Parents | Medinova Studio",
       metaDescription:
-        "Guides on kids' coding, Scratch vs Python, Unity vs Roblox, and coding courses in Morocco — from the team at Medinova Studio.",
+        "Guides on kids' coding, Scratch vs Python, Unity vs Roblox, and live online coding courses — from the team at Medinova Studio.",
       badge: "The Medinova Blog",
       title: "Guides for Parents, Learners & the Curious",
       subtitle:
@@ -720,7 +715,7 @@ export const translations: Record<Lang, Translation> = {
         headline:
           "We Build Games, Grow Brands & Teach the Next Generation of Developers.",
         subheadline:
-          "Medinova Studio is an independent Moroccan studio engineering Unity C# games, AR/VR & WebGL experiences, B2B growth systems, and live online coding tracks in Scratch, Python, and Unity C# — taught remotely from Rabat, Morocco.",
+          "Medinova Studio is an independent game development studio and online coding academy engineering Unity C# games, AR/VR & WebGL experiences, B2B growth systems, and live online coding tracks in Scratch, Python and Unity C# — for clients and learners worldwide.",
         ctaPrimary: "Explore Our Work",
         ctaSecondary: "Hire Our Studio",
       },
@@ -1066,11 +1061,11 @@ export const translations: Record<Lang, Translation> = {
       announcementCta: "Explore learning paths",
       nav: { work: "Our Work", courses: "Courses", pricing: "Pricing", faq: "FAQ" },
       hero: {
-        badge: "Online Coding Academy · Ages 7+ · Rabat, Morocco",
+        badge: "Live Online Coding Academy · Ages 7+ · Available Worldwide",
         headline:
-          "Online Coding & Game Development Courses for Kids in Morocco",
+          "Live Online Coding & Game Development Courses for Kids — Anywhere in the World",
         subheadline:
-          "Learn coding, game development and digital skills live online with Medinova Studio — from Rabat, Casablanca and everywhere in Morocco. Practical, project-based classes for learners aged 7+, taught by the founder of an active game studio.",
+          "Learn coding, game development and digital skills live online with Medinova Studio — for learners anywhere in the world. Practical, project-based classes for ages 7+, taught by the founder of an active game studio.",
         cta: "See what your child can learn",
         scarcity: "",
         trust: [
@@ -1201,38 +1196,46 @@ export const translations: Record<Lang, Translation> = {
       breadcrumb: { home: "Home", academy: "Medinova Academy" },
       pricing: {
         badge: "Simple, transparent pricing",
-        title: "Live {length} sessions in small groups — one per week",
+        title: "Live {length} sessions in small groups — 1 or 2 per week",
         subtitle:
-          "The same price for every course, at every level. Start month to month, or commit to three months and save {saving}.",
-        academicYearNote:
-          "Classes follow Morocco's school year (September to June, about 9 months) and pause during school holidays. Ask us how holiday breaks affect your plan and start date.",
+          "The same price for every course. Choose 1 or 2 live sessions per week, pay monthly, or prepay 3 months and save up to {saving}.",
+        billingNote:
+          "No fixed duration: learners continue at their own pace until they master the skill. The 3-month option is a discounted prepaid block — not a fixed course length.",
+        contactNote:
+          "Questions about choosing a course or a plan? Message us on WhatsApp or email contact@medinovastudio.com.",
         monthlyLabel: "Monthly",
         termLabel: "3 months",
         perMonth: "/month",
         termTotal: "for 3 months",
-        featured: "Most popular",
+        monthlyEquivalent: "{price}/month equivalent",
+        featured: "Best value",
         saveBadge: "Save {saving}",
-        monthlySessions: "{count} live sessions of {length}",
+        sessionsPerMonth: "{count} live sessions of {length}",
         perSessionLabel: "Effective price per session",
-        termSessions: "{count} live sessions of {length}",
+        sessionsTerm: "{count} live sessions of {length}",
         includesTitle: "Every plan includes",
         includes: [
           "Live {length} sessions in small groups",
-          "One session per week",
+          "Choose 1 or 2 sessions per week",
           "English, French & Arabic",
           "Learning materials and exercises",
           "Community support",
           "Certificate of completion",
-          "A free trial class before enrolling",
+          "Learn at your own pace until mastery",
         ],
         ctaMonthly: "Start monthly",
         ctaTerm: "Start 3 months",
-        ctaMonthlyLead: "Ask us which option fits",
-        ctaTermLead: "Ask us which option fits",
-        trialNote: "A free trial class before enrolling — no commitment.",
+        intensityOne: "1 session per week",
+        intensityTwo: "2 sessions per week",
+        intensityOneShort: "1×/week",
+        intensityTwoShort: "2×/week",
+        intensityOneNote: "Steady progress with one live session every week.",
+        intensityTwoNote:
+          "Faster progress with two live sessions every week — better value per session.",
         sessionLengthLabel: "Session length",
         frequencyLabel: "Frequency",
-        stickyNote: "From {price}/month · live {length} sessions weekly",
+        stickyNote:
+          "From {price}/month · live {length} sessions, 1 or 2 per week",
       },
       onlineLabel: "Live online classes",
       viewAllLabel: "View all courses",
@@ -1262,36 +1265,35 @@ export const translations: Record<Lang, Translation> = {
           },
         ],
         model: [
-          "Live 1h30 sessions in small groups",
-          "One session per week",
+          "Live 1h sessions in small groups",
+          "Choose 1 or 2 sessions per week",
           "Learning materials",
           "Exercises",
           "Community support",
         ],
       },
-      finalCta: {
-        title: "Ready to Start Learning?",
-        subtitle:
-          "Book a free trial and discover which learning path is right for you.",
-        cta: "Book a Free Trial",
-        scarcity: "",
-      },
       leadForm: {
-        badge: "Course recommendation",
-        title: "Let's find the right course for your child",
+        badge: "Enrollment",
+        title: "Enroll your child at Medinova Academy",
         subtitle:
-          "Share your name and your child's age. We'll recommend a suitable starting point and explain the next steps on WhatsApp.",
-        cta: "Get a course recommendation",
+          "Share your details and choose the course, sessions per week and billing option. We'll open WhatsApp with your request ready to send in one tap.",
+        cta: "Enroll now",
         parentName: "Your name",
         parentNamePlaceholder: "Parent or guardian name",
         studentAge: "Your child's age",
         studentAgePlaceholder: "For example, 9",
+        course: "Course",
+        coursePlaceholder: "Choose a course",
+        requiredCourse: "Please choose a course.",
+        intensity: "Sessions per week",
+        cadence: "Billing",
         submit: "Continue on WhatsApp",
         note: "We don't save your details on this website. They will appear in a WhatsApp draft; review it and tap Send to contact us.",
+        emailPrefix: "Prefer email? Write to us at",
         requiredName: "Please enter your name.",
         invalidAge: "Please enter a valid age.",
         whatsappMessage:
-          "Hello, my name is {name}. My child is {age} years old. Could you recommend the right course for them at Medinova Academy?",
+          "Hello, my name is {name}. My child is {age} years old. I would like to enroll in {course}: {intensity} — {price}. Please tell me the next steps.",
       },
       faq: {
         badge: "Frequently Asked Questions",
@@ -1313,11 +1315,11 @@ export const translations: Record<Lang, Translation> = {
           },
           {
             q: "Are the classes online or in person?",
-            a: "Classes are conducted live with an instructor, online in small groups. One 1h30 session is held per week, with times agreed together.",
+            a: "Classes are live online with an instructor, in small groups, for learners anywhere in the world. Each session lasts 1h, and you choose 1 or 2 sessions per week with times agreed together.",
           },
           {
-            q: "Can my child try a class before enrolling?",
-            a: "Yes. We offer a free trial lesson before enrollment. This allows the learner and parent to see how the class works before making a commitment.",
+            q: "How long does my child need to finish a course?",
+            a: "There is no fixed duration: learners continue at their own pace until they master the skill. Billing is monthly, or you can prepay 3 months as a discounted block.",
           },
           {
             q: "What will my child actually learn?",
@@ -1337,31 +1339,21 @@ export const translations: Record<Lang, Translation> = {
           },
           {
             q: "How much do the courses cost?",
-            a: "The same price for every course: 300 MAD per month, or 800 MAD for three months — saving 100 MAD compared with paying month to month. One session of 1h30 per week is included in both.",
+            a: "The same price for every course. 1 session per week: $79 per month, or $207 for 3 months (saving $30). 2 sessions per week: $119 per month, or $297 for 3 months (saving $60). Each live session lasts 1h. Pay monthly and continue until mastery, or prepay 3 months for a discount.",
           },
           {
-            q: "How do I book a trial?",
-            a: "Click Book a Free Trial and contact us through WhatsApp. We'll discuss the learner's age, interests and language before arranging the appropriate trial session.",
+            q: "How do I enroll?",
+            a: "Fill in the enrollment form or click any pricing option and continue on WhatsApp. You can also email us at contact@medinovastudio.com. We'll confirm the course, schedule and language for your child.",
           },
         ],
       },
       whatsapp: {
         message:
-          "Hello, I would like to book a free trial lesson at Medinova Academy.",
+          "Hello, I would like to learn more about Medinova Academy courses.",
         online: "Online — Quick WhatsApp Reply",
         aria: "Chat on WhatsApp",
         quickQuestion: "Quick question via WhatsApp",
-        cta: "Book a Free Trial",
-        trialMessage:
-          "Hello, I would like to book a free trial lesson at Medinova Academy for the {course} course.",
-        monthlyMessage:
-          "Hello, I would like to start the Monthly plan ({price}/month) at Medinova Academy for the {course} course.",
-        termMessage:
-          "Hello, I would like to start the 3-Month plan ({price} for 3 months) at Medinova Academy for the {course} course.",
-        monthlyGeneralMessage:
-          "Hello, I would like to start the Monthly plan ({price}/month) at Medinova Academy. Could you tell me which course is right for my child?",
-        termGeneralMessage:
-          "Hello, I would like to start the 3-Month plan ({price} for 3 months) at Medinova Academy. Could you tell me which course is right for my child?",
+        cta: "Enroll on WhatsApp",
       },
     },
     common: {
@@ -1483,7 +1475,7 @@ export const translations: Record<Lang, Translation> = {
     blog: {
       metaTitle: "Blog Code pour Enfants & Parents | Medinova Studio",
       metaDescription:
-        "Guides sur le code pour enfants, Scratch vs Python, Unity vs Roblox et les cours de code au Maroc — par l'équipe de Medinova Studio.",
+        "Guides sur le code pour enfants, Scratch vs Python, Unity vs Roblox et les cours de code en ligne — par l'équipe de Medinova Studio.",
       badge: "Le Blog Medinova",
       title: "Des Guides pour les Parents, Apprenants & Curieux",
       subtitle:
@@ -1669,7 +1661,7 @@ export const translations: Record<Lang, Translation> = {
         headline:
           "Nous créons des jeux, faisons grandir les marques & formons la prochaine génération de développeurs.",
         subheadline:
-          "Medinova Studio est un studio marocain indépendant qui conçoit des jeux Unity C#, des expériences AR/VR & WebGL, des systèmes de croissance B2B et des parcours de code en ligne en Scratch, Python et Unity C# — enseignés à distance depuis Rabat, Maroc.",
+          "Medinova Studio est un studio de développement de jeux indépendant et une académie de code en ligne qui conçoit des jeux Unity C#, des expériences AR/VR & WebGL, des systèmes de croissance B2B et des parcours de code en direct en Scratch, Python et Unity C# — pour des clients et apprenants du monde entier.",
         ctaPrimary: "Découvrir Notre Travail",
         ctaSecondary: "Engager le Studio",
       },
@@ -2015,11 +2007,11 @@ export const translations: Record<Lang, Translation> = {
       announcementCta: "Découvrir les parcours",
       nav: { work: "Nos Réalisations", courses: "Cours", pricing: "Tarifs", faq: "FAQ" },
       hero: {
-        badge: "Académie de code en ligne · dès 7 ans · Rabat, Maroc",
+        badge: "Académie de code en ligne · dès 7 ans · Partout dans le monde",
         headline:
-          "Cours de codage et de développement de jeux pour enfants — en ligne au Maroc",
+          "Cours de codage et de développement de jeux pour enfants — en ligne, partout dans le monde",
         subheadline:
-          "Apprenez le codage, le développement de jeux et les compétences numériques en direct avec Medinova Studio — depuis Rabat, Casablanca et partout au Maroc. Des classes pratiques et basées sur des projets pour les apprenants dès 7 ans, animées par le fondateur d'un studio de jeux actif.",
+          "Apprenez le codage, le développement de jeux et les compétences numériques en direct avec Medinova Studio — pour les apprenants partout dans le monde. Des classes pratiques et basées sur des projets pour les apprenants dès 7 ans, animées par le fondateur d'un studio de jeux actif.",
         cta: "Découvrir ce que votre enfant peut apprendre",
         scarcity: "",
         trust: [
@@ -2151,40 +2143,46 @@ export const translations: Record<Lang, Translation> = {
       breadcrumb: { home: "Accueil", academy: "Medinova Academy" },
       pricing: {
         badge: "Des tarifs simples et transparents",
-        title: "Des séances live de {length} en petits groupes — une par semaine",
+        title: "Des séances live de {length} en petits groupes — 1 ou 2 par semaine",
         subtitle:
-          "Le même tarif pour tous les cours et tous les niveaux. Commencez au mois, ou engagez-vous sur trois mois et économisez {saving}.",
-        academicYearNote:
-          "Les cours suivent l'année scolaire au Maroc (de septembre à juin, environ 9 mois) et s'interrompent pendant les vacances scolaires. Demandez-nous comment ces pauses influencent votre forfait et la date de début.",
+          "Le même tarif pour tous les cours. Choisissez 1 ou 2 séances live par semaine, payez au mois, ou prépayez 3 mois et économisez jusqu'à {saving}.",
+        billingNote:
+          "Pas de durée fixe : l'apprenant progresse à son rythme jusqu'à maîtriser la compétence. L'option 3 mois est un bloc prépayé avec remise — pas une durée de cours imposée.",
+        contactNote:
+          "Une question sur le choix du cours ou du forfait ? Écrivez-nous sur WhatsApp ou par e-mail à contact@medinovastudio.com.",
         monthlyLabel: "Mensuel",
         termLabel: "3 mois",
         perMonth: "/mois",
         termTotal: "pour 3 mois",
-        featured: "Le plus choisi",
+        monthlyEquivalent: "{price}/mois équivalent",
+        featured: "Meilleur rapport qualité-prix",
         saveBadge: "Économisez {saving}",
-        monthlySessions: "{count} séances live de {length}",
+        sessionsPerMonth: "{count} séances live de {length}",
         perSessionLabel: "Prix effectif par séance",
-        termSessions: "{count} séances live de {length}",
+        sessionsTerm: "{count} séances live de {length}",
         includesTitle: "Tous les forfaits incluent",
         includes: [
           "Des séances live de {length} en petits groupes",
-          "Une séance par semaine",
+          "Choisissez 1 ou 2 séances par semaine",
           "Anglais, Français & Arabe",
           "Matériaux et exercices de cours",
           "Support communautaire",
           "Certificat de fin de cours",
-          "Une séance d'essai gratuite avant l'inscription",
+          "Apprendre à son rythme jusqu'à la maîtrise",
         ],
-        ctaMonthly: "Commencer Mensuel",
+        ctaMonthly: "Commencer au mois",
         ctaTerm: "Commencer 3 mois",
-        ctaMonthlyLead: "Demander conseil",
-        ctaTermLead: "Demander conseil",
-        trialNote:
-          "Une séance d'essai gratuite avant l'inscription — sans engagement.",
+        intensityOne: "1 séance par semaine",
+        intensityTwo: "2 séances par semaine",
+        intensityOneShort: "1×/sem.",
+        intensityTwoShort: "2×/sem.",
+        intensityOneNote: "Une progression régulière avec une séance live chaque semaine.",
+        intensityTwoNote:
+          "Une progression plus rapide avec deux séances live chaque semaine — meilleur prix par séance.",
         sessionLengthLabel: "Durée de la séance",
         frequencyLabel: "Fréquence",
         stickyNote:
-          "À partir de {price}/mois · séances live de {length} par semaine",
+          "À partir de {price}/mois · séances live de {length}, 1 ou 2 par semaine",
       },
       onlineLabel: "Cours en ligne en direct",
       viewAllLabel: "Voir tous les cours",
@@ -2214,36 +2212,35 @@ export const translations: Record<Lang, Translation> = {
           },
         ],
         model: [
-          "Séances live de 1h30 en petits groupes",
-          "Une séance par semaine",
+          "Séances live de 1h en petits groupes",
+          "Choisissez 1 ou 2 séances par semaine",
           "Supports de cours",
           "Exercices",
           "Accompagnement communautaire",
         ],
       },
-      finalCta: {
-        title: "Prêt à Commencer ?",
-        subtitle:
-          "Réservez un essai gratuit et découvrez quel parcours d'apprentissage vous convient.",
-        cta: "Réserver un Essai Gratuit",
-        scarcity: "",
-      },
       leadForm: {
-        badge: "Recommandation de cours",
-        title: "Trouvons le cours adapté à votre enfant",
+        badge: "Inscription",
+        title: "Inscrivez votre enfant à Medinova Academy",
         subtitle:
-          "Indiquez votre nom et l'âge de votre enfant. Nous vous recommanderons un point de départ adapté et vous expliquerons la suite sur WhatsApp.",
-        cta: "Obtenir une recommandation",
+          "Indiquez vos coordonnées et choisissez le cours, le nombre de séances par semaine et la formule de paiement. WhatsApp s'ouvrira avec votre demande prête à envoyer.",
+        cta: "S'inscrire",
         parentName: "Votre nom",
         parentNamePlaceholder: "Nom du parent ou tuteur",
         studentAge: "Âge de votre enfant",
         studentAgePlaceholder: "Par exemple : 9",
+        course: "Cours",
+        coursePlaceholder: "Choisissez un cours",
+        requiredCourse: "Veuillez choisir un cours.",
+        intensity: "Séances par semaine",
+        cadence: "Facturation",
         submit: "Continuer sur WhatsApp",
         note: "Nous n'enregistrons pas vos informations sur ce site. Elles apparaîtront dans un brouillon WhatsApp ; vérifiez-le puis appuyez sur Envoyer pour nous contacter.",
+        emailPrefix: "Vous préférez l'e-mail ? Écrivez-nous à",
         requiredName: "Veuillez saisir votre nom.",
         invalidAge: "Veuillez saisir un âge valide.",
         whatsappMessage:
-          "Bonjour, je m'appelle {name}. Mon enfant a {age} ans. Pourriez-vous me recommander le cours qui lui conviendrait à Medinova Academy ?",
+          "Bonjour, je m'appelle {name}. Mon enfant a {age} ans. Je souhaite l'inscrire au cours {course} : {intensity} — {price}. Pouvez-vous m'indiquer les étapes suivantes ?",
       },
       faq: {
         badge: "Questions Fréquentes",
@@ -2265,11 +2262,11 @@ export const translations: Record<Lang, Translation> = {
           },
           {
 q: "Les cours sont-ils en ligne ou en présentiel ?",
-            a: "Les cours sont dispensés en direct avec un instructeur, en ligne et en petits groupes. Une séance de 1h30 est proposée chaque semaine, à un horaire convenu ensemble.",
+            a: "Les cours sont dispensés en direct avec un instructeur, en ligne et en petits groupes, pour des apprenants partout dans le monde. Chaque séance dure 1h, et vous choisissez 1 ou 2 séances par semaine à un horaire convenu ensemble.",
           },
           {
-            q: "Mon enfant peut-il essayer un cours avant de s'inscrire ?",
-            a: "Oui. Nous proposons un cours d'essai gratuit avant l'inscription. Cela permet à l'apprenant et au parent de voir comment se déroule le cours avant de s'engager.",
+            q: "Combien de temps faut-il pour terminer un cours ?",
+            a: "Il n'y a pas de durée fixe : l'apprenant progresse à son rythme jusqu'à maîtriser la compétence. La facturation est mensuelle, ou vous pouvez prépayer 3 mois avec une remise.",
           },
           {
             q: "Qu'est-ce que mon enfant va réellement apprendre ?",
@@ -2289,31 +2286,21 @@ q: "Les cours sont-ils en ligne ou en présentiel ?",
           },
           {
             q: "Combien coûtent les cours ?",
-            a: "Le même tarif pour tous les cours : 300 DH par mois, ou 800 DH pour trois mois — soit 100 DH d'économie par rapport au paiement mensuel. Une séance de 1h30 par semaine est incluse dans les deux formules.",
+            a: "Le même tarif pour tous les cours. 1 séance par semaine : $79 par mois, ou $207 pour 3 mois (économie de $30). 2 séances par semaine : $119 par mois, ou $297 pour 3 mois (économie de $60). Chaque séance live dure 1h. Payez au mois et continuez jusqu'à la maîtrise, ou prépayez 3 mois pour bénéficier d'une remise.",
           },
           {
-            q: "Comment réserver un essai ?",
-            a: "Cliquez sur Réserver un Essai Gratuit et contactez-nous via WhatsApp. Nous discuterons de l'âge, des centres d'intérêt et de la langue de l'apprenant avant d'organiser la séance d'essai adaptée.",
+            q: "Comment s'inscrire ?",
+            a: "Remplissez le formulaire d'inscription ou cliquez sur une option tarifaire et continuez sur WhatsApp. Vous pouvez aussi nous écrire à contact@medinovastudio.com. Nous confirmerons le cours, l'horaire et la langue pour votre enfant.",
           },
         ],
       },
       whatsapp: {
         message:
-          "Bonjour, je souhaite réserver un cours d'essai gratuit à Medinova Academy.",
+          "Bonjour, je souhaite en savoir plus sur les cours de Medinova Academy.",
         online: "En ligne — Réponse rapide via WhatsApp",
         aria: "Discuter sur WhatsApp",
         quickQuestion: "Question rapide via WhatsApp",
-        cta: "Réserver un Essai Gratuit",
-        trialMessage:
-          "Bonjour, je souhaite réserver une séance d'essai gratuite à Medinova Academy pour le cours {course}.",
-        monthlyMessage:
-          "Bonjour, je souhaite commencer le forfait Mensuel ({price}/mois) à Medinova Academy pour le cours {course}.",
-        termMessage:
-          "Bonjour, je souhaite commencer le forfait 3 Mois ({price} pour 3 mois) à Medinova Academy pour le cours {course}.",
-        monthlyGeneralMessage:
-          "Bonjour, je souhaite commencer le forfait Mensuel ({price}/mois) à Medinova Academy. Quel cours convient le mieux à mon enfant ?",
-        termGeneralMessage:
-          "Bonjour, je souhaite commencer le forfait 3 Mois ({price} pour 3 mois) à Medinova Academy. Quel cours convient le mieux à mon enfant ?",
+        cta: "S'inscrire sur WhatsApp",
       },
     },
     common: {
@@ -2436,7 +2423,7 @@ q: "Les cours sont-ils en ligne ou en présentiel ?",
     blog: {
       metaTitle: "مدونة البرمجة للأطفال والآباء | Medinova Studio",
       metaDescription:
-        "أدلة حول برمجة الأطفال، سكراتش مقابل بايثون، Unity مقابل Roblox، ودورات البرمجة في المغرب — من فريق استوديو Medinova.",
+        "أدلة حول برمجة الأطفال، سكراتش مقابل بايثون، Unity مقابل Roblox، ودورات البرمجة عبر الإنترنت — من فريق استوديو Medinova.",
       badge: "مدونة Medinova",
       title: "أدلة للآباء والمتعلمين والمهتمين",
       subtitle:
@@ -2619,7 +2606,7 @@ q: "Les cours sont-ils en ligne ou en présentiel ?",
       hero: {
         headline: "نصنع الألعاب، ننمّي العلامات التجارية ونعلّم الجيل القادم من المطورين.",
         subheadline:
-          "استوديو Medinova استوديو مغربي مستقل يصمم ألعاب Unity C# وتجارب AR/VR وWebGL وأنظمة نمو B2B ودورات برمجة عبر الإنترنت في Scratch وPython وUnity وC# — تُدرَّس عن بُعد من الرباط، المغرب.",
+          "استوديو Medinova استوديو ألعاب مستقل وأكاديمية برمجة عبر الإنترنت يصمم ألعاب Unity C# وتجارب AR/VR وWebGL وأنظمة نمو B2B ودورات برمجة مباشرة في Scratch وPython وUnity C# — للعملاء والمتعلمين حول العالم.",
         ctaPrimary: "استكشف أعمالنا",
         ctaSecondary: "تواصل مع الاستوديو",
       },
@@ -2962,10 +2949,10 @@ q: "Les cours sont-ils en ligne ou en présentiel ?",
       announcementCta: "اكتشف المسارات التعليمية",
       nav: { work: "أعمالنا", courses: "الدورات", pricing: "الأسعار", faq: "الأسئلة الشائعة" },
       hero: {
-        badge: "💻 حصص عن بُعد في البرمجة والذكاء الاصطناعي · من سن 7 سنوات فما فوق",
-        headline: "دورات برمجة وتطوير ألعاب للأطفال — عبر الإنترنت في المغرب",
+        badge: "أكاديمية برمجة مباشرة عبر الإنترنت · من سن 7 سنوات فما فوق · متاحة لجميع أنحاء العالم",
+        headline: "دورات برمجة وتطوير ألعاب للأطفال — مباشرة عبر الإنترنت من أي مكان في العالم",
         subheadline:
-          "تعلّم البرمجة وتطوير الألعاب والمهارات الرقمية مباشرة عبر الإنترنت مع Medinova Studio — من الرباط والدار البيضاء وكل مكان في المغرب. حصص عملية قائمة على المشاريع للمتعلمين من سن 7 سنوات، يدرّسها مؤسس استوديو ألعاب نشط.",
+          "تعلّم البرمجة وتطوير الألعاب والمهارات الرقمية مباشرة عبر الإنترنت مع Medinova Studio — للمتعلمين من جميع أنحاء العالم. حصص عملية قائمة على المشاريع من سن 7 سنوات فما فوق، يدرّسها مؤسس استوديو ألعاب نشط.",
         cta: "اكتشف ما يمكن لطفلك تعلمه",
         scarcity: "",
         trust: [
@@ -3096,38 +3083,46 @@ q: "Les cours sont-ils en ligne ou en présentiel ?",
       breadcrumb: { home: "الرئيسية", academy: "أكاديمية Medinova" },
       pricing: {
         badge: "أسعار بسيطة وواضحة",
-        title: "حصص مباشرة مدتها {length} في مجموعات صغيرة — حصة واحدة أسبوعياً",
+        title: "حصص مباشرة مدتها {length} في مجموعات صغيرة — حصة أو حصتان أسبوعياً",
         subtitle:
-          "نفس السعر لجميع الدورات وجميع المستويات. ابدأ بالشهر، أو التزم لثلاثة أشهر ووفّر {saving}.",
-        academicYearNote:
-          "تتبع الحصص السنة الدراسية في المغرب (من شتنبر إلى يونيو، نحو 9 أشهر) وتتوقف خلال العطل المدرسية. اسألنا عن تأثير العطل على الباقة وموعد البداية.",
+          "نفس السعر لجميع الدورات. اختر حصة واحدة أو حصتين مباشرتين أسبوعياً، وادفع شهرياً، أو ادفع مقدماً لثلاثة أشهر ووفّر حتى {saving}.",
+        billingNote:
+          "لا توجد مدة ثابتة: يتقدّم المتعلم بالوتيرة التي تناسبه حتى يتقن المهارة. خيار 3 أشهر هو دفعة مسبقة بخصم — وليس مدة دورة ثابتة.",
+        contactNote:
+          "هل لديك سؤال حول اختيار الدورة أو الباقة؟ راسلنا عبر WhatsApp أو بالبريد الإلكتروني contact@medinovastudio.com.",
         monthlyLabel: "شهري",
         termLabel: "3 أشهر",
         perMonth: "/شهرياً",
         termTotal: "لثلاثة أشهر",
-        featured: "الأكثر اختياراً",
+        monthlyEquivalent: "{price}/شهرياً كمتوسط",
+        featured: "الأفضل قيمة",
         saveBadge: "وفّر {saving}",
-        monthlySessions: "{count} حصص مباشرة مدة كل منها {length}",
+        sessionsPerMonth: "{count} حصص مباشرة مدة كل منها {length}",
         perSessionLabel: "السعر الفعلي للحصة",
-        termSessions: "{count} حصص مباشرة مدة كل منها {length}",
+        sessionsTerm: "{count} حصص مباشرة مدة كل منها {length}",
         includesTitle: "كل الباقات تشمل",
         includes: [
           "حصص مباشرة مدة كل منها {length} في مجموعات صغيرة",
-          "حصة واحدة أسبوعياً",
+          "اختر حصة أو حصتين أسبوعياً",
           "الإنجليزية والفرنسية والعربية",
           "مواد وتمارين الدروس",
           "دعم المجتمع",
           "شهادة إتمام",
-          "حصة تجريبية مجانية قبل التسجيل",
+          "تعلّم بالوتيرة المناسبة حتى الإتقان",
         ],
-        ctaMonthly: "ابدأ بالاشتراك الشهري",
-        ctaTerm: "ابدأ باشتراك 3 أشهر",
-        ctaMonthlyLead: "استشرنا لاختيار الأنسب",
-        ctaTermLead: "استشرنا لاختيار الأنسب",
-        trialNote: "حصة تجريبية مجانية قبل التسجيل — دون أي التزام.",
+        ctaMonthly: "ابدأ شهرياً",
+        ctaTerm: "ابدأ 3 أشهر",
+        intensityOne: "حصة واحدة أسبوعياً",
+        intensityTwo: "حصتان أسبوعياً",
+        intensityOneShort: "1× أسبوعياً",
+        intensityTwoShort: "2× أسبوعياً",
+        intensityOneNote: "تقدّم منتظم مع حصة مباشرة واحدة كل أسبوع.",
+        intensityTwoNote:
+          "تقدّم أسرع مع حصتين مباشرتين كل أسبوع — قيمة أفضل لكل حصة.",
         sessionLengthLabel: "مدة الحصة",
         frequencyLabel: "التكرار",
-        stickyNote: "ابتداءً من {price} في الشهر · حصص مباشرة بطول {length} أسبوعياً",
+        stickyNote:
+          "ابتداءً من {price} في الشهر · حصص مباشرة بطول {length}، حصة أو حصتان أسبوعياً",
       },
       onlineLabel: "فصول مباشرة عبر الإنترنت",
       viewAllLabel: "عرض جميع الدورات",
@@ -3156,37 +3151,36 @@ q: "Les cours sont-ils en ligne ou en présentiel ?",
             desc: "يحتفظ المتعلم بمشاريعه ويطوّرها ضمن ملف أعماله، ويحصل على شهادة إتمام الدورة بعد إكمال البرنامج والمشروع النهائي.",
           },
         ],
-model: [
-          "حصص مباشرة مدة كل منها 1:30 في مجموعات صغيرة",
-          "حصة واحدة أسبوعياً",
+        model: [
+          "حصص مباشرة مدة كل منها ساعة واحدة في مجموعات صغيرة",
+          "اختر حصة أو حصتين أسبوعياً",
           "مواد تعليمية",
           "تمارين",
           "دعم المجتمع",
         ],
       },
-      finalCta: {
-        title: "هل أنت مستعد للبدء؟",
-        subtitle:
-          "احجز حصة تجريبية مجانية وتعرّف على المسار التعليمي الأنسب لك.",
-        cta: "احجز حصة تجريبية مجانية",
-        scarcity: "",
-      },
       leadForm: {
-        badge: "توصية بالدورة",
-        title: "لنجد الدورة المناسبة لطفلك",
+        badge: "التسجيل",
+        title: "سجّل طفلك في Medinova Academy",
         subtitle:
-          "أخبرنا باسمك وعمر طفلك. سنوصي ببداية مناسبة ونشرح لك الخطوات التالية عبر WhatsApp.",
-        cta: "اطلب توصية بالدورة",
+          "شاركنا بياناتك واختر الدورة وعدد الحصص الأسبوعية وطريقة الدفع. سنفتح WhatsApp مع طلب جاهز للإرسال بلمسة واحدة.",
+        cta: "سجّل الآن",
         parentName: "اسمك",
         parentNamePlaceholder: "اسم ولي الأمر",
         studentAge: "عمر طفلك",
         studentAgePlaceholder: "مثال: 9",
+        course: "الدورة",
+        coursePlaceholder: "اختر الدورة",
+        requiredCourse: "يرجى اختيار دورة.",
+        intensity: "الحصص أسبوعياً",
+        cadence: "طريقة الدفع",
         submit: "المتابعة عبر WhatsApp",
         note: "لا نحفظ بياناتك على هذا الموقع. ستظهر في مسودة رسالة على WhatsApp؛ راجعها واضغط على إرسال للتواصل معنا.",
+        emailPrefix: "تفضّل البريد الإلكتروني؟ راسلنا على",
         requiredName: "يرجى إدخال اسمك.",
         invalidAge: "يرجى إدخال عمر صحيح.",
         whatsappMessage:
-          "السلام عليكم، اسمي {name}. عمر طفلي {age} سنة. هل يمكنكم اقتراح الدورة المناسبة له في Medinova Academy؟",
+          "السلام عليكم، اسمي {name}. عمر طفلي {age} سنة. أود تسجيل طفلي في دورة {course}: {intensity} — {price}. يرجى إخباري بالخطوات التالية.",
       },
       faq: {
         badge: "الأسئلة الشائعة",
@@ -3208,15 +3202,15 @@ model: [
           },
           {
             q: "هل الحصص عبر الإنترنت أم حضورياً؟",
-            a: "الحصص مباشرة مع مدرّب، وتتم عن بُعد ضمن مجموعات صغيرة. وتُعقد حصة واحدة أسبوعياً، وتُحدَّد المواعيد بالاتفاق.",
+            a: "الحصص مباشرة مع مدرّب، وتُقدَّم عبر الإنترنت ضمن مجموعات صغيرة للمتعلمين من جميع أنحاء العالم. مدة كل حصة ساعة واحدة، ويمكنك اختيار حصة واحدة أو حصتين أسبوعياً، وتُحدَّد المواعيد بالاتفاق.",
+          },
+          {
+            q: "كم يستغرق إتمام الدورة؟",
+            a: "لا توجد مدة ثابتة: يتقدّم المتعلم بالوتيرة التي تناسبه حتى يتقن المهارة. الدفع شهري، أو يمكنك الدفع مقدماً لثلاثة أشهر بخصم.",
           },
           {
             q: "كم تكلف الدورات؟",
-            a: "نفس السعر لجميع الدورات: 300 درهم شهرياً، أو 800 درهم لثلاثة أشهر — أي توفير 100 درهم مقارنة بالدفع الشهري. حصة واحدة مدتها 1:30 أسبوعياً مشمولة في الصيغتين.",
-          },
-          {
-            q: "هل يمكنني تجربة حصة قبل التسجيل؟",
-            a: "نعم. كل الباقات تشمل حصة تجريبية مجانية قبل التسجيل، ليتعرف المتعلم ووليّ الأمر على طريقة عمل الحصة قبل اتخاذ القرار.",
+            a: "نفس السعر لجميع الدورات. حصة واحدة أسبوعياً: 650 درهم شهرياً، أو 1662 درهم لثلاثة أشهر (توفير 288 درهم). حصتان أسبوعياً: 983 درهم شهرياً، أو 2487 درهم لثلاثة أشهر (توفير 462 درهم). مدة كل حصة مباشرة ساعة واحدة. ادفع شهرياً وتابع حتى الإتقان، أو ادفع مقدماً لثلاثة أشهر للحصول على خصم.",
           },
           {
             q: "ماذا سيتعلم المتعلم فعليًا؟",
@@ -3235,28 +3229,18 @@ model: [
             a: "يحصل المتعلمون على مواد تعليمية وتمارين عملية ومتابعة منتظمة، لمساعدتهم على التقدم خارج أوقات الحصص.",
           },
           {
-            q: "كيف أحجز حصة تجريبية؟",
-            a: "اضغط على «احجز حصة تجريبية مجانية» وتواصل معنا عبر WhatsApp. سنناقش عمر المتعلم واهتماماته ولغته قبل ترتيب الحصة المناسبة.",
+            q: "كيف أسجّل طفلي؟",
+            a: "املأ نموذج التسجيل أو اضغط على أي خيار سعري وتابع عبر WhatsApp. يمكنك أيضاً مراسلتنا على contact@medinovastudio.com. سنؤكد الدورة والموعد واللغة المناسبة لطفلك.",
           },
         ],
       },
       whatsapp: {
         message:
-          "السلام عليكم، أود حجز حصة تجريبية مجانية في Medinova Academy.",
+          "السلام عليكم، أود معرفة المزيد عن دورات Medinova Academy.",
         online: "متاح الآن — تواصل معنا عبر WhatsApp",
         aria: "تواصل معنا عبر WhatsApp",
         quickQuestion: "سؤال سريع عبر WhatsApp",
-        cta: "احجز حصة تجريبية مجانية",
-        trialMessage:
-          "السلام عليكم، أود حجز حصة تجريبية مجانية في Medinova Academy لدورة {course}.",
-        monthlyMessage:
-          "السلام عليكم، أود الاشتراك في الباقة الشهرية ({price}/شهرياً) في Medinova Academy لدورة {course}.",
-        termMessage:
-          "السلام عليكم، أود الاشتراك في باقة 3 أشهر ({price} لثلاثة أشهر) في Medinova Academy لدورة {course}.",
-        monthlyGeneralMessage:
-          "السلام عليكم، أود الاشتراك في الباقة الشهرية ({price}/شهرياً) في Medinova Academy. ما هي الدورة المناسبة لابني؟",
-        termGeneralMessage:
-          "السلام عليكم، أود الاشتراك في باقة 3 أشهر ({price} لثلاثة أشهر) في Medinova Academy. ما هي الدورة المناسبة لابني؟",
+        cta: "سجّل عبر WhatsApp",
       },
     },
     common: {

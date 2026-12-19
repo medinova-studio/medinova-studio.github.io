@@ -26,7 +26,7 @@ const EN: CourseMap = {
     meta: {
       title: "Digital Essentials Course for Kids (7+) | Medinova Academy",
       description:
-        "A live online digital skills course for kids aged 7+ from Rabat, Casablanca and all of Morocco. Computer basics, Word, Excel, PowerPoint, safe internet use and more.",
+        "A live online digital skills course for kids aged 7+ anywhere in the world. Computer basics, Word, Excel, PowerPoint, safe internet use and more.",
     },
     hero: {
       sub: "Build the essential digital skills every child needs for school, safety and confidence online.",
@@ -46,9 +46,9 @@ const EN: CourseMap = {
   },
   scratch: {
     meta: {
-      title: "Scratch Coding for Kids (7+) | Medinova Academy Morocco",
+      title: "Scratch Coding for Kids (7+) | Medinova Academy",
       description:
-        "Learn Scratch programming for kids aged 7+ with live online classes from Medinova Academy in Rabat, Morocco. Build games, stories and animations while learning real coding logic.",
+        "Learn Scratch programming for kids aged 7+ with live online classes from Medinova Academy. Build games, stories and animations while learning real coding logic.",
     },
     hero: {
       sub: "Visual programming that turns curious kids into creators — building logic, sequencing and problem-solving skills through games and stories.",
@@ -70,7 +70,7 @@ const EN: CourseMap = {
     meta: {
       title: "Python Programming for Kids & Teens (11+) | Medinova Academy",
       description:
-        "Live online Python courses for kids and teens aged 11+ in Morocco. Learn real text-based programming, build games and applications, and prepare for advanced tech.",
+        "Live online Python courses for kids and teens aged 11+ worldwide. Learn real text-based programming, build games and applications, and prepare for advanced tech.",
     },
     hero: {
       sub: "From visual blocks to real text code — Python builds structured thinking and gives learners a powerful tool to turn ideas into working programs.",
@@ -92,7 +92,7 @@ const EN: CourseMap = {
     meta: {
       title: "Roblox Game Development for Kids (9+) | Medinova Academy",
       description:
-        "Live online Roblox game development courses for kids aged 9+ from Morocco. Design 3D worlds, learn Lua scripting and publish real Roblox experiences.",
+        "Live online Roblox game development courses for kids aged 9+ worldwide. Design 3D worlds, learn Lua scripting and publish real Roblox experiences.",
     },
     hero: {
       sub: "Turn imagination into interactive 3D worlds. Learners design, build and script their own Roblox experiences — creativity, spatial thinking and real coding combined.",
@@ -112,9 +112,9 @@ const EN: CourseMap = {
   },
   "unity-csharp": {
     meta: {
-      title: "Unity & C# Game Development for Teens (12+) | Medinova Academy",
+      title: "Unity & C# for Teens (12+) | Medinova Academy",
       description:
-        "Live online Unity C# courses for teens aged 12+ in Morocco. Learn professional game development: mechanics, 2D and 3D games, and playable portfolios.",
+        "Live online Unity C# courses for teens aged 12+ worldwide. Learn professional game development: mechanics, 2D and 3D games, and playable portfolios.",
     },
     hero: {
       sub: "Professional game development with Unity and C# — the same tools used by real studios. Learners design mechanics, code gameplay and ship playable projects.",
@@ -134,9 +134,9 @@ const EN: CourseMap = {
   },
   "web-development": {
     meta: {
-      title: "Web Development Course for Kids & Teens (11+) | Medinova Academy",
+      title: "Web Development for Kids & Teens (11+) | Medinova Academy",
       description:
-        "Learn web development online in Morocco: HTML, CSS, JavaScript, PHP and MySQL. Live classes for ages 11+ that build real websites connected to databases.",
+        "Learn web development live online: HTML, CSS, JavaScript, PHP and MySQL. Live classes for ages 11+ that build real websites connected to databases.",
     },
     hero: {
       sub: "From first HTML tag to full websites with real databases. Learners master the full stack of the web, step by step.",
@@ -158,7 +158,7 @@ const EN: CourseMap = {
     meta: {
       title: "Creative Design Course for Kids (10+) | Medinova Academy",
       description:
-        "Live online creative design courses for kids aged 10+ in Morocco. 3D creation, photo editing and video editing — turning ideas into original digital projects.",
+        "Live online creative design courses for kids aged 10+ worldwide. 3D creation, photo editing and video editing — turning ideas into original digital projects.",
     },
     hero: {
       sub: "Where technology meets imagination. Learners explore 3D creation, photo editing and video production to bring original ideas to life.",
@@ -183,7 +183,7 @@ const FR: CourseMap = {
     meta: {
       title: "Cours d'Initiation au Numérique pour Enfants (7+) | Medinova Academy",
       description:
-        "Un cours de compétences numériques en ligne pour enfants dès 7 ans à Rabat, Casablanca et partout au Maroc. Informatique de base, Word, Excel, PowerPoint et usage sûr d'Internet.",
+        "Un cours de compétences numériques en ligne pour enfants dès 7 ans, partout dans le monde. Informatique de base, Word, Excel, PowerPoint et usage sûr d'Internet.",
     },
     hero: {
       sub: "Les compétences numériques essentielles dont chaque enfant a besoin pour l'école, la sécurité et la confiance en ligne.",
@@ -203,9 +203,9 @@ const FR: CourseMap = {
   },
   scratch: {
     meta: {
-      title: "Programmation Scratch pour Enfants (7+) | Medinova Academy Maroc",
+      title: "Programmation Scratch pour Enfants (7+) | Medinova Academy",
       description:
-        "Apprendre la programmation Scratch pour enfants dès 7 ans en cours en ligne avec Medinova Academy à Rabat, Maroc. Créer des jeux, des histoires et des animations en apprenant la vraie logique de programmation.",
+        "Apprendre la programmation Scratch pour enfants dès 7 ans en cours en ligne avec Medinova Academy. Créer des jeux, des histoires et des animations en apprenant la vraie logique de programmation.",
     },
     hero: {
       sub: "La programmation visuelle qui transforme les enfants curieux en créateurs — logique, séquencement et résolution de problèmes à travers jeux et histoires.",
@@ -227,7 +227,7 @@ const FR: CourseMap = {
     meta: {
       title: "Programmation Python pour Enfants & Ados (11+) | Medinova Academy",
       description:
-        "Cours de Python en ligne pour enfants et adolescents dès 11 ans au Maroc. Programmation réelle en texte, création de jeux et d'applications, préparation aux technologies avancées.",
+        "Cours de Python en ligne pour enfants et adolescents dès 11 ans, partout dans le monde. Programmation réelle en texte, création de jeux et d'applications, préparation aux technologies avancées.",
     },
     hero: {
       sub: "Des blocs visuels au vrai code texte — Python développe la pensée structurée et donne un outil puissant pour transformer les idées en programmes fonctionnels.",
@@ -249,7 +249,7 @@ const FR: CourseMap = {
     meta: {
       title: "Développement de Jeux Roblox pour Enfants (9+) | Medinova Academy",
       description:
-        "Cours en ligne de développement de jeux Roblox pour enfants dès 9 ans au Maroc. Conception de mondes 3D, script Lua et publication de vraies expériences Roblox.",
+        "Cours en ligne de développement de jeux Roblox pour enfants dès 9 ans, partout dans le monde. Conception de mondes 3D, script Lua et publication de vraies expériences Roblox.",
     },
     hero: {
       sub: "L'imagination devient des mondes 3D interactifs. Les apprenants conçoivent, construisent et programment leurs propres expériences Roblox — créativité, pensée spatiale et codage réels.",
@@ -271,7 +271,7 @@ const FR: CourseMap = {
     meta: {
       title: "Développement de Jeux Unity & C# pour Ados (12+) | Medinova Academy",
       description:
-        "Cours en ligne Unity C# pour adolescents dès 12 ans au Maroc. Développement de jeux professionnel : mécaniques, jeux 2D et 3D, et portfolios jouables.",
+        "Cours en ligne Unity C# pour adolescents dès 12 ans, partout dans le monde. Développement de jeux professionnel : mécaniques, jeux 2D et 3D, et portfolios jouables.",
     },
     hero: {
       sub: "Le développement de jeux professionnel avec Unity et C# — les mêmes outils que les vrais studios. Les apprenants conçoivent des mécaniques, codent le gameplay et livrent des projets jouables.",
@@ -293,7 +293,7 @@ const FR: CourseMap = {
     meta: {
       title: "Cours de Développement Web pour Enfants & Ados (11+) | Medinova Academy",
       description:
-        "Apprendre le développement web en ligne au Maroc : HTML, CSS, JavaScript, PHP et MySQL. Cours en direct dès 11 ans pour créer de vrais sites connectés à des bases de données.",
+        "Apprendre le développement web en ligne : HTML, CSS, JavaScript, PHP et MySQL. Cours en direct dès 11 ans pour créer de vrais sites connectés à des bases de données.",
     },
     hero: {
       sub: "De la première balise HTML à des sites complets avec bases de données. Les apprenants maîtrisent toute la stack du web, étape par étape.",
@@ -315,7 +315,7 @@ const FR: CourseMap = {
     meta: {
       title: "Cours de Design Créatif pour Enfants (10+) | Medinova Academy",
       description:
-        "Cours de design créatif en ligne pour enfants dès 10 ans au Maroc. Création 3D, retouche photo et montage vidéo — transformer les idées en projets numériques originaux.",
+        "Cours de design créatif en ligne pour enfants dès 10 ans, partout dans le monde. Création 3D, retouche photo et montage vidéo — transformer les idées en projets numériques originaux.",
     },
     hero: {
       sub: "Là où la technologie rencontre l'imagination. Les apprenants explorent la création 3D, la retouche photo et la production vidéo pour donner vie à des idées originales.",
@@ -340,7 +340,7 @@ const AR: CourseMap = {
     meta: {
       title: "دورة أساسيات الحاسوب للأطفال (7+) | أكاديمية Medinova",
       description:
-        "دورة مهارات رقمية عبر الإنترنت للأطفال من سن 7 سنوات في الرباط والدار البيضاء وكل المغرب. أساسيات الحاسوب وWord وExcel وPowerPoint والاستخدام الآمن للإنترنت.",
+        "دورة مهارات رقمية عبر الإنترنت للأطفال من سن 7 سنوات، من أي مكان في العالم. أساسيات الحاسوب وWord وExcel وPowerPoint والاستخدام الآمن للإنترنت.",
     },
     hero: {
       sub: "المهارات الرقمية الأساسية التي يحتاجها كل طفل للمدرسة والأمان والثقة على الإنترنت.",
@@ -360,9 +360,9 @@ const AR: CourseMap = {
   },
   scratch: {
     meta: {
-      title: "تعليم البرمجة بسكراتش للأطفال (7+) | أكاديمية Medinova المغرب",
+      title: "تعليم البرمجة بسكراتش للأطفال (7+) | أكاديمية Medinova",
       description:
-        "تعلم البرمجة بسكراتش للأطفال من سن 7 سنوات في فصول مباشرة عبر الإنترنت مع أكاديمية Medinova في الرباط، المغرب. صنع الألعاب والقصص والرسوم المتحركة مع تعلم منطق البرمجة الحقيقي.",
+        "تعلم البرمجة بسكراتش للأطفال من سن 7 سنوات في فصول مباشرة عبر الإنترنت مع أكاديمية Medinova. صنع الألعاب والقصص والرسوم المتحركة مع تعلم منطق البرمجة الحقيقي.",
     },
     hero: {
       sub: "برمجة مرئية تحوّل الأطفال الفضوليين إلى مبدعين — بناء مهارات التسلسل والمنطق وحل المشكلات عبر الألعاب والقصص.",
@@ -384,7 +384,7 @@ const AR: CourseMap = {
     meta: {
       title: "تعليم بايثون للأطفال والمراهقين (11+) | أكاديمية Medinova",
       description:
-        "دورات بايثون عبر الإنترنت للأطفال والمراهقين من سن 11 سنة في المغرب. برمجة نصية حقيقية، صنع ألعاب وتطبيقات، والتحضير للتقنيات المتقدمة.",
+        "دورات بايثون عبر الإنترنت للأطفال والمراهقين من سن 11 سنة، من أي مكان في العالم. برمجة نصية حقيقية، صنع ألعاب وتطبيقات، والتحضير للتقنيات المتقدمة.",
     },
     hero: {
       sub: "من الكتل المرئية إلى الكود النصي الحقيقي — بايثون يبني التفكير المنظم ويمنح أداة قوية لتحويل الأفكار إلى برامج تعمل.",
@@ -406,7 +406,7 @@ const AR: CourseMap = {
     meta: {
       title: "تطوير ألعاب Roblox للأطفال (9+) | أكاديمية Medinova",
       description:
-        "دورات عبر الإنترنت لتطوير ألعاب Roblox للأطفال من سن 9 سنوات في المغرب. تصميم عوالم ثلاثية الأبعاد وبرمجة Lua ونشر تجارب Roblox حقيقية.",
+        "دورات عبر الإنترنت لتطوير ألعاب Roblox للأطفال من سن 9 سنوات، من أي مكان في العالم. تصميم عوالم ثلاثية الأبعاد وبرمجة Lua ونشر تجارب Roblox حقيقية.",
     },
     hero: {
       sub: "تتحول الخيال إلى عوالم ثلاثية الأبعاد تفاعلية. يصمم المتعلمون عوالم Roblox ويبنونها ويبرمجونها — إبداع وتفكير مكاني وبرمجة حقيقية.",
@@ -428,7 +428,7 @@ const AR: CourseMap = {
     meta: {
       title: "تطوير الألعاب Unity وC# للمراهقين (12+) | أكاديمية Medinova",
       description:
-        "دورات Unity وC# عبر الإنترنت للمراهقين من سن 12 سنة في المغرب. تطوير ألعاب احترافي: آليات اللعب وألعاب ثنائية وثلاثية الأبعاد ومشاريع قابلة للعب.",
+        "دورات Unity وC# عبر الإنترنت للمراهقين من سن 12 سنة، من أي مكان في العالم. تطوير ألعاب احترافي: آليات اللعب وألعاب ثنائية وثلاثية الأبعاد ومشاريع قابلة للعب.",
     },
     hero: {
       sub: "تطوير ألعاب احترافي باستخدام Unity وC# — الأدوات نفسها التي تستخدمها الاستوديوهات الحقيقية. يصمم المتعلمون الآليات ويبرمجون أسلوب اللعب وينجزون مشاريع قابلة للعب.",
@@ -450,7 +450,7 @@ const AR: CourseMap = {
     meta: {
       title: "دورة تطوير الويب للأطفال والمراهقين (11+) | أكاديمية Medinova",
       description:
-        "تعلم تطوير الويب عبر الإنترنت في المغرب: HTML وCSS وJavaScript وPHP وMySQL. فصول مباشرة من سن 11 سنة لبناء مواقع حقيقية متصلة بقواعد البيانات.",
+        "تعلم تطوير الويب عبر الإنترنت: HTML وCSS وJavaScript وPHP وMySQL. فصول مباشرة من سن 11 سنة لبناء مواقع حقيقية متصلة بقواعد البيانات.",
     },
     hero: {
       sub: "من أول وسم HTML إلى مواقع كاملة بقواعد بيانات. يتقن المتعلمون الويب بالكامل خطوة بخطوة.",
@@ -472,7 +472,7 @@ const AR: CourseMap = {
     meta: {
       title: "دورة التصميم الإبداعي للأطفال (10+) | أكاديمية Medinova",
       description:
-        "دورات تصميم إبداعي عبر الإنترنت للأطفال من سن 10 سنوات في المغرب. إنشاء ثلاثي الأبعاد وتحرير الصور والفيديو — تحويل الأفكار إلى مشاريع رقمية أصلية.",
+        "دورات تصميم إبداعي عبر الإنترنت للأطفال من سن 10 سنوات، من أي مكان في العالم. إنشاء ثلاثي الأبعاد وتحرير الصور والفيديو — تحويل الأفكار إلى مشاريع رقمية أصلية.",
     },
     hero: {
       sub: "حيث تلتقي التكنولوجيا بالخيال. يستكشف المتعلمون الإبداع ثلاثي الأبعاد وتحرير الصور وإنتاج الفيديو لإحياء الأفكار الأصلية.",

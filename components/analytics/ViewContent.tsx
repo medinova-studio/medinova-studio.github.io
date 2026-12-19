@@ -14,15 +14,17 @@ export default function ViewContent({
   contentId,
   contentType = "product",
   value,
+  currency,
 }: {
   contentName: string;
   contentId?: string;
   contentType?: string;
   value?: number;
+  currency?: string;
 }) {
   useEffect(() => {
-    trackViewContent({ contentName, contentId, contentType, value });
-  }, [contentName, contentId, contentType, value]);
+    trackViewContent({ contentName, contentId, contentType, value, currency });
+  }, [contentName, contentId, contentType, value, currency]);
 
   return null;
 }

@@ -38,7 +38,7 @@ export default async function GameDevelopmentPage({
       <Portfolio />
       <Founder />
       <Contact />
-      <JsonLd data={gameDevServiceSchema()} />
+      <JsonLd data={gameDevServiceSchema(l)} />
       <JsonLd data={gameListSchema()} />
       <JsonLd
         data={breadcrumbSchema([

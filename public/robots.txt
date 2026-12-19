@@ -2,6 +2,38 @@
 User-agent: *
 Allow: /
 
+# OAI-SearchBot
+User-agent: OAI-SearchBot
+Allow: /
+
+# ChatGPT-User
+User-agent: ChatGPT-User
+Allow: /
+
+# PerplexityBot
+User-agent: PerplexityBot
+Allow: /
+
+# Claude-SearchBot
+User-agent: Claude-SearchBot
+Allow: /
+
+# GPTBot
+User-agent: GPTBot
+Allow: /
+
+# ClaudeBot
+User-agent: ClaudeBot
+Allow: /
+
+# CCBot
+User-agent: CCBot
+Allow: /
+
+# Google-Extended
+User-agent: Google-Extended
+Allow: /
+
 # Host
 Host: https://www.medinovastudio.com
 

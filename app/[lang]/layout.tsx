@@ -42,7 +42,17 @@ export async function generateMetadata({
   params: Promise<{ lang: string }>;
 }): Promise<Metadata> {
   const { lang } = await params;
-  return buildPageMetadata(lang as Lang, "/");
+  const base = buildPageMetadata(lang as Lang, "/");
+  const google = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
+  const bing = process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION;
+  if (!google && !bing) return base;
+  return {
+    ...base,
+    verification: {
+      ...(google ? { google } : {}),
+      ...(bing ? { other: { "msvalidate.01": bing } } : {}),
+    },
+  };
 }
 
 export default async function RootLayout({

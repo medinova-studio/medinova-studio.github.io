@@ -11,6 +11,28 @@ const nextConfig = {
       },
     ],
   },
+  async redirects() {
+    // Blog posts about the academy were renamed to remove "in-morocco" from
+    // their slugs now that the academy serves learners worldwide. Preserve any
+    // existing links with permanent redirects in every locale.
+    const renamedPosts = [
+      [
+        "coding-courses-for-kids-in-morocco-online-and-live",
+        "coding-classes-for-kids-online-live",
+      ],
+      [
+        "english-coding-classes-for-kids-in-morocco",
+        "english-coding-classes-for-kids-online",
+      ],
+    ];
+    return renamedPosts.flatMap(([from, to]) =>
+      ["en", "fr", "ar"].map((lang) => ({
+        source: `/${lang}/blog/${from}`,
+        destination: `/${lang}/blog/${to}`,
+        permanent: true,
+      }))
+    );
+  },
   async headers() {
     return [
       {

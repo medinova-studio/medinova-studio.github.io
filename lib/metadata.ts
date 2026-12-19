@@ -7,22 +7,19 @@ type PageMeta = { title: string; description: string };
 
 const SITE_META: Record<Lang, PageMeta> = {
   en: {
-    title:
-      "Medinova Studio — Game Development Studio & Coding Academy | Rabat, Morocco",
+    title: "Medinova Studio — Game Dev Studio & Online Coding Academy",
     description:
-      "Medinova Studio is an active game development studio & online coding academy serving all of Morocco — custom Unity C# game development, AR/VR & WebGL experiences, AI growth systems, and live coding tracks in Scratch, Python, and Unity C# for kids and adults.",
+      "Independent game development studio and live online coding academy for ages 7+. Unity C# games, AR/VR, growth systems and coding courses worldwide.",
   },
   fr: {
-    title:
-      "Medinova Studio — Studio de jeux vidéo & Académie de code | Rabat, Maroc",
+    title: "Medinova Studio — Studio de jeux & académie de code",
     description:
-      "Medinova Studio est un studio de développement de jeux vidéo et une académie de code en ligne au service de tout le Maroc — jeux Unity C#, expériences AR/VR & WebGL, systèmes d'IA et parcours de code en ligne en Scratch, Python et Unity C# pour enfants et adultes.",
+      "Studio de jeux indépendant et académie de code en ligne dès 7 ans : jeux Unity C#, AR/VR, croissance B2B et cours de code pour apprenants du monde entier.",
   },
   ar: {
-    title:
-      "Medinova Studio — استوديو تطوير الألعاب وأكاديمية البرمجة | الرباط، المغرب",
+    title: "Medinova Studio — استوديو ألعاب وأكاديمية برمجة عبر الإنترنت",
     description:
-      "استوديو Medinova استوديو نشط لتطوير الألعاب وأكاديمية برمجة عبر الإنترنت تخدم كل المغرب — ألعاب Unity C# وتجارب AR/VR وWebGL وأنظمة ذكاء اصطناعي ودورات برمجة مباشرة في Scratch وPython وUnity C# للأطفال والكبار.",
+      "استوديو مستقل لتطوير الألعاب وأكاديمية برمجة مباشرة عبر الإنترنت من سن 7 سنوات: ألعاب Unity C# وتجارب AR/VR وأنظمة نمو ودورات برمجة للمتعلمين حول العالم.",
   },
 };
 
@@ -32,84 +29,105 @@ const PAGE_META: Record<
 > = {
   "/academy": {
     en: {
-      title:
-        "Medinova Academy — Online Coding & Game Development Courses in Morocco",
+      title: "Online Coding Classes for Kids (7+) | Medinova Academy",
       description:
-        "Practical technology and coding education for learners aged 7+, taught live online by the founder of Medinova Studio. Learn digital skills, Scratch, Python, game development, web development and creative design — from Rabat, Casablanca and all of Morocco.",
+        "Live online coding classes for kids and teens ages 7+: Scratch, Python, Roblox, Unity, web development and design, taught in English by a studio founder.",
     },
     fr: {
-      title:
-        "Medinova Academy — Cours de code et de développement de jeux en ligne au Maroc",
+      title: "Cours de code en ligne pour enfants (7+) | Medinova Academy",
       description:
-        "Une formation pratique en technologie et en code pour les apprenants dès 7 ans, animée en ligne par le fondateur de Medinova Studio. Scratch, Python, développement de jeux, développement web et design créatif — depuis Rabat, Casablanca et partout au Maroc.",
+        "Cours de code et de jeux en direct pour enfants et ados dès 7 ans : Scratch, Python, Roblox, Unity, web et design — en ligne, partout dans le monde.",
     },
     ar: {
-      title:
-        "أكاديمية Medinova — دورات برمجة وتطوير ألعاب عبر الإنترنت في المغرب",
+      title: "دورات برمجة وتطوير ألعاب مباشرة للأطفال (7+) | أكاديمية Medinova",
       description:
-        "تعليم عملي في التكنولوجيا والبرمجة للمتعلمين من سن 7 سنوات، يقدَّم مباشرة عبر الإنترنت بواسطة مؤسس Medinova Studio. سكراتش، بايثون، تطوير الألعاب، تطوير الويب والتصميم الإبداعي — من الرباط والدار البيضاء وكل المغرب.",
+        "دورات برمجة وتطوير ألعاب مباشرة عبر الإنترنت من سن 7 سنوات: سكراتش، بايثون، روبلوكس، Unity وتطوير الويب والتصميم — للمتعلمين في جميع أنحاء العالم.",
     },
   },
   "/agency": {
     en: {
-      title: "Growth Agency — 360° Digital Growth & AI Automation",
+      title: "B2B Growth Agency — Websites, Ads & AI Automation",
       description:
-        "High-converting web platforms, AI acquisition systems, and digital growth engines.",
+        "High-converting websites, performance ads and AI WhatsApp automation for B2B brands — a full-funnel growth agency working with clients worldwide.",
     },
     fr: {
-      title: "Agence de croissance — Croissance digitale 360° & Automatisation IA",
+      title: "Agence de croissance B2B — Sites web, publicité & IA",
       description:
-        "Plateformes web à fort taux de conversion, systèmes d'acquisition IA et moteurs de croissance digitale.",
+        "Sites web à forte conversion, publicité performante et automatisation WhatsApp par IA pour marques B2B — une agence full-funnel au service de clients du monde entier.",
     },
     ar: {
-      title: "وكالة النمو — نمو رقمي 360° وأتمتة الذكاء الاصطناعي",
+      title: "وكالة نمو B2B — مواقع ويب وإعلانات وأتمتة بالذكاء الاصطناعي",
       description:
-        "منصات ويب عالية التحويل، أنظمة اكتساب عملاء بالذكاء الاصطناعي، ومحركات نمو رقمي.",
+        "منصات ويب عالية التحويل وإعلانات مدفوعة وأتمتة واتساب بالذكاء الاصطناعي لعلامات B2B — وكالة نمو متكاملة تخدم عملاء حول العالم.",
     },
   },
   "/game-development": {
     en: {
-      title: "Game Development Agency — Medinova Studio",
+      title: "Unity Game Development Studio | Medinova Studio",
       description:
-        "Custom Unity C# game development, AR/VR & WebGL experiences, and cross-platform game production — an active game development studio based in Morocco, delivering worldwide.",
+        "Custom Unity C# game development, AR/VR and WebGL experiences, and full-cycle mobile and PC game production for clients worldwide.",
     },
     fr: {
-      title: "Agence de développement de jeux — Medinova Studio",
+      title: "Studio de développement de jeux Unity | Medinova Studio",
       description:
-        "Développement de jeux Unity C# sur mesure, expériences AR/VR & WebGL et production de jeux multi-plateformes — un studio actif basé au Maroc, qui livre dans le monde entier.",
+        "Développement de jeux Unity C# sur mesure, expériences AR/VR et WebGL, production mobile et PC pour des clients dans le monde entier.",
     },
     ar: {
-      title: "وكالة تطوير الألعاب — Medinova Studio",
+      title: "استوديو تطوير ألعاب Unity | Medinova Studio",
       description:
-        "تطوير ألعاب Unity C# مخصصة، وتجارب AR/VR وWebGL، وإنتاج ألعاب متعدد المنصات — استوديو نشط مقره المغرب ويخدم العملاء حول العالم.",
+        "تطوير ألعاب Unity C# مخصصة، وتجارب AR/VR وWebGL، وإنتاج كامل لألعاب الجوال والحاسوب لعملاء حول العالم.",
     },
   },
   "/who-we-are": {
     en: {
-      title: "Who We Are — Medinova Studio",
+      title: "About Medinova Studio — Game Dev & Coding Academy",
       description:
-        "Medinova Studio is an active game development studio and online coding academy based in Morocco — Unity C# games, AR/VR & WebGL experiences, B2B growth systems, and live coding tracks in Scratch, Python, and Unity C#.",
+        "Meet the independent game development studio and online coding academy behind Unity C# games, AR/VR experiences, growth systems and live coding courses.",
     },
     fr: {
-      title: "Qui sommes-nous — Medinova Studio",
+      title: "À propos de Medinova Studio — Jeux & académie de code",
       description:
-        "Medinova Studio est un studio de développement de jeux actif et une académie de code en ligne basés au Maroc — jeux Unity C#, expériences AR/VR & WebGL, systèmes de croissance B2B et parcours de code en direct en Scratch, Python et Unity C#.",
+        "Découvrez le studio de développement de jeux et l'académie de code en ligne derrière des jeux Unity C#, des expériences AR/VR et des cours de code en direct.",
     },
     ar: {
       title: "من نحن — Medinova Studio",
       description:
-        "استوديو Medinova استوديو نشط لتطوير الألعاب وأكاديمية برمجة عبر الإنترنت مقره المغرب — ألعاب Unity C# وتجارب AR/VR وWebGL وأنظمة نمو B2B ودورات برمجة مباشرة في Scratch وPython وUnity C#.",
+        "تعرّف على استوديو تطوير الألعاب وأكاديمية البرمجة عبر الإنترنت: ألعاب Unity C# وتجارب AR/VR وأنظمة نمو ودورات برمجة مباشرة.",
     },
   },
   "/privacy": {
-    en: { title: "Privacy Policy", description: "How Medinova Studio collects, uses, and protects your personal data across our website, agency, and academy services." },
-    fr: { title: "Politique de confidentialité", description: "Comment Medinova Studio collecte, utilise et protège vos données personnelles sur notre site web, notre agence et notre académie." },
-    ar: { title: "سياسة الخصوصية", description: "كيف يجمع استوديو Medinova بياناتك الشخصية ويستخدمها ويحميها عبر موقعنا ووكالتنا وأكاديميتنا." },
+    en: {
+      title: "Privacy Policy | Medinova Studio",
+      description:
+        "How Medinova Studio collects, uses and protects personal data across its website, game studio, growth agency and academy services.",
+    },
+    fr: {
+      title: "Politique de confidentialité | Medinova Studio",
+      description:
+        "Comment Medinova Studio collecte, utilise et protège vos données personnelles sur son site, son studio de jeux, son agence et son académie.",
+    },
+    ar: {
+      title: "سياسة الخصوصية | Medinova Studio",
+      description:
+        "كيف يجمع استوديو Medinova بياناتك الشخصية ويستخدمها ويحميها عبر موقعه واستوديو الألعاب ووكالة النمو والأكاديمية.",
+    },
   },
   "/terms": {
-    en: { title: "Terms of Service", description: "Terms governing the use of Medinova Studio's website, game development services, growth agency, and Medinova Academy." },
-    fr: { title: "Conditions d'utilisation", description: "Conditions régissant l'utilisation du site web de Medinova Studio, de ses services de développement de jeux, de son agence de croissance et de Medinova Academy." },
-    ar: { title: "شروط الخدمة", description: "الشروط التي تحكم استخدام موقع Medinova Studio وخدمات تطوير الألعاب ووكالة النمو وأكاديمية Medinova." },
+    en: {
+      title: "Terms of Service | Medinova Studio",
+      description:
+        "Terms governing the use of Medinova Studio's website, game development services, growth agency and Medinova Academy.",
+    },
+    fr: {
+      title: "Conditions d'utilisation | Medinova Studio",
+      description:
+        "Conditions régissant l'utilisation du site de Medinova Studio, de ses services de développement de jeux, de son agence et de Medinova Academy.",
+    },
+    ar: {
+      title: "شروط الخدمة | Medinova Studio",
+      description:
+        "الشروط التي تحكم استخدام موقع Medinova Studio وخدمات تطوير الألعاب ووكالة النمو وأكاديمية Medinova.",
+    },
   },
 };
 

@@ -46,7 +46,8 @@ export async function generateMetadata({
       title: post.title,
       description: post.description,
       publishedTime: post.date,
-      authors: ["Medinova Studio"],
+      ...(post.updatedAt ? { modifiedTime: post.updatedAt } : {}),
+      authors: ["Mounir Abbotti"],
       images: [post.hero],
     },
     alternates,
@@ -95,6 +96,20 @@ export default async function BlogPostPage({ params }: PageProps) {
             <h1 className="mt-5 font-display text-3xl sm:text-5xl font-bold text-ink tracking-tight text-balance leading-[1.12]">
               {post.title}
             </h1>
+            <p className="mt-4 text-sm text-ink-tertiary">
+              {l === "fr" ? "Par " : l === "ar" ? "بقلم " : "By "}
+              <Link
+                href={`/${l}/who-we-are`}
+                className="font-semibold text-ink underline decoration-hairline-strong underline-offset-4 transition-colors hover:text-primary"
+              >
+                Mounir Abbotti
+              </Link>
+              {l === "fr"
+                ? " — fondateur de Medinova Studio et formateur principal"
+                : l === "ar"
+                  ? " — مؤسس Medinova Studio والمدرّب الرئيسي"
+                  : " — Founder of Medinova Studio & Lead Instructor"}
+            </p>
           </div>
         </header>
 
@@ -284,13 +299,27 @@ export default async function BlogPostPage({ params }: PageProps) {
               <p className="mt-3 text-base text-ink-subtle leading-relaxed">
                 {post.course.body}
               </p>
-              <Link
-                href={`/${l}/academy/courses/${post.course.slug}`}
-                className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-ink"
-              >
-                {t.readMore}
-                <ArrowRight className="w-4 h-4 rtl:rotate-180" />
-              </Link>
+              <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
+                <Link
+                  href={`/${l}/academy/courses/${post.course.slug}`}
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-ink"
+                >
+                  {t.readMore}
+                  <ArrowRight className="w-4 h-4 rtl:rotate-180" />
+                </Link>
+                <Link
+                  href={`/${l}/academy#pricing`}
+                  className="text-sm font-semibold text-ink-subtle underline decoration-hairline-strong underline-offset-4 transition-colors hover:text-primary"
+                >
+                  {translations[l].academy.nav.pricing}
+                </Link>
+                <Link
+                  href={`/${l}/academy#faq`}
+                  className="text-sm font-semibold text-ink-subtle underline decoration-hairline-strong underline-offset-4 transition-colors hover:text-primary"
+                >
+                  {translations[l].academy.nav.faq}
+                </Link>
+              </div>
             </div>
           )}
 
@@ -449,7 +478,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           { name: post.title, path: crumb },
         ])}
       />
-      {post.slug === "english-coding-classes-for-kids-in-morocco" &&
+      {post.slug === "english-coding-classes-for-kids-online" &&
         (() => {
           const faqHeaderIndex = post.sections.findIndex((s) =>
             ["Frequently Asked Questions", "Questions fréquentes", "الأسئلة الشائعة"].includes(s.heading.trim())

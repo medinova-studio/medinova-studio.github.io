@@ -10,6 +10,7 @@ import Teaching from "@/components/academy/Teaching";
 import FAQ from "@/components/academy/FAQ";
 import FinalCta from "@/components/academy/FinalCta";
 import StickyCta from "@/components/academy/StickyCta";
+import { AcademyEnrollProvider } from "@/components/academy/AcademyEnrollContext";
 import ViewContent from "@/components/analytics/ViewContent";
 import JsonLd from "@/components/JsonLd";
 import {
@@ -45,9 +46,11 @@ export default async function AcademyPage({
       <Teaching />
       <Founder />
       <Work />
-      <Pricing leadCapture />
-      <FAQ />
-      <FinalCta leadCapture />
+      <AcademyEnrollProvider>
+        <Pricing />
+        <FAQ />
+        <FinalCta />
+      </AcademyEnrollProvider>
       <StickyCta />
       <ViewContent contentName="Medinova Academy" contentType="product_list" />
       <JsonLd data={academySchema(l)} />

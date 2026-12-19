@@ -1,12 +1,33 @@
 import { translations, type Lang } from "@/lib/i18n";
 import { COURSE_SLUGS } from "@/lib/courses";
-import { PRICING } from "@/lib/pricing";
+import {
+  CADENCES,
+  currencyFor,
+  INTENSITIES,
+  priceTable,
+  PRICING,
+} from "@/lib/pricing";
 
 export const SITE_URL = "https://www.medinovastudio.com";
 
 export const ORG_ID = `${SITE_URL}/#organization`;
-export const ACADEMY_ID = `${SITE_URL}/#academy`;
 export const FOUNDER_ID = `${SITE_URL}/#founder`;
+
+/**
+ * Localized academy entity id. The academy URL, name and description change per
+ * locale, so each locale gets its own stable entity instead of reusing one
+ * `@id` with conflicting URLs across en/fr/ar pages.
+ */
+export function academyId(lang: Lang = "en") {
+  return `${SITE_URL}/${lang}/academy#academy`;
+}
+
+/** ISO 8601 duration for one live session, e.g. PT1H for 60 minutes. */
+function sessionDurationIso() {
+  return PRICING.sessionMinutes % 60 === 0
+    ? `PT${PRICING.sessionMinutes / 60}H`
+    : `PT${PRICING.sessionMinutes}M`;
+}
 
 const sameAs = [
   "https://www.linkedin.com/company/medinova-studio/",
@@ -29,9 +50,11 @@ function personNode() {
     "@type": "Person",
     "@id": FOUNDER_ID,
     name: "Mounir Abbotti",
-    jobTitle: "Founder & Lead Systems Engineer",
+    jobTitle: "Founder, Lead Systems Engineer & Lead Instructor",
+    description:
+      "Founder of Medinova Studio, game developer and live online coding instructor for learners aged 7+ in English, French and Arabic.",
     worksFor: { "@id": ORG_ID },
-    url: `${SITE_URL}/who-we-are`,
+    url: `${SITE_URL}/en/who-we-are`,
     image: `${SITE_URL}/images/Founder.webp`,
     sameAs: [
       "https://www.linkedin.com/in/mouunirdev/",
@@ -42,6 +65,12 @@ function personNode() {
       "Game Physics",
       "WebGL",
       "Game Design",
+      "Coding Education for Kids",
+      "Online Teaching",
+      "Scratch Programming",
+      "Python Programming",
+      "Roblox Game Development",
+      "Web Development",
     ],
   };
 }
@@ -54,7 +83,7 @@ function orgNode() {
     legalName: "Medinova Studio",
     alternateName: "Medinova Growth",
     description:
-      "Medinova Studio is an active game development studio and online coding academy based in Kenitra, Morocco, serving students and clients across Rabat, Casablanca and all of Morocco. We ship custom Unity C# games, AR/VR and WebGL experiences, AI-driven digital growth systems, and live online coding tracks.",
+      "Medinova Studio is an active game development studio and online coding academy based in Kenitra, Morocco, working with clients and learners worldwide. We ship custom Unity C# games, AR/VR and WebGL experiences, AI-driven digital growth systems, and live online coding tracks in Scratch, Python and Unity C# for kids and adults.",
     url: SITE_URL,
     foundingDate: "2026",
     founder: { "@id": FOUNDER_ID },
@@ -85,6 +114,7 @@ function orgNode() {
       { "@type": "City", name: "Casablanca" },
       { "@type": "Country", name: "Morocco" },
       { "@type": "AdministrativeArea", name: "North Africa" },
+      { "@type": "Place", name: "Worldwide" },
     ],
     knowsAbout: [
       "Unity C# Game Development",
@@ -98,28 +128,57 @@ function orgNode() {
   };
 }
 
+/**
+ * One Offer per intensity (1 or 2 sessions/week) x cadence (monthly or 3 months
+ * prepaid), priced in the locale's currency (USD for en/fr, MAD for ar).
+ */
+function academyOffers(lang: Lang, url?: string) {
+  const { pricing } = translations[lang].academy;
+  const table = priceTable(lang);
+  const currency = currencyFor(lang);
+
+  return INTENSITIES.flatMap((intensity) =>
+    CADENCES.map((cadence) => ({
+      "@type": "Offer",
+      name: `${
+        intensity === "two" ? pricing.intensityTwo : pricing.intensityOne
+      } — ${cadence === "monthly" ? pricing.monthlyLabel : pricing.termLabel}`,
+      category: "Paid",
+      availability: "InStock",
+      price: String(table[intensity][cadence]),
+      priceCurrency: currency,
+      ...(url ? { url } : {}),
+    }))
+  );
+}
+
 function academyNode(lang: Lang) {
   const t = translations[lang].academy;
   const academyUrl = `${SITE_URL}/${lang}/academy`;
   return {
     "@type": "EducationalOrganization",
-    "@id": ACADEMY_ID,
+    "@id": academyId(lang),
     name: "Medinova Academy",
     url: academyUrl,
     parentOrganization: { "@id": ORG_ID },
+    founder: { "@id": FOUNDER_ID },
+    sameAs,
     description:
-      "Practical technology and coding education for learners aged 7+, taught live online by the founder of Medinova Studio. Courses in digital essentials, Scratch, Python, Roblox, Unity & C#, web development and creative design.",
+      "Practical technology and coding education for learners aged 7+, taught live online by the founder of Medinova Studio for students anywhere in the world. Courses in digital essentials, Scratch, Python, Roblox, Unity & C#, web development and creative design.",
+    email: "contact@medinovastudio.com",
     telephone: "+212703702976",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Kenitra",
-      addressRegion: "Rabat-Salé-Kénitra",
-      addressCountry: "MA",
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "admissions",
+      email: "contact@medinovastudio.com",
+      telephone: "+212703702976",
+      availableLanguage: ["en", "fr", "ar"],
+      areaServed: "Worldwide",
     },
-    areaServed: ["MA"],
-    // Offers the real monthly and term prices. Previously every course was
-    // advertised with no price at all, which reads as free or unpriced to
-    // consumers and search engines alike.
+    areaServed: "Worldwide",
+    // Offers the real prices for both intensities and cadences. Previously every
+    // course was advertised with no price at all, which reads as free or
+    // unpriced to consumers and search engines alike.
     hasCourse: COURSE_SLUGS.map((slug) => {
       const course = t.courses.items[slug];
       const courseUrl = `${SITE_URL}/${lang}/academy/courses/${slug}`;
@@ -129,34 +188,18 @@ function academyNode(lang: Lang) {
         name: course.name,
         description: course.desc,
         url: courseUrl,
-        provider: { "@id": ORG_ID },
+        provider: { "@id": academyId(lang) },
         typicalAgeRange: course.age,
         inLanguage: lang,
+        // Google Course structured data expects offers on the Course itself and
+        // an ISO 8601 duration on the CourseInstance, not prose.
+        offers: academyOffers(lang, courseUrl),
         hasCourseInstance: {
           "@type": "CourseInstance",
           courseMode: "Online",
-          courseWorkload: `Live instructor-led ${PRICING.sessionMinutes}-minute sessions in small groups`,
+          courseWorkload: sessionDurationIso(),
+          location: { "@type": "VirtualLocation" },
           instructor: { "@id": FOUNDER_ID },
-          offers: [
-            {
-              "@type": "Offer",
-              name: "Monthly",
-              category: "Enrollment",
-              availability: "InStock",
-              price: String(PRICING.monthly),
-              priceCurrency: PRICING.currency,
-              url: academyUrl,
-            },
-            {
-              "@type": "Offer",
-              name: "3 months",
-              category: "Enrollment",
-              availability: "InStock",
-              price: String(PRICING.term),
-              priceCurrency: PRICING.currency,
-              url: academyUrl,
-            },
-          ],
         },
       };
     }),
@@ -239,7 +282,7 @@ export function personSchema() {
 }
 
 export function courseSchema(
-  lang: string,
+  lang: Lang,
   slug: string,
   data: {
     name: string;
@@ -257,37 +300,25 @@ export function courseSchema(
     description: data.description,
     url: courseUrl,
     image: `${SITE_URL}${data.image}`,
-    provider: { "@id": ORG_ID },
+    provider: {
+      "@type": "EducationalOrganization",
+      "@id": academyId(lang),
+      name: "Medinova Academy",
+      url: `${SITE_URL}/${lang}/academy`,
+    },
     educationalLevel: "K-12 and teen learning",
     typicalAgeRange: data.age,
     inLanguage: lang,
     teaches: ["Coding", "Programming", "Game Development", "Problem Solving"],
+    // Both intensities and both cadences are listed at Course level, which is
+    // where Google's Course structured data expects `offers`.
+    offers: academyOffers(lang, courseUrl),
     hasCourseInstance: {
       "@type": "CourseInstance",
       courseMode: "Online",
-      courseWorkload: `Live instructor-led ${PRICING.sessionMinutes}-minute sessions in small groups`,
+      courseWorkload: sessionDurationIso(),
       location: { "@type": "VirtualLocation" },
-      // Both real plans are listed. The previous single `price: "0"` offer
-      // contradicted the paid nature of the course and misrepresented it to
-      // search engines as free.
-      offers: [
-        {
-          "@type": "Offer",
-          name: "Monthly",
-          category: "Enrollment",
-          availability: "InStock",
-          price: String(PRICING.monthly),
-          priceCurrency: PRICING.currency,
-        },
-        {
-          "@type": "Offer",
-          name: "3 months",
-          category: "Enrollment",
-          availability: "InStock",
-          price: String(PRICING.term),
-          priceCurrency: PRICING.currency,
-        },
-      ],
+      instructor: { "@id": FOUNDER_ID },
     },
   };
 }
@@ -315,20 +346,27 @@ export function articleSchema(
     datePublished: data.datePublished,
     dateModified: data.dateModified ?? data.datePublished,
     inLanguage: data.inLanguage ?? "en",
-    author: { "@id": FOUNDER_ID },
+    author: {
+      "@type": "Person",
+      "@id": FOUNDER_ID,
+      name: "Mounir Abbotti",
+      url: `${SITE_URL}/en/who-we-are`,
+    },
     publisher: { "@id": ORG_ID },
     mainEntityOfPage: data.url,
   };
 }
 
-export function serviceSchema() {
-  const t = translations.en.agency;
+export function serviceSchema(lang: Lang = "en") {
+  const t = translations[lang].agency;
+  const url = `${SITE_URL}/${lang}/agency`;
   return {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": `${url}#service`,
     serviceType: "B2B Digital Growth & AI Automation",
     name: "Medinova Growth — 360° Digital Growth & AI Automation Agency",
-    url: `${SITE_URL}/agency`,
+    url,
     provider: { "@id": ORG_ID },
     areaServed: ["MA", "North Africa", "Worldwide"],
     hasOfferCatalog: {
@@ -349,14 +387,16 @@ export function serviceSchema() {
   };
 }
 
-export function gameDevServiceSchema() {
-  const t = translations.en.services;
+export function gameDevServiceSchema(lang: Lang = "en") {
+  const t = translations[lang].services;
+  const url = `${SITE_URL}/${lang}/game-development`;
   return {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": `${url}#service`,
     serviceType: "Custom Game Development & Engineering",
     name: "Medinova Studio — Game Development Agency",
-    url: `${SITE_URL}/game-development`,
+    url,
     provider: { "@id": ORG_ID },
     areaServed: ["MA", "North Africa", "Worldwide"],
     hasOfferCatalog: {
@@ -371,6 +411,36 @@ export function gameDevServiceSchema() {
           serviceType: card.title,
           description: card.description,
         },
+      })),
+    },
+  };
+}
+
+export function collectionPageSchema(data: {
+  name: string;
+  description: string;
+  url: string;
+  inLanguage: string;
+  items: { name: string; url: string }[];
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": data.url,
+    name: data.name,
+    description: data.description,
+    url: data.url,
+    inLanguage: data.inLanguage,
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    mainEntity: {
+      "@type": "ItemList",
+      name: data.name,
+      numberOfItems: data.items.length,
+      itemListElement: data.items.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        url: item.url,
+        name: item.name,
       })),
     },
   };

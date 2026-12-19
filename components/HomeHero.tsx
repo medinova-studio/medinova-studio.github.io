@@ -5,7 +5,7 @@ import Button from "@/components/ui/Button";
 import Reveal from "@/components/ui/Reveal";
 
 export default function HomeHero() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const { hero } = t.hub;
 
   return (
@@ -25,8 +25,8 @@ export default function HomeHero() {
 
           <Reveal delay={0.3}>
             <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4">
-              <Button href="/#solutions">{hero.ctaPrimary}</Button>
-              <Button href="/#contact" variant="secondary">
+              <Button href={`/${lang}#solutions`}>{hero.ctaPrimary}</Button>
+              <Button href={`/${lang}#contact`} variant="secondary">
                 {hero.ctaSecondary}
               </Button>
             </div>

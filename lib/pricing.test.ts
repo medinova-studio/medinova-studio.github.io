@@ -1,65 +1,137 @@
 import { describe, expect, it } from "vitest";
 import {
   academyLeadWhatsAppUrl,
-  academyPlanWhatsAppUrl,
-  academyTrialWhatsAppUrl,
+  academyWhatsAppUrl,
 } from "@/lib/academy";
 import { translations, LANGS } from "@/lib/i18n";
 import { COURSE_SLUGS } from "@/lib/courses";
 import {
+  CADENCES,
+  currencyFor,
   fill,
   formatPrice,
   formatSessionLength,
-  PER_SESSION_MONTHLY,
-  PER_SESSION_TERM,
+  INTENSITIES,
+  LOCALE_CURRENCY,
+  perSessionPrice,
+  planKey,
+  planPrice,
   PRICING,
-  TERM_LIST_COST,
-  TERM_SAVING,
-  TERM_SESSIONS,
+  priceTable,
+  sessionsPerMonth,
+  termListCost,
+  termMonthlyEquivalent,
+  termSaving,
+  termSessions,
 } from "@/lib/pricing";
 
 const decode = (url: string) => decodeURIComponent(url.split("?text=")[1]);
 
 describe("pricing constants", () => {
-  it("derives the advertised saving from the two plan prices", () => {
-    expect(TERM_LIST_COST).toBe(900);
-    expect(TERM_SAVING).toBe(100);
-    expect(TERM_SESSIONS).toBe(12);
+  it("uses 60-minute sessions and 3-month prepaid blocks", () => {
+    expect(PRICING.sessionMinutes).toBe(60);
+    expect(PRICING.termMonths).toBe(3);
+    expect(PRICING.weeksPerMonth).toBe(4);
   });
 
-  it("quotes whole dirhams per session", () => {
-    expect(PER_SESSION_MONTHLY).toBe(75);
-    // 800 / 12 is 66.67, which must not surface as a fractional dirham.
-    expect(PER_SESSION_TERM).toBe(67);
+  it("locks the USD and MAD prices for both intensities and cadences", () => {
+    expect(PRICING.usd).toEqual({
+      one: { monthly: 79, term: 207 },
+      two: { monthly: 119, term: 297 },
+    });
+    expect(PRICING.mad).toEqual({
+      one: { monthly: 650, term: 1662 },
+      two: { monthly: 983, term: 2487 },
+    });
   });
 
-  it("never reports the term plan as costing more than month to month", () => {
-    expect(PRICING.term).toBeLessThan(TERM_LIST_COST);
+  it("maps each locale to its currency", () => {
+    expect(LOCALE_CURRENCY).toEqual({ en: "USD", fr: "USD", ar: "MAD" });
+    expect(currencyFor("en")).toBe("USD");
+    expect(currencyFor("fr")).toBe("USD");
+    expect(currencyFor("ar")).toBe("MAD");
+  });
+
+  it("derives session counts from intensity", () => {
+    expect(sessionsPerMonth("one")).toBe(4);
+    expect(sessionsPerMonth("two")).toBe(8);
+    expect(termSessions("one")).toBe(12);
+    expect(termSessions("two")).toBe(24);
+  });
+
+  it("derives the advertised saving from monthly and term prices", () => {
+    expect(termListCost("en", "one")).toBe(237);
+    expect(termSaving("en", "one")).toBe(30);
+    expect(termListCost("en", "two")).toBe(357);
+    expect(termSaving("en", "two")).toBe(60);
+
+    expect(termListCost("ar", "one")).toBe(1950);
+    expect(termSaving("ar", "one")).toBe(288);
+    expect(termListCost("ar", "two")).toBe(2949);
+    expect(termSaving("ar", "two")).toBe(462);
+  });
+
+  it("never prices the term block above paying monthly", () => {
+    for (const lang of LANGS) {
+      for (const intensity of INTENSITIES) {
+        expect(planPrice(lang, intensity, "term")).toBeLessThan(
+          termListCost(lang, intensity)
+        );
+      }
+    }
+  });
+
+  it("quotes the monthly equivalent of the prepaid block", () => {
+    expect(termMonthlyEquivalent("en", "one")).toBe(69);
+    expect(termMonthlyEquivalent("en", "two")).toBe(99);
+    expect(termMonthlyEquivalent("ar", "one")).toBe(554);
+    expect(termMonthlyEquivalent("ar", "two")).toBe(829);
+  });
+
+  it("quotes effective per-session prices to cents in USD and whole dirhams in MAD", () => {
+    expect(perSessionPrice("en", "one", "monthly")).toBe(19.75);
+    expect(perSessionPrice("en", "two", "monthly")).toBe(14.88);
+    expect(perSessionPrice("en", "one", "term")).toBe(17.25);
+    expect(perSessionPrice("en", "two", "term")).toBe(12.38);
+
+    // Whole dirhams only — fractional dirhams read as false precision.
+    expect(perSessionPrice("ar", "one", "monthly")).toBe(163);
+    expect(perSessionPrice("ar", "two", "monthly")).toBe(123);
+    expect(perSessionPrice("ar", "one", "term")).toBe(139);
+    expect(perSessionPrice("ar", "two", "term")).toBe(104);
+  });
+
+  it("returns the locale price table and stable plan keys", () => {
+    expect(priceTable("en")).toBe(PRICING.usd);
+    expect(priceTable("ar")).toBe(PRICING.mad);
+    expect(planKey("one", "monthly")).toBe("one-monthly");
+    expect(planKey("two", "term")).toBe("two-term");
   });
 });
 
 describe("formatPrice", () => {
-  it("uses the ISO code in English and the local short form in French", () => {
-    expect(formatPrice(300, "en")).toBe("300 MAD");
-    expect(formatPrice(300, "fr")).toBe("300 DH");
+  it("uses USD for English and French", () => {
+    expect(formatPrice(79, "en")).toBe("$79");
+    expect(formatPrice(79, "fr")).toBe("$79");
   });
 
   it("uses the Arabic currency name with Western digits", () => {
     // Arabic-script Morocco writes Arabic text with 0-9, not Eastern
-    // Arabic-Indic numerals, so the digits must not be transliterated.
-    expect(formatPrice(300, "ar")).toBe("300 درهم");
+    // Arabic-Indian numerals, so the digits must not be transliterated.
+    expect(formatPrice(650, "ar")).toBe("650 درهم");
   });
 
   it("keeps fractional amounts only when they are genuinely fractional", () => {
-    expect(formatPrice(66.5, "en")).toBe("66.50 MAD");
+    expect(formatPrice(19.75, "en")).toBe("$19.75");
+    expect(formatPrice(12.38, "fr")).toBe("$12.38");
   });
 });
 
 describe("formatSessionLength", () => {
-  it("renders 90 minutes per locale reading convention", () => {
-    expect(formatSessionLength("en")).toBe("1:30");
-    expect(formatSessionLength("fr")).toBe("1h30");
-    expect(formatSessionLength("ar")).toBe("1:30");
+  it("renders 60-minute sessions per locale convention", () => {
+    expect(formatSessionLength("en")).toBe("1h");
+    expect(formatSessionLength("fr")).toBe("1h");
+    expect(formatSessionLength("ar")).toBe("1 ساعة");
   });
 });
 
@@ -70,85 +142,91 @@ describe("fill", () => {
 });
 
 describe("whatsapp urls", () => {
-  it("routes every plan and course CTA to the academy number", () => {
+  it("routes the generic academy link to the academy number", () => {
+    const url = academyWhatsAppUrl("Hello");
+    expect(url.startsWith("https://wa.me/212703702976?text=")).toBe(true);
+    expect(decode(url)).toBe("Hello");
+  });
+
+  it("prefills the lead message with course, intensity and locale price", () => {
     for (const lang of LANGS) {
       for (const slug of COURSE_SLUGS) {
-        const name = translations[lang].academy.courses.items[slug].name;
-        for (const plan of ["monthly", "term"] as const) {
-          const url = academyPlanWhatsAppUrl(lang, plan, name);
+        const course = translations[lang].academy.courses.items[slug].name;
+        for (const intensity of INTENSITIES) {
+          for (const cadence of CADENCES) {
+            const url = academyLeadWhatsAppUrl(lang, {
+              name: "Samira Test",
+              age: "9",
+              course,
+              intensity,
+              cadence,
+            });
+            const message = decode(url);
+            const { pricing } = translations[lang].academy;
 
-          expect(url.startsWith("https://wa.me/212703702976?text=")).toBe(true);
-          const message = decode(url);
-          expect(message).toContain(name);
-          // The advertised price must match the pricing cards exactly.
-          expect(message).toContain(
-            formatPrice(plan === "term" ? PRICING.term : PRICING.monthly, lang)
-          );
-          expect(message).not.toContain("{");
+            expect(url.startsWith("https://wa.me/212703702976?text=")).toBe(
+              true
+            );
+            expect(message).toContain("Samira Test");
+            expect(message).toContain("9");
+            expect(message).toContain(course);
+            expect(message).toContain(
+              intensity === "two"
+                ? pricing.intensityTwo
+                : pricing.intensityOne
+            );
+            // The advertised price must match the pricing cards exactly.
+            expect(message).toContain(
+              formatPrice(planPrice(lang, intensity, cadence), lang)
+            );
+            expect(message).not.toContain("{");
+          }
         }
       }
     }
   });
-
-  describe("Academy recommendation enquiries", () => {
-    it("prefills the parent name and learner age in each locale", () => {
-      for (const lang of LANGS) {
-        const url = academyLeadWhatsAppUrl(lang, "Samira Test", "9");
-        const message = decode(url);
-
-        expect(url.startsWith("https://wa.me/212703702976?text=")).toBe(true);
-        expect(message).toContain("Samira Test");
-        expect(message).toContain("9");
-        expect(message).not.toContain("{name}");
-        expect(message).not.toContain("{age}");
-      }
-    });
-  });
-
-  it("never names a course when none is in scope", () => {
-    for (const lang of LANGS) {
-      for (const plan of ["monthly", "term"] as const) {
-        const message = decode(academyPlanWhatsAppUrl(lang, plan));
-
-        expect(message).not.toContain("Explore Our Courses");
-        expect(message).not.toContain("Découvrir Nos Cours");
-        expect(message).not.toContain("{course}");
-        expect(message).toContain(
-          formatPrice(plan === "term" ? PRICING.term : PRICING.monthly, lang)
-        );
-      }
-    }
-  });
-
-  it("includes the course name in trial enquiries", () => {
-    const message = decode(
-      academyTrialWhatsAppUrl("fr", translations.fr.academy.courses.items.python.name)
-    );
-
-    expect(message).toContain(
-      translations.fr.academy.courses.items.python.name
-    );
-    expect(message).not.toContain("{course}");
-  });
-
-  it("falls back to a general enquiry when no course is known", () => {
-    expect(decode(academyTrialWhatsAppUrl("en"))).toBe(
-      translations.en.academy.whatsapp.message
-    );
-  });
 });
 
 describe("pricing translations", () => {
-  it("exposes the same price to every locale", () => {
+  it("exposes all plan copy in every locale", () => {
     for (const lang of LANGS) {
-      const { pricing } = translations[lang].academy;
+      const { pricing, leadForm, whatsapp } = translations[lang].academy;
       expect(pricing.ctaMonthly).toBeTruthy();
       expect(pricing.ctaTerm).toBeTruthy();
+      expect(pricing.billingNote).toBeTruthy();
+      expect(pricing.contactNote).toContain("contact@medinovastudio.com");
       expect(pricing.includes.length).toBeGreaterThan(0);
-      expect(pricing.academicYearNote).toBeTruthy();
-      expect(pricing.ctaMonthlyLead).toBeTruthy();
-      expect(pricing.ctaTermLead).toBeTruthy();
-      expect(translations[lang].academy.leadForm.whatsappMessage).toBeTruthy();
+      expect(pricing.intensityOne).toBeTruthy();
+      expect(pricing.intensityTwo).toBeTruthy();
+      expect(pricing.sessionsPerMonth).toBeTruthy();
+      expect(pricing.sessionsTerm).toBeTruthy();
+      expect(leadForm.whatsappMessage).toBeTruthy();
+      expect(whatsapp.message).toBeTruthy();
+    }
+  });
+
+  it("contains no free-trial promises anywhere in the academy funnel", () => {
+    const trialPattern =
+      /free trial|trial class|trial lesson|essai gratuit|cours d'essai|séance d'essai|حصة تجريبية|تجريبية مجانية/i;
+
+    for (const lang of LANGS) {
+      const academy = translations[lang].academy;
+      const texts = [
+        academy.hero.badge,
+        academy.hero.headline,
+        academy.hero.subheadline,
+        academy.pricing.title,
+        academy.pricing.subtitle,
+        academy.pricing.billingNote,
+        academy.pricing.contactNote,
+        ...academy.pricing.includes,
+        academy.leadForm.subtitle,
+        academy.leadForm.note,
+        academy.leadForm.whatsappMessage,
+        academy.whatsapp.message,
+        ...academy.faq.items.flatMap((item) => [item.q, item.a]),
+      ];
+      expect(texts.join(" ")).not.toMatch(trialPattern);
     }
   });
 
@@ -159,8 +237,8 @@ describe("pricing translations", () => {
         pricing.title,
         pricing.subtitle,
         pricing.saveBadge,
-        pricing.monthlySessions,
-        pricing.termSessions,
+        pricing.sessionsPerMonth,
+        pricing.sessionsTerm,
         ...pricing.includes,
         ...translations[lang].academy.faq.items.flatMap((item) => [
           item.q,
@@ -179,8 +257,9 @@ describe("pricing translations", () => {
         pricing.title,
         pricing.subtitle,
         pricing.saveBadge,
-        pricing.monthlySessions,
-        pricing.termSessions,
+        pricing.monthlyEquivalent,
+        pricing.sessionsPerMonth,
+        pricing.sessionsTerm,
         ...pricing.includes,
       ];
 
@@ -190,17 +269,26 @@ describe("pricing translations", () => {
     }
   });
 
-  it("states the price in every locale's pricing FAQ", () => {
+  it("states all four prices in every locale's pricing FAQ", () => {
     for (const lang of LANGS) {
       const pricingFaq = translations[lang].academy.faq.items.find((item) =>
         item.q.toLowerCase().includes(
-          lang === "fr" ? "combien" : lang === "ar" ? "كم" : "how much"
+          lang === "fr"
+            ? "combien coûtent"
+            : lang === "ar"
+              ? "كم تكلف"
+              : "how much"
         )
       );
 
       expect(pricingFaq).toBeDefined();
-      expect(pricingFaq?.a).toContain(formatPrice(PRICING.monthly, lang));
-      expect(pricingFaq?.a).toContain(formatPrice(PRICING.term, lang));
+      for (const intensity of INTENSITIES) {
+        for (const cadence of CADENCES) {
+          expect(pricingFaq?.a).toContain(
+            formatPrice(planPrice(lang, intensity, cadence), lang)
+          );
+        }
+      }
     }
   });
 });

@@ -35,7 +35,7 @@ const HERO = {
   "what-age-should-kids-start-coding": "/images/academy/scratch.webp",
   "scratch-vs-python-where-should-beginners-start": "/images/academy/scratch.webp",
   "unity-vs-roblox-which-should-kids-learn": "/images/academy/roblox.webp",
-  "coding-courses-for-kids-in-morocco-online-and-live":
+  "coding-classes-for-kids-online-live":
     "/images/academy/python.webp",
   "how-we-published-4-games-on-the-app-store":
     "/images/games/zombies-warzone/screenshot1.webp",
@@ -46,7 +46,7 @@ const HERO = {
   "what-is-web-development": "/images/academy/web-development.webp",
   "what-is-creative-design": "/images/academy/creative-design.webp",
   "digital-skills-for-beginners": "/images/academy/digital-essentials.webp",
-  "english-coding-classes-for-kids-in-morocco":
+  "english-coding-classes-for-kids-online":
     "/images/academy/online-coding-classes-kids-english.jpg",
 } as const;
 
@@ -113,7 +113,7 @@ const EN: BlogPost[] = [
       },
       {
         heading: "Which one for your child?",
-        body: "Age 7–10 with no experience? Start with Scratch. Age 11+ or already comfortable with logic? Go straight to Python. Not sure? Try both in a free trial — the right fit usually becomes obvious in a single session.",
+        body: "Age 7–10 with no experience? Start with Scratch. Age 11+ or already comfortable with logic? Go straight to Python. Not sure? Start with one course for a month — the right fit usually becomes obvious within a few sessions.",
       },
     ],
     course: {
@@ -160,32 +160,32 @@ const EN: BlogPost[] = [
     related: ["what-is-roblox-game-development", "what-is-unity-game-development"],
   },
   {
-    slug: "coding-courses-for-kids-in-morocco-online-and-live",
-    title: "Coding Courses for Kids in Morocco — Online & Live",
+    slug: "coding-classes-for-kids-online-live",
+    title: "Coding Courses for Kids — Live Online, Worldwide",
     description:
-      "Looking for coding classes for kids in Morocco? Live online courses from Rabat, Casablanca and across the country — what to look for and how to start.",
+      "Looking for live coding classes for kids? Medinova Academy teaches online in small groups, for learners anywhere in the world — what to look for and how to start.",
     date: "2026-06-08",
     category: "Medinova Academy",
     readingTime: "5 min read",
-    hero: HERO["coding-courses-for-kids-in-morocco-online-and-live"],
+    hero: HERO["coding-classes-for-kids-online-live"],
     intro:
-      "Coding education is growing quickly in Morocco, and parents now have more choices than ever. From Rabat and Casablanca to cities across the country, live online classes have become the most flexible way for kids to learn — here is what to look for.",
+      "Coding education is growing quickly, and parents now have more choices than ever. Live online classes have become the most flexible way for kids to learn — here is what to look for.",
     sections: [
       {
         heading: "Why live online classes work so well",
-        body: "Live classes combine the energy of a real teacher with the freedom of learning from home. There is no commute, no missed sessions due to traffic, and learners can join from anywhere in Morocco. Our own experience agrees: guided, live instruction beats watching video tutorials, because a teacher can see exactly where a learner is stuck.",
+        body: "Live classes combine the energy of a real teacher with the freedom of learning from home. There is no commute, no missed sessions due to traffic, and learners can join from anywhere in the world. Our own experience agrees: guided, live instruction beats watching video tutorials, because a teacher can see exactly where a learner is stuck.",
       },
       {
         heading: "What a quality course should include",
         body: "Look for four things: a structured curriculum that builds real projects, a small group so each learner gets attention, progress feedback for parents, and a certificate at the end. Beware of courses that promise 'apps in a week' — real skills take time and practice.",
       },
       {
-        heading: "From Rabat, Casablanca and all of Morocco",
-        body: "Medinova Academy teaches live online from Morocco, serving learners across Rabat, Casablanca, Kenitra and the whole country. Our founder teaches the advanced tracks directly, and every course is project-based: kids build games, websites and animations they can actually show off.",
+        heading: "Live online, wherever you are",
+        body: "Medinova Academy teaches live online for learners anywhere in the world. Our founder teaches the advanced tracks directly, and every course is project-based: kids build games, websites and animations they can actually show off.",
       },
       {
         heading: "How to get started",
-        body: "Start with a free trial class. Watch how your child engages: are they curious? Do they want to keep going? That enthusiasm is the best predictor of success. Then choose a path that matches their age — Scratch at 7+, Python at 11+, Roblox at 9+, and Unity C# at 12+.",
+        body: "Choose a path that matches your child's age — Scratch at 7+, Python at 11+, Roblox at 9+, and Unity C# at 12+ — then pick 1 or 2 live sessions per week, billed monthly or in a discounted 3-month block. Watch how your child engages: are they curious? Do they want to keep going? That enthusiasm is the best predictor of success.",
       },
     ],
     course: {
@@ -484,25 +484,25 @@ const EN: BlogPost[] = [
     related: ["what-age-should-kids-start-coding", "what-is-scratch"],
   },
   {
-    slug: "english-coding-classes-for-kids-in-morocco",
-    title: "English Coding Classes for Kids in Morocco & Worldwide | Medinova Academy",
+    slug: "english-coding-classes-for-kids-online",
+    title: "English Coding Classes for Kids Worldwide | Medinova Academy",
     description:
-      "Live online coding classes for kids aged 7+ in English. Learn Scratch, Roblox, Python, Web Development and Unity from Morocco or anywhere worldwide.",
+      "Live online coding classes for kids aged 7+ in English. Learn Scratch, Roblox, Python, Web Development and Unity — join live from anywhere in the world.",
     date: "2026-09-16",
     category: "Medinova Academy",
     readingTime: "8 min read",
-    hero: HERO["english-coding-classes-for-kids-in-morocco"],
+    hero: HERO["english-coding-classes-for-kids-online"],
     heroAlt: "Children attending live online coding classes in English",
     intro:
-      "Looking for English coding classes for kids in Morocco or a live online program your child can join from anywhere in the world? Medinova Academy offers live online coding classes for children aged 7+, taught entirely in English. Whether your family lives in Rabat, Casablanca, Marrakech, Tangier, Kenitra, another Moroccan city, or outside Morocco, your child can learn coding remotely from home. Medinova Academy is part of Medinova Studio, a technology and game development studio based in Morocco. The Academy combines live instruction with practical exercises and projects, helping children move from learning programming concepts to creating things of their own.",
+      "Looking for English coding classes for kids your child can join live from anywhere in the world? Medinova Academy offers live online coding classes for children aged 7+, taught entirely in English. Your child can learn coding remotely from home, wherever your family lives. Medinova Academy is part of Medinova Studio, a technology and game development studio. The Academy combines live instruction with practical exercises and projects, helping children move from learning programming concepts to creating things of their own.",
     sections: [
       {
-        heading: "Why Are Parents in Morocco Looking for Coding Classes in English?",
-        body: "Coding is becoming an increasingly accessible subject for children, but finding the right program can be more difficult for international and expatriate families. Families living in Morocco may be looking for extracurricular activities that fit their children's educational and language environment. For English-speaking families, this can mean looking specifically for coding classes taught in English, rather than having technical concepts explained in another language.",
+        heading: "Why Are Parents Looking for Coding Classes in English?",
+        body: "Coding is becoming an increasingly accessible subject for children, but finding the right program can be more difficult for international and expatriate families. Families may be looking for extracurricular activities that fit their children's educational and language environment. For English-speaking families, this can mean looking specifically for coding classes taught in English, rather than having technical concepts explained in another language.",
         bullets: [
-          "English-speaking expatriate families living in Morocco",
+          "English-speaking families and expatriates anywhere in the world",
           "International families and children attending international or bilingual schools",
-          "Moroccan families looking for English-medium technology education",
+          "Families looking for English-medium technology education",
           "Parents who want their children to develop programming skills from an early age",
           "Families looking for an online alternative to a physical coding academy",
         ],
@@ -589,21 +589,21 @@ const EN: BlogPost[] = [
       },
       {
         heading: "Learn Coding Through a Real Technology and Game Development Studio",
-        body: "Medinova Academy is operated by Medinova Studio, an active technology and game development studio based in Morocco. This connection gives the Academy a practical technology focus. Coding is taught in the context of things that developers actually create: games, websites, software and digital projects.",
+        body: "Medinova Academy is operated by Medinova Studio, an active technology and game development studio. This connection gives the Academy a practical technology focus. Coding is taught in the context of things that developers actually create: games, websites, software and digital projects.",
         bodyAfter:
           "For children interested in technology, this can make the connection between learning programming and creating real digital products easier to understand. The Academy's courses are designed to give young learners a starting point from which they can continue exploring technology as their interests develop.",
       },
       {
-        heading: "Online Coding Classes for Kids in Morocco",
-        body: "Families searching for coding classes for kids in Morocco can join Medinova Academy remotely. Because the classes are online, children in Rabat, Casablanca, Marrakech, Tangier, Kenitra and other Moroccan cities can participate from home.",
+        heading: "Online Coding Classes for Kids Worldwide",
+        body: "Families searching for coding classes for kids can join Medinova Academy remotely. Because the classes are online, children can participate from home, wherever they live.",
         bodyAfter:
           "There is no need to travel to a physical coding academy. The learner needs an appropriate computer and internet connection and can attend the live lesson remotely. This format can be especially useful for families who want English-medium coding education but do not have a suitable local program nearby.",
       },
       {
         heading: "Coding Classes for Expat and International Families",
-        body: "Medinova Academy is particularly relevant to families who want their children to learn technology in English. For expatriate families living in Morocco, the program provides access to live English-medium coding education without requiring the family to find a local English-language technology school.",
+        body: "Medinova Academy is particularly relevant to families who want their children to learn technology in English. For expatriate and international families, the program provides access to live English-medium coding education without requiring the family to find a local English-language technology school.",
         bodyAfter:
-          "The online format also means the program is not limited to Morocco. Families living outside Morocco can also join remotely, making the courses an option for internationally mobile families and English-speaking households looking for online coding education for their children. The main requirement is finding a suitable course and schedule for the learner.",
+          "The online format means the program is open to families anywhere in the world, making the courses an option for internationally mobile families and English-speaking households looking for online coding education for their children. The main requirement is finding a suitable course and schedule for the learner.",
       },
       {
         heading: "Does My Child Need Previous Coding Experience?",
@@ -619,21 +619,21 @@ const EN: BlogPost[] = [
           "A child interested in creating games may prefer Roblox or Unity, while another learner may enjoy the creative introduction provided by Scratch or the structure of Python. Parents do not need to choose a course simply because it sounds more advanced. The appropriate starting point is the one that matches the learner.",
       },
       {
-        heading: "How Does the Free Trial Work?",
-        body: "Choosing an online coding class is easier when your child can experience the learning environment first. Medinova Academy offers a free trial session for interested learners. The process is straightforward:",
+        heading: "How Does Enrollment Work?",
+        body: "Enrolling is straightforward. Families choose the pacing that fits their child from the start, and lessons can be adjusted as skills develop:",
         steps: [
           "Contact Medinova Academy and provide your child's age and interests.",
           "Discuss the learner's current experience and possible course.",
-          "Join a free trial session.",
-          "If the learner wants to continue, they can be added to the appropriate learner group.",
-          "Regular lessons can begin when the appropriate group is ready.",
+          "Choose 1 or 2 live sessions per week and monthly or 3-month billing.",
+          "Continue on WhatsApp to confirm the course, schedule and language.",
+          "Regular lessons begin with the appropriate learner group.",
         ],
         bodyAfter:
-          "This gives parents and children an opportunity to understand how the online classes work before committing to regular lessons.",
+          "This gives parents and children a clear starting point and a plan that can grow with the learner.",
       },
       {
         heading: "Frequently Asked Questions",
-        body: "Answers to the most common questions from parents about English coding classes in Morocco and worldwide.",
+        body: "Answers to the most common questions from parents about English coding classes worldwide.",
       },
       {
         heading: "Are the coding classes taught in English?",
@@ -644,12 +644,12 @@ const EN: BlogPost[] = [
         body: "Yes. Medinova Academy provides live remote coding classes that children can attend from home.",
       },
       {
-        heading: "Can children in Morocco join?",
-        body: "Yes. Children can join from Moroccan cities including Rabat, Casablanca, Marrakech, Tangier, Kenitra and other locations, provided the appropriate course and schedule are available.",
+        heading: "Can children anywhere in the world join?",
+        body: "Yes. Because the classes are live online, children can join from anywhere in the world, provided the appropriate course and schedule are available.",
       },
       {
-        heading: "Can children outside Morocco join?",
-        body: "Yes. Because the classes are remote, families outside Morocco can also participate when the schedule and group availability are suitable.",
+        heading: "How long does a course take?",
+        body: "There is no fixed duration: learners continue at their own pace until they master the skill. Billing is monthly, or you can prepay 3 months for a discount.",
       },
       {
         heading: "What age can children start coding?",
@@ -664,21 +664,21 @@ const EN: BlogPost[] = [
         body: "There is no single answer for every child. Scratch, Roblox, Python, Web Development and Unity and C# serve different learning goals and age groups. The child's interests and previous experience should be considered when choosing a starting point.",
       },
       {
-        heading: "How can my child try a class?",
-        body: "Contact Medinova Academy to discuss the learner and arrange a free trial session.",
+        heading: "How do we enroll?",
+        body: "Fill in the enrollment form on the academy page or contact Medinova Academy on WhatsApp or at contact@medinovastudio.com to discuss the learner and choose a schedule.",
       },
       {
         heading: "Start Learning Coding Online in English",
-        body: "Coding can be introduced to children through games, creative projects, websites and programming challenges. For families in Morocco looking for English coding classes for kids, Medinova Academy provides a live online option that children can access from home. The same remote format is also available to suitable learners outside Morocco. From Scratch and Roblox to Python, Web Development and Unity and C#, children can explore different areas of technology and discover what interests them.",
-        bodyAfter: "Explore Medinova Academy and book a free trial to find the right coding path for your child.",
+        body: "Coding can be introduced to children through games, creative projects, websites and programming challenges. For families looking for English coding classes for kids, Medinova Academy provides a live online option that children can access from home, anywhere in the world. From Scratch and Roblox to Python, Web Development and Unity and C#, children can explore different areas of technology and discover what interests them.",
+        bodyAfter: "Explore Medinova Academy, choose a course and book your child's place.",
       },
     ],
     course: {
       slug: "scratch",
       label: "Scratch for Kids (7+)",
-      body: "Visual programming with Scratch for ages 7+ — build logic, stories and games in English, live online from Morocco or anywhere worldwide.",
+      body: "Visual programming with Scratch for ages 7+ — build logic, stories and games in English, live online, anywhere in the world.",
     },
-    related: ["coding-courses-for-kids-in-morocco-online-and-live", "what-age-should-kids-start-coding", "what-is-scratch"],
+    related: ["coding-classes-for-kids-online-live", "what-age-should-kids-start-coding", "what-is-scratch"],
   },
 ];
 
@@ -745,7 +745,7 @@ const FR: BlogPost[] = [
       },
       {
         heading: "Lequel pour votre enfant ?",
-        body: "De 7 à 10 ans sans expérience ? Commencez par Scratch. 11 ans et plus ou déjà à l'aise avec la logique ? Allez directement vers Python. Pas sûr ? Essayez les deux dans un cours d'essai gratuit.",
+        body: "De 7 à 10 ans sans expérience ? Commencez par Scratch. 11 ans et plus ou déjà à l'aise avec la logique ? Allez directement vers Python. Pas sûr ? Commencez par un cours pendant un mois — le bon choix devient généralement évident en quelques séances.",
       },
     ],
     course: {
@@ -792,32 +792,32 @@ const FR: BlogPost[] = [
     related: ["what-is-roblox-game-development", "what-is-unity-game-development"],
   },
   {
-    slug: "coding-courses-for-kids-in-morocco-online-and-live",
-    title: "Cours de Code pour Enfants au Maroc — En Ligne et En Direct",
+    slug: "coding-classes-for-kids-online-live",
+    title: "Cours de Code pour Enfants — En Ligne et En Direct, Partout dans le Monde",
     description:
-      "Vous cherchez des cours de code pour enfants au Maroc ? Des cours en ligne depuis Rabat, Casablanca et partout au pays — ce qu'il faut rechercher.",
+      "Vous cherchez des cours de code pour enfants ? Medinova Academy enseigne en ligne en petits groupes, pour les apprenants partout dans le monde — ce qu'il faut rechercher et comment commencer.",
     date: "2026-06-08",
     category: "Medinova Academy",
     readingTime: "5 min de lecture",
-    hero: HERO["coding-courses-for-kids-in-morocco-online-and-live"],
+    hero: HERO["coding-classes-for-kids-online-live"],
     intro:
-      "L'éducation au code se développe rapidement au Maroc, et les parents ont plus de choix que jamais. De Rabat à Casablanca, les cours en ligne en direct sont devenus la façon la plus flexible d'apprendre. Voici ce qu'il faut rechercher.",
+      "L'éducation au code se développe rapidement, et les parents ont plus de choix que jamais. Les cours en ligne en direct sont devenus la façon la plus flexible d'apprendre. Voici ce qu'il faut rechercher.",
     sections: [
       {
         heading: "Pourquoi les cours en ligne en direct fonctionnent",
-        body: "Les cours en direct combinent l'énergie d'un vrai professeur et la liberté d'apprendre à la maison. Pas de trajet, et les apprenants peuvent rejoindre depuis n'importe où au Maroc. L'instruction guidée en direct surpasse les tutoriels vidéo, car un professeur voit exactement où l'apprenant bloque.",
+        body: "Les cours en direct combinent l'énergie d'un vrai professeur et la liberté d'apprendre à la maison. Pas de trajet, et les apprenants peuvent rejoindre depuis n'importe où dans le monde. L'instruction guidée en direct surpasse les tutoriels vidéo, car un professeur voit exactement où l'apprenant bloque.",
       },
       {
         heading: "Ce qu'un bon cours doit inclure",
         body: "Quatre choses : un programme structuré avec de vrais projets, un petit groupe, un retour de progression pour les parents, et un certificat à la fin. Méfiez-vous des promesses de « une app en une semaine » — les vraies compétences prennent du temps.",
       },
       {
-        heading: "Depuis Rabat, Casablanca et tout le Maroc",
-        body: "Medinova Academy enseigne en ligne depuis le Maroc et sert des apprenants à Rabat, Casablanca, Kénitra et dans tout le pays. Notre fondateur anime les parcours avancés, et chaque cours est basé sur des projets.",
+        heading: "En ligne et en direct, où que vous soyez",
+        body: "Medinova Academy enseigne en ligne et en direct pour les apprenants partout dans le monde. Notre fondateur anime les parcours avancés, et chaque cours est basé sur des projets.",
       },
       {
         heading: "Comment commencer",
-        body: "Commencez par un cours d'essai gratuit. Regardez comment votre enfant s'engage : est-il curieux ? Cette enthousiasme est le meilleur indicateur de réussite. Ensuite, choisissez un parcours adapté à l'âge — Scratch à 7+, Python à 11+, Roblox à 9+, Unity C# à 12+.",
+        body: "Choisissez un parcours adapté à l'âge de votre enfant — Scratch à 7+, Python à 11+, Roblox à 9+, Unity C# à 12+ — puis 1 ou 2 séances live par semaine, payées au mois ou en bloc de 3 mois avec remise. Regardez comment votre enfant s'engage : est-il curieux ? Cette enthousiasme est le meilleur indicateur de réussite.",
       },
     ],
     course: {
@@ -1116,29 +1116,29 @@ const FR: BlogPost[] = [
     related: ["what-age-should-kids-start-coding", "what-is-scratch"],
   },
   {
-    slug: "english-coding-classes-for-kids-in-morocco",
-    title: "Cours de programmation pour enfants au Maroc en anglais | Medinova Academy",
+    slug: "english-coding-classes-for-kids-online",
+    title: "Cours de programmation pour enfants en anglais, partout dans le monde | Medinova Academy",
     description:
-      "Cours de programmation pour enfants au Maroc, en anglais et en direct. Scratch, Roblox, Python, développement web et Unity avec Medinova Academy.",
+      "Cours de programmation pour enfants en anglais et en direct. Scratch, Roblox, Python, développement web et Unity avec Medinova Academy — en ligne, partout dans le monde.",
     date: "2026-09-16",
     category: "Medinova Academy",
     readingTime: "8 min de lecture",
-    hero: HERO["english-coding-classes-for-kids-in-morocco"],
+    hero: HERO["english-coding-classes-for-kids-online"],
     heroAlt: "Enfants suivant des cours de programmation en ligne en anglais",
     intro:
-      "Vous recherchez des cours de programmation pour enfants au Maroc, enseignés en anglais ? Medinova Academy propose des cours de programmation en ligne et en direct pour les enfants à partir de 7 ans. Les cours sont dispensés entièrement en anglais et peuvent être suivis depuis Rabat, Casablanca, Marrakech, Tanger, Kénitra ou toute autre ville du Maroc. Comme les cours sont à distance, les enfants vivant à l'étranger peuvent également participer. Medinova Academy fait partie de Medinova Studio, un studio marocain spécialisé dans le développement de jeux vidéo et les technologies numériques. L'Academy associe apprentissage de la programmation, exercices pratiques et réalisation de projets pour permettre aux jeunes apprenants de passer progressivement de la découverte du code à la création de leurs propres projets.",
+      "Vous recherchez des cours de programmation pour enfants en anglais que votre enfant peut suivre en direct depuis n'importe où dans le monde ? Medinova Academy propose des cours de programmation en ligne et en direct pour les enfants à partir de 7 ans. Les cours sont dispensés entièrement en anglais et peuvent être suivis depuis chez vous, où que vive votre famille. Medinova Academy fait partie de Medinova Studio, un studio spécialisé dans le développement de jeux vidéo et les technologies numériques. L'Academy associe apprentissage de la programmation, exercices pratiques et réalisation de projets pour permettre aux jeunes apprenants de passer progressivement de la découverte du code à la création de leurs propres projets.",
     sections: [
       {
-        heading: "Pourquoi apprendre la programmation en anglais au Maroc ?",
-        body: "Pour de nombreuses familles internationales et expatriées vivant au Maroc, trouver des activités extrascolaires adaptées aux enfants et dispensées entièrement en anglais peut être difficile. Certaines familles recherchent également une formation technologique en anglais pour leurs enfants qui suivent déjà une scolarité internationale ou bilingue. Les cours de programmation pour enfants en anglais permettent alors d'apprendre directement les concepts informatiques dans une langue que l'enfant maîtrise déjà.",
+        heading: "Pourquoi choisir des cours de programmation en anglais ?",
+        body: "Pour de nombreuses familles internationales et expatriées, trouver des activités extrascolaires adaptées aux enfants et dispensées entièrement en anglais peut être difficile. Certaines familles recherchent également une formation technologique en anglais pour leurs enfants qui suivent déjà une scolarité internationale ou bilingue. Les cours de programmation pour enfants en anglais permettent alors d'apprendre directement les concepts informatiques dans une langue que l'enfant maîtrise déjà.",
         bullets: [
-          "aux familles expatriées anglophones vivant au Maroc",
-          "aux familles internationales installées au Maroc",
-          "aux parents marocains qui recherchent des cours de programmation en anglais",
+          "aux familles anglophones et expatriées partout dans le monde",
+          "aux familles internationales et aux enfants scolarisés dans des établissements internationaux ou bilingues",
+          "aux familles qui recherchent un enseignement technologique en anglais",
           "aux enfants qui souhaitent découvrir la programmation dès leur plus jeune âge",
           "aux familles qui préfèrent une formation en ligne plutôt qu'une école de programmation physique",
         ],
-        bodyAfter: "Medinova Academy s'adresse notamment à ces familles et propose une formation en ligne accessible depuis le domicile.",
+        bodyAfter: "Medinova Academy propose une formation en ligne accessible depuis le domicile, où que vous soyez.",
       },
       {
         heading: "Pourquoi apprendre la programmation en anglais ?",
@@ -1148,7 +1148,7 @@ const FR: BlogPost[] = [
       {
         heading: "Des cours de programmation en ligne et en direct",
         body: "Les cours de Medinova Academy sont entièrement à distance. Les enfants peuvent donc apprendre depuis leur domicile, sans avoir besoin de se déplacer dans une école de programmation. Les cours sont en direct, et non simplement constitués de vidéos préenregistrées. Les apprenants suivent les explications, mettent les concepts en pratique et travaillent sur leurs projets au cours de leur parcours. L'apprentissage peut suivre une logique simple : Apprendre puis Pratiquer puis Créer puis Améliorer.",
-        bodyAfter: "L'enfant découvre un nouveau concept, l'utilise dans des exercices, puis l'applique dans un projet. Ce format en ligne permet aux familles de participer depuis différentes régions du Maroc tout en restant accessible aux familles qui vivent à l'étranger.",
+        bodyAfter: "L'enfant découvre un nouveau concept, l'utilise dans des exercices, puis l'applique dans un projet. Ce format en ligne permet aux familles de participer depuis n'importe où dans le monde.",
       },
       {
         heading: "Que peuvent apprendre les enfants chez Medinova Academy ?",
@@ -1202,18 +1202,18 @@ const FR: BlogPost[] = [
       },
       {
         heading: "Apprendre avec un véritable studio de développement",
-        body: "Medinova Academy est opérée par Medinova Studio, un studio marocain actif dans le développement de jeux vidéo et les technologies numériques. Cette connexion avec un studio de développement donne à l'Academy une orientation pratique. Les apprenants découvrent la programmation dans le contexte de projets numériques tels que les jeux vidéo, les sites web et les applications.",
+        body: "Medinova Academy est opérée par Medinova Studio, un studio actif dans le développement de jeux vidéo et les technologies numériques. Cette connexion avec un studio de développement donne à l'Academy une orientation pratique. Les apprenants découvrent la programmation dans le contexte de projets numériques tels que les jeux vidéo, les sites web et les applications.",
         bodyAfter: "Pour les enfants qui s'intéressent à la technologie ou au développement de jeux, cela permet de faire le lien entre l'apprentissage de la programmation et la création de projets numériques.",
       },
       {
-        heading: "Cours de programmation en ligne pour enfants au Maroc",
-        body: "Les familles à la recherche de cours de programmation pour enfants au Maroc peuvent rejoindre Medinova Academy à distance. Les enfants qui vivent à Rabat, Casablanca, Marrakech, Tanger, Kénitra ou dans d'autres villes marocaines peuvent suivre les cours depuis leur domicile.",
-        bodyAfter: "Il n'est donc pas nécessaire de se déplacer dans une école de programmation physique. Les familles peuvent accéder à des cours de programmation en direct en ligne lorsqu'un cours et un horaire adaptés sont disponibles. Ce format peut être particulièrement intéressant pour les familles qui recherchent des cours de programmation en anglais au Maroc, sans être limitées aux établissements disponibles dans leur ville.",
+        heading: "Cours de programmation en ligne pour enfants, partout dans le monde",
+        body: "Les familles à la recherche de cours de programmation pour enfants peuvent rejoindre Medinova Academy à distance. Les enfants peuvent suivre les cours depuis leur domicile, où qu'ils vivent.",
+        bodyAfter: "Il n'est donc pas nécessaire de se déplacer dans une école de programmation physique. Les familles peuvent accéder à des cours de programmation en direct en ligne lorsqu'un cours et un horaire adaptés sont disponibles. Ce format peut être particulièrement intéressant pour les familles qui recherchent des cours de programmation en anglais, sans être limitées aux établissements disponibles dans leur ville.",
       },
       {
         heading: "Cours de programmation pour enfants expatriés et familles internationales",
-        body: "Medinova Academy est également adaptée aux familles qui souhaitent que leurs enfants apprennent les technologies en anglais. Pour les familles expatriées vivant au Maroc, les cours en ligne permettent d'accéder à une formation en programmation dispensée en anglais sans devoir trouver une école physique proposant ce type d'enseignement à proximité.",
-        bodyAfter: "Le format à distance ne limite pas non plus les cours au Maroc. Les familles vivant dans d'autres pays peuvent également participer lorsque le cours et l'horaire correspondent à leurs besoins.",
+        body: "Medinova Academy est également adaptée aux familles qui souhaitent que leurs enfants apprennent les technologies en anglais. Pour les familles expatriées et internationales, les cours en ligne permettent d'accéder à une formation en programmation dispensée en anglais sans devoir trouver une école physique proposant ce type d'enseignement à proximité.",
+        bodyAfter: "Le format à distance est ouvert aux familles partout dans le monde, lorsque le cours et l'horaire correspondent à leurs besoins.",
       },
       {
         heading: "Mon enfant doit-il déjà savoir programmer ?",
@@ -1221,20 +1221,20 @@ const FR: BlogPost[] = [
         bodyAfter: "Un enfant qui aime créer des jeux peut être intéressé par Roblox ou Unity, tandis qu'un autre peut préférer l'approche visuelle de Scratch ou la programmation textuelle avec Python. Les parents peuvent échanger avec Medinova Academy afin d'identifier le parcours correspondant le mieux au profil de leur enfant.",
       },
       {
-        heading: "Comment fonctionne la séance d'essai gratuite ?",
-        body: "Avant de commencer des cours réguliers, il peut être utile pour l'enfant de découvrir directement le fonctionnement des cours en ligne. Medinova Academy propose une séance d'essai gratuite aux apprenants intéressés. Le processus est simple :",
+        heading: "Comment se déroule l'inscription ?",
+        body: "L'inscription est simple. Les familles choisissent dès le départ le rythme adapté à leur enfant, et les cours peuvent être ajustés au fil des progrès :",
         steps: [
           "Contactez Medinova Academy et indiquez l'âge et les centres d'intérêt de votre enfant.",
           "Échangez sur son expérience actuelle et sur le cours qui pourrait lui correspondre.",
-          "Participez à une séance d'essai gratuite.",
-          "Si l'enfant souhaite continuer, il peut être ajouté au groupe d'apprenants correspondant.",
-          "Les cours réguliers peuvent commencer lorsque le groupe approprié est prêt.",
+          "Choisissez 1 ou 2 séances live par semaine et une facturation mensuelle ou de 3 mois.",
+          "Continuez sur WhatsApp pour confirmer le cours, l'horaire et la langue.",
+          "Les cours réguliers commencent avec le groupe d'apprenants approprié.",
         ],
-        bodyAfter: "La séance d'essai permet aux parents et aux enfants de découvrir le fonctionnement des cours avant de commencer un programme régulier.",
+        bodyAfter: "Chaque famille dispose ainsi d'un point de départ clair et d'un parcours qui évolue avec l'apprenant.",
       },
       {
         heading: "Questions fréquentes",
-        body: "Réponses aux questions les plus fréquentes des parents concernant les cours de programmation en anglais au Maroc.",
+        body: "Réponses aux questions les plus fréquentes des parents concernant les cours de programmation en anglais, partout dans le monde.",
       },
       {
         heading: "Les cours de programmation sont-ils enseignés en anglais ?",
@@ -1245,12 +1245,12 @@ const FR: BlogPost[] = [
         body: "Oui. Medinova Academy propose des cours de programmation en direct à distance, que les enfants peuvent suivre depuis leur domicile.",
       },
       {
-        heading: "Mon enfant habite au Maroc. Peut-il participer ?",
-        body: "Oui. Les enfants vivant à Rabat, Casablanca, Marrakech, Tanger, Kénitra et dans d'autres régions du Maroc peuvent participer lorsque le cours et l'horaire appropriés sont disponibles.",
+        heading: "Mon enfant peut-il participer depuis n'importe où dans le monde ?",
+        body: "Oui. Comme les cours sont en ligne et en direct, les enfants peuvent participer depuis n'importe où dans le monde lorsque le cours et l'horaire appropriés sont disponibles.",
       },
       {
-        heading: "Un enfant vivant à l'étranger peut-il participer ?",
-        body: "Oui. Le format en ligne permet également aux familles vivant hors du Maroc de participer lorsque le cours et l'horaire correspondent à leurs besoins.",
+        heading: "Combien de temps dure un cours ?",
+        body: "Il n'y a pas de durée fixe : l'apprenant progresse à son rythme jusqu'à maîtriser la compétence. La facturation est mensuelle, ou vous pouvez prépayer 3 mois avec une remise.",
       },
       {
         heading: "À partir de quel âge peut-on commencer ?",
@@ -1265,21 +1265,21 @@ const FR: BlogPost[] = [
         body: "Il n'existe pas un seul cours adapté à tous les enfants. Scratch, Roblox, Python, le développement web et Unity et C# proposent des expériences différentes. L'âge, les centres d'intérêt et l'expérience de l'enfant doivent être pris en compte.",
       },
       {
-        heading: "Comment participer à une séance d'essai ?",
-        body: "Contactez Medinova Academy pour discuter des besoins de votre enfant et organiser une séance d'essai gratuite.",
+        heading: "Comment inscrire mon enfant ?",
+        body: "Remplissez le formulaire d'inscription sur la page de l'academy ou contactez Medinova Academy sur WhatsApp ou à contact@medinovastudio.com pour discuter des besoins de votre enfant et choisir un horaire.",
       },
       {
         heading: "Commencer la programmation en ligne en anglais",
-        body: "Pour les familles au Maroc qui recherchent des cours de programmation pour enfants en anglais, Medinova Academy propose une solution d'apprentissage en ligne et en direct accessible depuis la maison. Le même format à distance permet également aux apprenants situés en dehors du Maroc de participer lorsque les conditions sont adaptées. De Scratch et Roblox à Python, au développement web et à Unity et C#, les enfants peuvent découvrir différents domaines de la technologie et trouver celui qui correspond le mieux à leurs intérêts.",
-        bodyAfter: "Découvrez Medinova Academy et contactez-nous pour organiser une séance d'essai gratuite pour votre enfant.",
+        body: "Pour les familles qui recherchent des cours de programmation pour enfants en anglais, Medinova Academy propose une solution d'apprentissage en ligne et en direct accessible depuis la maison, partout dans le monde. De Scratch et Roblox à Python, au développement web et à Unity et C#, les enfants peuvent découvrir différents domaines de la technologie et trouver celui qui correspond le mieux à leurs intérêts.",
+        bodyAfter: "Découvrez Medinova Academy, choisissez un cours et réservez la place de votre enfant.",
       },
     ],
     course: {
       slug: "scratch",
       label: "Scratch pour Enfants (7+)",
-      body: "Programmation visuelle avec Scratch dès 7 ans — logique, histoires et jeux en anglais, en direct depuis le Maroc ou à distance.",
+      body: "Programmation visuelle avec Scratch dès 7 ans — logique, histoires et jeux en anglais, en direct, partout dans le monde.",
     },
-    related: ["coding-courses-for-kids-in-morocco-online-and-live", "what-age-should-kids-start-coding", "what-is-scratch"],
+    related: ["coding-classes-for-kids-online-live", "what-age-should-kids-start-coding", "what-is-scratch"],
   },
 ];
 
@@ -1346,7 +1346,7 @@ const AR: BlogPost[] = [
       },
       {
         heading: "أيهما لطفلك؟",
-        body: "من 7 إلى 10 سنوات بلا خبرة؟ ابدأ بسكراتش. من 11 سنة فأكثر أو مرتاح مع المنطق؟ انتقل مباشرة إلى بايثون. غير متأكد؟ جرب الاثنين في حصة تجريبية مجانية.",
+        body: "من 7 إلى 10 سنوات بلا خبرة؟ ابدأ بسكراتش. من 11 سنة فأكثر أو مرتاح مع المنطق؟ انتقل مباشرة إلى بايثون. غير متأكد؟ ابدأ بدورة واحدة لمدة شهر — الاختيار الصحيح عادةً يتضح خلال بضع حصص.",
       },
     ],
     course: {
@@ -1393,32 +1393,32 @@ const AR: BlogPost[] = [
     related: ["what-is-roblox-game-development", "what-is-unity-game-development"],
   },
   {
-    slug: "coding-courses-for-kids-in-morocco-online-and-live",
-    title: "دورات البرمجة للأطفال في المغرب — عبر الإنترنت وبشكل مباشر",
+    slug: "coding-classes-for-kids-online-live",
+    title: "دورات البرمجة للأطفال — مباشرة عبر الإنترنت، من أي مكان في العالم",
     description:
-      "تبحث عن دروس برمجة للأطفال في المغرب؟ دورات مباشرة عبر الإنترنت من الرباط والدار البيضاء وكل أنحاء البلاد — وما الذي يجب البحث عنه.",
+      "تبحث عن دروس برمجة للأطفال؟ تدرّس أكاديمية Medinova مباشرة عبر الإنترنت في مجموعات صغيرة للمتعلمين من جميع أنحاء العالم — وما الذي يجب البحث عنه.",
     date: "2026-06-08",
     category: "أكاديمية Medinova",
     readingTime: "5 دقائق قراءة",
-    hero: HERO["coding-courses-for-kids-in-morocco-online-and-live"],
+    hero: HERO["coding-classes-for-kids-online-live"],
     intro:
-      "تعليم البرمجة ينمو بسرعة في المغرب، وأصبح لدى الآباء خيارات أكثر من أي وقت مضى. من الرباط إلى الدار البيضاء، أصبحت الفصول المباشرة عبر الإنترنت الطريقة الأكثر مرونة للتعلم. إليك ما يجب البحث عنه.",
+      "تعليم البرمجة ينمو بسرعة، وأصبح لدى الآباء خيارات أكثر من أي وقت مضى. أصبحت الفصول المباشرة عبر الإنترنت الطريقة الأكثر مرونة للتعلم. إليك ما يجب البحث عنه.",
     sections: [
       {
         heading: "لماذا تعمل الفصول المباشرة عبر الإنترنت",
-        body: "تجمع الفصول المباشرة بين طاقة معلم حقيقي وحرية التعلم من المنزل. لا تنقل ولا انتظار، ويمكن للمتعلمين الانضمام من أي مكان في المغرب. التعليم المباشر الموجه يتفوق على مشاهدة الدروس المسجلة، لأن المعلم يرى أين يتعثر المتعلم بالضبط.",
+        body: "تجمع الفصول المباشرة بين طاقة معلم حقيقي وحرية التعلم من المنزل. لا تنقل ولا انتظار، ويمكن للمتعلمين الانضمام من أي مكان في العالم. التعليم المباشر الموجه يتفوق على مشاهدة الدروس المسجلة، لأن المعلم يرى أين يتعثر المتعلم بالضبط.",
       },
       {
         heading: "ماذا يجب أن تتضمن الدورة الجيدة",
         body: "أربعة أشياء: منهاج منظم يبني مشاريع حقيقية، مجموعة صغيرة، تقارير تقدم للآباء، وشهادة في النهاية. احذر من الوعود بـ'تطبيق في أسبوع' — المهارات الحقيقية تحتاج وقتًا وممارسة.",
       },
       {
-        heading: "من الرباط والدار البيضاء وكل المغرب",
-        body: "تدرّس أكاديمية Medinova مباشرة عبر الإنترنت من المغرب، وتخدم متعلمين في الرباط والدار البيضاء والقنيطرة وكل البلاد. مؤسسنا يدرّس المسارات المتقدمة مباشرة، وكل دورة قائمة على المشاريع.",
+        heading: "مباشرة عبر الإنترنت، من أي مكان",
+        body: "تدرّس أكاديمية Medinova مباشرة عبر الإنترنت للمتعلمين من جميع أنحاء العالم. مؤسسنا يدرّس المسارات المتقدمة مباشرة، وكل دورة قائمة على المشاريع.",
       },
       {
         heading: "كيف تبدأ",
-        body: "ابدأ بحصة تجريبية مجانية. لاحظ كيف يتفاعل طفلك: هل هو فضولي؟ هذه الحماسة أفضل مؤشر على النجاح. ثم اختر مسارًا يناسب العمر — سكراتش في 7+، بايثون في 11+، Roblox في 9+، Unity وC# في 12+.",
+        body: "اختر مسارًا يناسب عمر طفلك — سكراتش من 7+، بايثون من 11+، Roblox من 9+، Unity وC# من 12+ — ثم اختر حصة أو حصتين مباشرتين أسبوعياً، شهرياً أو في دفعة مخفّضة لثلاثة أشهر. لاحظ كيف يتفاعل طفلك: هل هو فضولي؟ هذه الحماسة أفضل مؤشر على النجاح.",
       },
     ],
     course: {
@@ -1717,29 +1717,29 @@ const AR: BlogPost[] = [
     related: ["what-age-should-kids-start-coding", "what-is-scratch"],
   },
   {
-    slug: "english-coding-classes-for-kids-in-morocco",
-    title: "دروس البرمجة للأطفال في المغرب باللغة الإنجليزية | أكاديمية Medinova",
+    slug: "english-coding-classes-for-kids-online",
+    title: "دروس البرمجة للأطفال باللغة الإنجليزية، من أي مكان في العالم | أكاديمية Medinova",
     description:
-      "دروس برمجة للأطفال في المغرب باللغة الإنجليزية، مباشرة عبر الإنترنت. Scratch وRoblox وPython وتطوير المواقع وUnity مع أكاديمية Medinova.",
+      "دروس برمجة للأطفال باللغة الإنجليزية، مباشرة عبر الإنترنت. Scratch وRoblox وPython وتطوير المواقع وUnity مع أكاديمية Medinova — من أي مكان في العالم.",
     date: "2026-09-16",
     category: "أكاديمية Medinova",
     readingTime: "8 دقائق قراءة",
-    hero: HERO["english-coding-classes-for-kids-in-morocco"],
+    hero: HERO["english-coding-classes-for-kids-online"],
     heroAlt: "أطفال يتابعون دروس برمجة مباشرة عبر الإنترنت باللغة الإنجليزية",
     intro:
-      "هل تبحث عن دروس البرمجة للأطفال في المغرب يتم تقديمها باللغة الإنجليزية؟ تقدم أكاديمية Medinova دروسًا مباشرة في البرمجة للأطفال ابتداءً من سن 7 سنوات، عبر الإنترنت وباللغة الإنجليزية. سواء كان طفلك يعيش في الرباط أو الدار البيضاء أو مراكش أو طنجة أو القنيطرة أو في مدينة أخرى داخل المغرب، يمكنه متابعة الدروس من المنزل. وبما أن الدروس تُقدَّم عن بُعد، يمكن أيضًا للأطفال المقيمين خارج المغرب المشاركة فيها. أكاديمية Medinova هي جزء من Medinova Studio، وهو استوديو مغربي يعمل في مجال تطوير الألعاب والتكنولوجيا الرقمية. تجمع الأكاديمية بين التعليم المباشر والتطبيق العملي وإنجاز المشاريع، لمساعدة الأطفال على الانتقال من فهم أساسيات البرمجة إلى إنشاء مشاريعهم الخاصة.",
+      "هل تبحث عن دروس برمجة للأطفال باللغة الإنجليزية يمكن لطفلك متابعتها مباشرة من أي مكان في العالم؟ تقدم أكاديمية Medinova دروسًا مباشرة في البرمجة للأطفال ابتداءً من سن 7 سنوات، عبر الإنترنت وباللغة الإنجليزية. يمكن لطفلك التعلم من المنزل، أينما كانت عائلتك. أكاديمية Medinova هي جزء من Medinova Studio، وهو استوديو يعمل في مجال تطوير الألعاب والتكنولوجيا الرقمية. تجمع الأكاديمية بين التعليم المباشر والتطبيق العملي وإنجاز المشاريع، لمساعدة الأطفال على الانتقال من فهم أساسيات البرمجة إلى إنشاء مشاريعهم الخاصة.",
     sections: [
       {
-        heading: "لماذا يبحث الآباء في المغرب عن دروس البرمجة باللغة الإنجليزية؟",
-        body: "قد يكون العثور على أنشطة تعليمية إضافية مناسبة للأطفال ويتم تقديمها بالكامل باللغة الإنجليزية أمرًا صعبًا بالنسبة لبعض العائلات الدولية والمغتربين المقيمين في المغرب. كما تبحث بعض العائلات المغربية عن تعليم البرمجة باللغة الإنجليزية لأطفالها، خصوصًا عندما يكون الطفل معتادًا على الدراسة باللغة الإنجليزية أو يدرس في مؤسسة تعليمية دولية أو ثنائية اللغة. توفر أكاديمية Medinova خيارًا عبر الإنترنت للعائلات التي تبحث عن دروس البرمجة للأطفال باللغة الإنجليزية في المغرب.",
+        heading: "لماذا يبحث الآباء عن دروس البرمجة باللغة الإنجليزية؟",
+        body: "قد يكون العثور على أنشطة تعليمية إضافية مناسبة للأطفال ويتم تقديمها بالكامل باللغة الإنجليزية أمرًا صعبًا بالنسبة لبعض العائلات الدولية والمغتربين. كما تبحث بعض العائلات عن تعليم البرمجة باللغة الإنجليزية لأطفالها، خصوصًا عندما يكون الطفل معتادًا على الدراسة باللغة الإنجليزية أو يدرس في مؤسسة تعليمية دولية أو ثنائية اللغة. توفر أكاديمية Medinova خيارًا عبر الإنترنت للعائلات التي تبحث عن دروس البرمجة للأطفال باللغة الإنجليزية.",
         bullets: [
-          "العائلات الناطقة بالإنجليزية والمقيمة في المغرب",
-          "العائلات الدولية والمغتربين المقيمين في المغرب",
-          "الآباء المغاربة الذين يبحثون عن تعليم البرمجة باللغة الإنجليزية",
+          "العائلات الناطقة بالإنجليزية والمغتربون في جميع أنحاء العالم",
+          "العائلات الدولية والأطفال في المدارس الدولية أو ثنائية اللغة",
+          "العائلات التي تبحث عن تعليم التكنولوجيا باللغة الإنجليزية",
           "الأطفال الذين يرغبون في اكتشاف البرمجة والتكنولوجيا في سن مبكرة",
           "العائلات التي تفضل التعلم عن بُعد بدلًا من الالتحاق بأكاديمية برمجة حضورية",
         ],
-        bodyAfter: "وتناسب هذه الدروس بشكل خاص هذه العائلات.",
+        bodyAfter: "وتناسب هذه الدروس بشكل خاص هذه العائلات، حيث يمكن متابعتها من المنزل.",
       },
       {
         heading: "لماذا يتعلم الطفل البرمجة باللغة الإنجليزية؟",
@@ -1749,7 +1749,7 @@ const AR: BlogPost[] = [
       {
         heading: "دروس برمجة مباشرة عبر الإنترنت من المنزل",
         body: "تُقدَّم دورات البرمجة في أكاديمية Medinova عن بُعد، مما يسمح للأطفال بالتعلم من المنزل دون الحاجة إلى التنقل إلى أكاديمية حضورية. الدروس مباشرة وليست مجرد فيديوهات مسجلة. يتابع المتعلم الشرح، ويطبق المفاهيم الجديدة، ويعمل على المشاريع خلال عملية التعلم. يمكن أن يسير التعلم وفق خطوات بسيطة: تعلّم ثم طبّق ثم أنشئ ثم طوّر.",
-        bodyAfter: "يتعلم الطفل مفهومًا جديدًا، ثم يستخدمه في تمارين عملية، وبعد ذلك يطبقه لإنشاء مشروع. كما يتيح التعليم عبر الإنترنت للعائلات في مختلف مناطق المغرب الوصول إلى الدروس، مع إمكانية مشاركة الأطفال المقيمين خارج المغرب عندما تتوفر الدورة والموعد المناسبان.",
+        bodyAfter: "يتعلم الطفل مفهومًا جديدًا، ثم يستخدمه في تمارين عملية، وبعد ذلك يطبقه لإنشاء مشروع. كما يتيح التعليم عبر الإنترنت للعائلات من أي مكان في العالم الوصول إلى الدروس.",
       },
       {
         heading: "ماذا يمكن للأطفال أن يتعلموا في أكاديمية Medinova؟",
@@ -1803,18 +1803,18 @@ const AR: BlogPost[] = [
       },
       {
         heading: "تعلم البرمجة من خلال استوديو حقيقي لتطوير الألعاب والتكنولوجيا",
-        body: "أكاديمية Medinova تابعة لـ Medinova Studio، وهو استوديو مغربي يعمل في مجال تطوير الألعاب والتكنولوجيا الرقمية. يساعد هذا الارتباط بالاستوديو على إعطاء التعليم توجهًا عمليًا. يتعلم الأطفال البرمجة في سياق مشاريع رقمية مثل الألعاب والمواقع والتطبيقات.",
+        body: "أكاديمية Medinova تابعة لـ Medinova Studio، وهو استوديو يعمل في مجال تطوير الألعاب والتكنولوجيا الرقمية. يساعد هذا الارتباط بالاستوديو على إعطاء التعليم توجهًا عمليًا. يتعلم الأطفال البرمجة في سياق مشاريع رقمية مثل الألعاب والمواقع والتطبيقات.",
         bodyAfter: "وبالنسبة للأطفال المهتمين بالتكنولوجيا أو تطوير الألعاب، يساعد ذلك على الربط بين تعلم البرمجة وإنشاء مشاريع رقمية خاصة بهم.",
       },
       {
-        heading: "دورات البرمجة للأطفال عبر الإنترنت في المغرب",
-        body: "يمكن للعائلات التي تبحث عن دروس البرمجة للأطفال في المغرب الالتحاق بأكاديمية Medinova عن بُعد. وبما أن الدروس تُقدَّم عبر الإنترنت، يمكن للأطفال في الرباط والدار البيضاء ومراكش وطنجة والقنيطرة وغيرها من المدن المغربية المشاركة من المنزل.",
-        bodyAfter: "لا يحتاج الطفل إلى التنقل إلى مدرسة برمجة حضورية. ويمكن للعائلات الوصول إلى تعليم البرمجة المباشر عبر الإنترنت عندما تتوفر الدورة والجدول المناسبان. ويكون هذا الخيار مفيدًا بشكل خاص للعائلات التي تبحث عن تعليم البرمجة باللغة الإنجليزية في المغرب ولا تريد أن تقتصر خياراتها على المؤسسات الموجودة في منطقتها.",
+        heading: "دورات البرمجة للأطفال عبر الإنترنت، من أي مكان في العالم",
+        body: "يمكن للعائلات التي تبحث عن دروس البرمجة للأطفال الالتحاق بأكاديمية Medinova عن بُعد. وبما أن الدروس تُقدَّم عبر الإنترنت، يمكن للأطفال المشاركة من المنزل، أينما كانوا يعيشون.",
+        bodyAfter: "لا يحتاج الطفل إلى التنقل إلى مدرسة برمجة حضورية. ويمكن للعائلات الوصول إلى تعليم البرمجة المباشر عبر الإنترنت عندما تتوفر الدورة والجدول المناسبان. ويكون هذا الخيار مفيدًا بشكل خاص للعائلات التي تبحث عن تعليم البرمجة باللغة الإنجليزية ولا تريد أن تقتصر خياراتها على المؤسسات الموجودة في منطقتها.",
       },
       {
         heading: "دروس البرمجة للأطفال من العائلات الدولية والمغتربين",
-        body: "تم تصميم أكاديمية Medinova لتكون مناسبة للعائلات التي ترغب في أن يتعلم أطفالها التكنولوجيا باللغة الإنجليزية. بالنسبة للعائلات الأجنبية والمغتربين المقيمين في المغرب، يوفر التعلم عبر الإنترنت إمكانية الوصول إلى تعليم البرمجة باللغة الإنجليزية دون الحاجة إلى العثور على مدرسة حضورية تقدم هذا النوع من التعليم بالقرب منهم.",
-        bodyAfter: "كما أن التعليم عن بُعد لا يقتصر على المغرب. يمكن للعائلات المقيمة في بلدان أخرى أيضًا المشاركة عندما تكون الدورة والموعد المناسبان متاحين.",
+        body: "تم تصميم أكاديمية Medinova لتكون مناسبة للعائلات التي ترغب في أن يتعلم أطفالها التكنولوجيا باللغة الإنجليزية. بالنسبة للعائلات الأجنبية والمغتربين، يوفر التعلم عبر الإنترنت إمكانية الوصول إلى تعليم البرمجة باللغة الإنجليزية دون الحاجة إلى العثور على مدرسة حضورية تقدم هذا النوع من التعليم بالقرب منهم.",
+        bodyAfter: "كما أن التعليم عن بُعد مفتوح للعائلات من جميع أنحاء العالم عندما تكون الدورة والموعد المناسبان متاحين.",
       },
       {
         heading: "هل يحتاج طفلي إلى معرفة سابقة بالبرمجة؟",
@@ -1822,20 +1822,20 @@ const AR: BlogPost[] = [
         bodyAfter: "قد يهتم الطفل الذي يحب الألعاب بـ Roblox أو Unity، بينما قد يفضل طفل آخر الطريقة المرئية التي يقدمها Scratch أو البرمجة النصية باستخدام Python. يمكن للآباء التواصل مع أكاديمية Medinova لمناقشة اهتمامات الطفل وخبرته واختيار الدورة المناسبة له.",
       },
       {
-        heading: "كيف تعمل الحصة التجريبية المجانية؟",
-        body: "قبل البدء في دورة منتظمة، من المفيد أن يحصل الطفل على فرصة للتعرف على طريقة التعلم أولًا. تقدم أكاديمية Medinova حصة تجريبية مجانية للمتعلمين المهتمين. العملية بسيطة:",
+        heading: "كيف يتم التسجيل؟",
+        body: "التسجيل بسيط. تختار العائلات منذ البداية الوتيرة المناسبة لطفلها، ويمكن تعديل الحصص مع تقدم المهارات:",
         steps: [
           "تواصل مع أكاديمية Medinova وأخبرنا بعمر طفلك واهتماماته.",
           "ناقش خبرته الحالية والدورة التي قد تكون مناسبة له.",
-          "شارك في الحصة التجريبية المجانية.",
-          "إذا رغب الطفل في الاستمرار، يمكن إضافته إلى مجموعة المتعلمين المناسبة.",
-          "تبدأ الدروس المنتظمة عندما تصبح المجموعة المناسبة جاهزة.",
+          "اختر حصة أو حصتين مباشرتين أسبوعياً وطريقة الدفع الشهرية أو لثلاثة أشهر.",
+          "تابع عبر WhatsApp لتأكيد الدورة والموعد واللغة.",
+          "تبدأ الدروس المنتظمة مع مجموعة المتعلمين المناسبة.",
         ],
-        bodyAfter: "تتيح الحصة التجريبية للطفل ووالديه التعرف على طريقة عمل الدروس قبل الالتزام ببرنامج منتظم.",
+        bodyAfter: "تمنح هذه الخطوات كل عائلة نقطة بداية واضحة وخطة تنمو مع المتعلم.",
       },
       {
         heading: "الأسئلة الشائعة",
-        body: "إجابات على الأسئلة الأكثر شيوعًا حول دروس البرمجة باللغة الإنجليزية في المغرب.",
+        body: "إجابات على الأسئلة الأكثر شيوعًا حول دروس البرمجة باللغة الإنجليزية، من أي مكان في العالم.",
       },
       {
         heading: "هل يتم تدريس البرمجة باللغة الإنجليزية؟",
@@ -1846,12 +1846,12 @@ const AR: BlogPost[] = [
         body: "نعم. تقدم أكاديمية Medinova دروس برمجة مباشرة عن بُعد يمكن للأطفال متابعتها من المنزل.",
       },
       {
-        heading: "هل يمكن للأطفال في المغرب المشاركة؟",
-        body: "نعم. يمكن للأطفال في الرباط والدار البيضاء ومراكش وطنجة والقنيطرة وغيرها من مناطق المغرب المشاركة عندما تتوفر الدورة والموعد المناسبان.",
+        heading: "هل يمكن للأطفال المشاركة من أي مكان في العالم؟",
+        body: "نعم. بما أن الدروس مباشرة عبر الإنترنت، يمكن للأطفال المشاركة من أي مكان في العالم عندما تتوفر الدورة والموعد المناسبان.",
       },
       {
-        heading: "هل يمكن لطفل يعيش خارج المغرب المشاركة؟",
-        body: "نعم. بما أن الدروس تُقدَّم عن بُعد، يمكن للعائلات خارج المغرب المشاركة أيضًا عندما يكون موعد الدورة مناسبًا.",
+        heading: "كم تستغرق الدورة؟",
+        body: "لا توجد مدة ثابتة: يتقدم المتعلم بالوتيرة التي تناسبه حتى يتقن المهارة. الدفع شهري، أو يمكنك الدفع مسبقًا لثلاثة أشهر بخصم.",
       },
       {
         heading: "ما العمر المناسب لبدء تعلم البرمجة؟",
@@ -1866,19 +1866,19 @@ const AR: BlogPost[] = [
         body: "لا توجد دورة واحدة مناسبة لجميع الأطفال. يقدم Scratch وRoblox وPython وتطوير المواقع وUnity وC# تجارب تعليمية مختلفة. لذلك ينبغي مراعاة عمر الطفل واهتماماته وخبرته السابقة عند اختيار نقطة البداية.",
       },
       {
-        heading: "كيف يمكن لطفلي تجربة إحدى الدورات؟",
-        body: "يمكنك التواصل مع أكاديمية Medinova لمناقشة اهتمامات طفلك وترتيب حصة تجريبية مجانية.",
+        heading: "كيف أسجّل طفلي؟",
+        body: "املأ نموذج التسجيل في صفحة الأكاديمية أو تواصل مع أكاديمية Medinova عبر WhatsApp أو على contact@medinovastudio.com لمناقشة احتياجات طفلك واختيار موعد.",
       },
       {
         heading: "ابدأ تعلم البرمجة عبر الإنترنت باللغة الإنجليزية",
-        body: "بالنسبة للعائلات في المغرب التي تبحث عن دروس البرمجة للأطفال باللغة الإنجليزية، توفر أكاديمية Medinova خيارًا للتعلم المباشر عبر الإنترنت من المنزل. كما يسمح هذا النموذج عن بُعد للأطفال المقيمين خارج المغرب بالمشاركة عندما تتوفر الدورة والموعد المناسبان. من Scratch وRoblox إلى Python وتطوير المواقع وUnity وC#، يمكن للأطفال اكتشاف مجالات مختلفة من التكنولوجيا ومعرفة المجال الذي يناسب اهتماماتهم.",
-        bodyAfter: "اكتشف أكاديمية Medinova وتواصل معنا لترتيب حصة تجريبية مجانية لطفلك.",
+        body: "بالنسبة للعائلات التي تبحث عن دروس البرمجة للأطفال باللغة الإنجليزية، توفر أكاديمية Medinova خيارًا للتعلم المباشر عبر الإنترنت من المنزل، من أي مكان في العالم. من Scratch وRoblox إلى Python وتطوير المواقع وUnity وC#، يمكن للأطفال اكتشاف مجالات مختلفة من التكنولوجيا ومعرفة المجال الذي يناسب اهتماماتهم.",
+        bodyAfter: "اكتشف أكاديمية Medinova واختر دورة واحجز مكان طفلك.",
       },
     ],
     course: {
       slug: "scratch",
       label: "Scratch للأطفال (7+)",
-      body: "برمجة مرئية بـ Scratch ابتداءً من 7 سنوات — منطق وقصص وألعاب باللغة الإنجليزية، مباشرة عبر الإنترنت من المغرب أو عن بُعد.",
+      body: "برمجة مرئية بـ Scratch ابتداءً من 7 سنوات — منطق وقصص وألعاب باللغة الإنجليزية، مباشرة عبر الإنترنت من أي مكان في العالم.",
     },
     related: ["what-age-should-kids-start-coding", "what-is-scratch"],
   },

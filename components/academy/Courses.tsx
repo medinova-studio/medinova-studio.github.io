@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowRight, CalendarClock } from "lucide-react";
 import { useLang } from "@/lib/LanguageContext";
 import { COURSE_SLUGS, type CourseSlug } from "@/lib/courses";
-import { formatPrice, PRICING } from "@/lib/pricing";
+import { formatPrice, planPrice } from "@/lib/pricing";
 import { trackEvent } from "@/lib/analytics";
 
 /**
@@ -93,19 +93,21 @@ export default function Courses() {
 
                   {/* Price is uniform across courses, so it is surfaced here to
                       answer "how much?" before the visitor reaches the pricing
-                      section. Both cadences are labelled — a bare
-                      "300 MAD · 800 MAD" does not say which is which. */}
+                      section. Both intensities are labelled at the monthly
+                      cadence — the cheapest entry point per course. */}
                   <p className="mt-4 text-sm font-semibold text-ink-muted">
-                    {formatPrice(PRICING.monthly, lang)}
+                    {t.academy.pricing.intensityOneShort}{" "}
+                    {formatPrice(planPrice(lang, "one", "monthly"), lang)}
                     <span className="font-normal text-ink-subtle">
                       {t.academy.pricing.perMonth}
                     </span>
                     <span className="font-normal text-ink-subtle">
                       {" · "}
                     </span>
-                    {formatPrice(PRICING.term, lang)}
+                    {t.academy.pricing.intensityTwoShort}{" "}
+                    {formatPrice(planPrice(lang, "two", "monthly"), lang)}
                     <span className="font-normal text-ink-subtle">
-                      {t.academy.pricing.termTotal}
+                      {t.academy.pricing.perMonth}
                     </span>
                   </p>
 

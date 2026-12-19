@@ -1,0 +1,18 @@
+[     371ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'browsing-topics'. @ :0
+[ 1577848ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3010/en/academy/courses/unity-csharp?_rsc=PZN4gc-vBb6YSEDG:0
+[ 1578378ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3010/en/academy/courses/roblox?_rsc=PZN4gc-vBb6YSEDG:0
+[ 1580267ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3010/en?_rsc=PZN4gc-vBb6YSEDG:0
+[ 1580267ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3010/en/agency?_rsc=PZN4gc-vBb6YSEDG:0
+[ 1580268ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3010/en/academy?_rsc=PZN4gc-vBb6YSEDG:0
+[ 1580268ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3010/en/game-development?_rsc=PZN4gc-vBb6YSEDG:0
+[ 1580276ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3010/en/privacy?_rsc=PZN4gc-vBb6YSEDG:0
+[ 1580277ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3010/en/terms?_rsc=PZN4gc-vBb6YSEDG:0
+[ 1580280ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3010/en/blog?_rsc=PZN4gc-vBb6YSEDG:0
+[ 1583783ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3010/en/academy/courses/digital-essentials?_rsc=PZN4gc-vBb6YSEDG:0
+[ 1587922ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3010/en/academy?_rsc=zHPAwjcyEO7tLp26#work:0
+[ 1587922ms] [ERROR] Failed to fetch RSC payload for http://localhost:3010/en/academy#work. Falling back to browser navigation. TypeError: Failed to fetch
+    at n (http://localhost:3010/_next/static/chunks/07o_fz1jqspyt.js:2:34601)
+    at N (http://localhost:3010/_next/static/chunks/07o_fz1jqspyt.js:1:18681)
+    at async m (http://localhost:3010/_next/static/chunks/07o_fz1jqspyt.js:1:16640)
+    at async S (http://localhost:3010/_next/static/chunks/07o_fz1jqspyt.js:2:39413) @ http://localhost:3010/_next/static/chunks/07o_fz1jqspyt.js:0
+[ 1817862ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'browsing-topics'. @ :0

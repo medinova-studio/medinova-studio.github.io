@@ -1,0 +1,518 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - navigation "Primary" [ref=e3]:
+      - generic [ref=e5]:
+        - link "Medinova Studio" [ref=e6] [cursor=pointer]:
+          - /url: /en
+          - img "Medinova Studio logo" [ref=e7]
+        - generic [ref=e8]:
+          - button "Our Solutions" [ref=e10] [cursor=pointer]
+          - link "Games & Portfolio" [ref=e13] [cursor=pointer]:
+            - /url: /en#portfolio
+          - link "Who We Are" [ref=e14] [cursor=pointer]:
+            - /url: /en/who-we-are
+          - link "Blog" [ref=e15] [cursor=pointer]:
+            - /url: /en/blog
+          - generic [ref=e16]:
+            - button "Switch to FR" [ref=e17] [cursor=pointer]: FR
+            - button "Switch to EN" [ref=e18] [cursor=pointer]: EN
+            - button "Switch to AR" [ref=e19] [cursor=pointer]: AR
+          - link "Discover the Tracks" [ref=e20] [cursor=pointer]:
+            - /url: /en/academy#courses
+    - generic [ref=e22]:
+      - generic [ref=e23]: Medinova Academy
+      - link "Our Work" [ref=e24] [cursor=pointer]:
+        - /url: /en/academy#work
+      - link "Courses" [ref=e25] [cursor=pointer]:
+        - /url: /en/academy#courses
+      - link "Pricing" [ref=e26] [cursor=pointer]:
+        - /url: /en/academy#pricing
+      - link "FAQ" [ref=e27] [cursor=pointer]:
+        - /url: /en/academy#faq
+      - generic [ref=e28]: Live online • 7+
+  - generic [ref=e31]:
+    - generic [ref=e33]:
+      - paragraph [ref=e34]: Live instructor-led classes for learners aged 7+ · English, French & Arabic
+      - link "Explore learning paths" [ref=e35] [cursor=pointer]:
+        - /url: "#courses"
+    - generic [ref=e38]:
+      - generic [ref=e39]: Live Online Coding Academy · Ages 7+ · Available Worldwide
+      - heading "Live Online Coding & Game Development Courses for Kids — Anywhere in the World" [level=1] [ref=e41]
+      - paragraph [ref=e42]: Learn coding, game development and digital skills live online with Medinova Studio — for learners anywhere in the world. Practical, project-based classes for ages 7+, taught by the founder of an active game studio.
+      - link "See what your child can learn" [ref=e44] [cursor=pointer]:
+        - /url: "#courses"
+      - generic [ref=e45]:
+        - paragraph [ref=e52]:
+          - generic [ref=e53]: Learners aged 7+
+          - generic [ref=e54]: Courses matched to every age and level
+        - paragraph [ref=e60]:
+          - generic [ref=e61]: English · French · Arabic
+          - generic [ref=e62]: Classes in three languages
+        - paragraph [ref=e67]:
+          - generic [ref=e68]: Live & project-based
+          - generic [ref=e69]: Instructor-led with real projects
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - generic [ref=e74]: Why Medinova Academy
+        - heading "Learn Through Application and Real Projects" [level=2] [ref=e76]
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - heading "Learn by Doing, Not Just Watching" [level=3] [ref=e84]
+          - paragraph [ref=e85]: Don't just watch lessons. Apply what you learn, experiment with your ideas, and build real projects that sharpen your skills.
+        - generic [ref=e86]:
+          - heading "Turn Knowledge Into Projects" [level=3] [ref=e90]
+          - paragraph [ref=e91]: Every new skill is a chance to build something. Keep and grow your work to shape a portfolio that shows what you can actually do.
+        - generic [ref=e92]:
+          - heading "Learn From Real Industry Experience" [level=3] [ref=e98]
+          - paragraph [ref=e99]: Learn directly from the founder of Medinova Studio and gain from the experience of a studio that actively develops games, digital technology and shipped projects.
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - generic [ref=e103]: Explore Our Courses
+        - heading "Explore Our Courses" [level=2] [ref=e105]
+        - paragraph [ref=e106]: Not sure where to start? Tell us your child's age and we'll recommend a suitable course. Every path turns curiosity into practical skills and projects.
+      - generic [ref=e107]:
+        - article [ref=e108]:
+          - link [ref=e109] [cursor=pointer]:
+            - /url: /en/academy/courses/digital-essentials
+            - img "Digital Essentials" [ref=e110]
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - link "Digital Essentials" [ref=e113] [cursor=pointer]:
+                - /url: /en/academy/courses/digital-essentials
+              - generic [ref=e114]: Recommended age 7+
+            - paragraph [ref=e119]: Build essential digital skills for everyday life, including computer basics, Word, Excel, PowerPoint, internet use and more.
+            - paragraph [ref=e120]: 1×/week $79/month · 2×/week $119/month
+            - link "View course details" [ref=e122] [cursor=pointer]:
+              - /url: /en/academy/courses/digital-essentials
+        - article [ref=e125]:
+          - link [ref=e126] [cursor=pointer]:
+            - /url: /en/academy/courses/scratch
+            - img "Scratch" [ref=e127]
+          - generic [ref=e128]:
+            - generic [ref=e129]:
+              - link "Scratch" [ref=e130] [cursor=pointer]:
+                - /url: /en/academy/courses/scratch
+              - generic [ref=e131]: Recommended age 7+
+            - paragraph [ref=e136]: Build logical thinking and problem-solving skills through visual programming. Children learn the fundamentals of algorithms, sequencing, mathematics and computational thinking while creating their own interactive stories, animations and games.
+            - paragraph [ref=e137]: 1×/week $79/month · 2×/week $119/month
+            - link "View course details" [ref=e139] [cursor=pointer]:
+              - /url: /en/academy/courses/scratch
+        - article [ref=e142]:
+          - link [ref=e143] [cursor=pointer]:
+            - /url: /en/academy/courses/python
+            - img "Python" [ref=e144]
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - link "Python" [ref=e147] [cursor=pointer]:
+                - /url: /en/academy/courses/python
+              - generic [ref=e148]: Recommended age 11+
+            - paragraph [ref=e153]: Develop structured thinking, problem-solving and programming skills through Python. Learners turn ideas into working programs, games and practical applications while building a strong foundation for more advanced technology.
+            - paragraph [ref=e154]: 1×/week $79/month · 2×/week $119/month
+            - link "View course details" [ref=e156] [cursor=pointer]:
+              - /url: /en/academy/courses/python
+        - article [ref=e159]:
+          - link [ref=e160] [cursor=pointer]:
+            - /url: /en/academy/courses/roblox
+            - img "Roblox Game Development" [ref=e161]
+          - generic [ref=e162]:
+            - generic [ref=e163]:
+              - link "Roblox Game Development" [ref=e164] [cursor=pointer]:
+                - /url: /en/academy/courses/roblox
+              - generic [ref=e165]: Recommended age 9+
+            - paragraph [ref=e170]: Develop creativity, spatial thinking and problem-solving skills by designing and building interactive 3D worlds. Learners explore game design and programming while creating their own Roblox experiences.
+            - paragraph [ref=e171]: 1×/week $79/month · 2×/week $119/month
+            - link "View course details" [ref=e173] [cursor=pointer]:
+              - /url: /en/academy/courses/roblox
+        - article [ref=e176]:
+          - link [ref=e177] [cursor=pointer]:
+            - /url: /en/academy/courses/unity-csharp
+            - img "Unity & C# Game Development" [ref=e178]
+          - generic [ref=e179]:
+            - generic [ref=e180]:
+              - link "Unity & C# Game Development" [ref=e181] [cursor=pointer]:
+                - /url: /en/academy/courses/unity-csharp
+              - generic [ref=e182]: Recommended age 12+
+            - paragraph [ref=e187]: Develop advanced problem-solving, logical thinking and programming skills through professional game development. Learners use Unity and C# to design mechanics, build 2D and 3D games, and turn their ideas into playable projects.
+            - paragraph [ref=e188]: 1×/week $79/month · 2×/week $119/month
+            - link "View course details" [ref=e190] [cursor=pointer]:
+              - /url: /en/academy/courses/unity-csharp
+        - article [ref=e193]:
+          - link [ref=e194] [cursor=pointer]:
+            - /url: /en/academy/courses/web-development
+            - img "Web Development" [ref=e195]
+          - generic [ref=e196]:
+            - generic [ref=e197]:
+              - link "Web Development" [ref=e198] [cursor=pointer]:
+                - /url: /en/academy/courses/web-development
+              - generic [ref=e199]: Recommended age 11+
+            - paragraph [ref=e204]: Learn how websites work while developing creativity, logical thinking and problem-solving skills. Learners start with HTML, CSS and JavaScript, then progress to PHP and MySQL to build websites connected to real databases.
+            - paragraph [ref=e205]: 1×/week $79/month · 2×/week $119/month
+            - generic [ref=e206]:
+              - generic [ref=e207]:
+                - generic [ref=e208]: Progression
+                - generic [ref=e210]: StarterPro
+              - generic [ref=e213]:
+                - generic [ref=e214]:
+                  - paragraph [ref=e215]: Starter
+                  - list [ref=e216]:
+                    - listitem [ref=e217]: HTML
+                    - listitem [ref=e219]: CSS
+                    - listitem [ref=e221]: JavaScript
+                - generic [ref=e223]:
+                  - paragraph [ref=e224]: Pro
+                  - list [ref=e225]:
+                    - listitem [ref=e226]: PHP
+                    - listitem [ref=e228]: MySQL
+                    - listitem [ref=e230]: Backend & databases
+            - link "View course details" [ref=e233] [cursor=pointer]:
+              - /url: /en/academy/courses/web-development
+        - article [ref=e236]:
+          - link [ref=e237] [cursor=pointer]:
+            - /url: /en/academy/courses/creative-design
+            - img "Creative Design" [ref=e238]
+          - generic [ref=e239]:
+            - generic [ref=e240]:
+              - link "Creative Design" [ref=e241] [cursor=pointer]:
+                - /url: /en/academy/courses/creative-design
+              - generic [ref=e242]: Recommended age 10+
+            - paragraph [ref=e247]: Develop creativity, visual communication and digital production skills. Learners explore 3D creation, photo editing and video editing while turning their ideas into original digital projects.
+            - paragraph [ref=e248]: 1×/week $79/month · 2×/week $119/month
+            - link "View course details" [ref=e250] [cursor=pointer]:
+              - /url: /en/academy/courses/creative-design
+    - generic [ref=e254]:
+      - generic [ref=e255]:
+        - generic [ref=e256]: How We Teach
+        - heading "How We Teach" [level=2] [ref=e258]
+      - generic [ref=e259]:
+        - generic [ref=e260]:
+          - generic [ref=e261]: "01"
+          - heading "Learn" [level=3] [ref=e267]
+          - paragraph [ref=e268]: Live instruction with practical explanations and demonstrations.
+        - generic [ref=e269]:
+          - generic [ref=e270]: "02"
+          - heading "Practice" [level=3] [ref=e276]
+          - paragraph [ref=e277]: Exercises and guided activities help learners apply each new concept.
+        - generic [ref=e278]:
+          - generic [ref=e279]: "03"
+          - heading "Create" [level=3] [ref=e286]
+          - paragraph [ref=e287]: Learners build real projects throughout the course.
+        - generic [ref=e288]:
+          - generic [ref=e289]: "04"
+          - heading "Showcase" [level=3] [ref=e295]
+          - paragraph [ref=e296]: Complete projects become part of their portfolio, followed by a certificate after course completion.
+      - generic [ref=e297]:
+        - paragraph [ref=e298]: A complete learning experience
+        - list [ref=e299]:
+          - listitem [ref=e300]: Live 1h sessions in small groups
+          - listitem [ref=e303]: Choose 1 or 2 sessions per week
+          - listitem [ref=e306]: Learning materials
+          - listitem [ref=e309]: Exercises
+          - listitem [ref=e312]: Community support
+    - generic [ref=e317]:
+      - figure "Mounir Abbotti — Founder of Medinova Studio & Lead Developer." [ref=e319]:
+        - img "Mounir Abbotti — Founder of Medinova Studio & Lead Developer." [ref=e321]
+      - generic [ref=e324]:
+        - generic [ref=e325]: The Founder
+        - heading "Learn directly from the founder of Medinova Studio" [level=2] [ref=e327]
+        - paragraph [ref=e328]: Learners are taught by Mounir Abbotti, founder and lead developer of Medinova Studio — an active game development and technology studio with published games and real projects. Instead of following pre-recorded lessons, learners learn from someone who designs, builds and ships technology every day.
+    - generic [ref=e330]:
+      - generic [ref=e331]:
+        - generic [ref=e332]: Our Work
+        - heading "Backed by a real studio that ships real projects" [level=2] [ref=e334]
+        - paragraph [ref=e335]: Medinova Academy is a program by Medinova Studio, an active game development and technology studio. The projects below are Medinova Studio projects — real published work, not student projects.
+      - generic [ref=e336]:
+        - img "Creator of 'Zombies WarZone' on Roblox — over 1,000,000 games played worldwide." [ref=e338]
+        - generic [ref=e339]:
+          - generic [ref=e340]: Medinova Studio on Roblox
+          - heading "Creator of 'Zombies WarZone' on Roblox — over 1,000,000 games played worldwide." [level=3] [ref=e347]
+          - link "Play on Roblox" [ref=e348] [cursor=pointer]:
+            - /url: https://www.roblox.com/games/11927988329/
+      - generic [ref=e352]:
+        - generic [ref=e353]:
+          - generic [ref=e354]: Morocco Gaming Expo
+          - heading "Booth C38 — Morocco Gaming Expo" [level=3] [ref=e357]
+          - paragraph [ref=e358]: Showcasing our published games to the public at Morocco's national gaming event.
+        - img "Booth C38 — Morocco Gaming Expo" [ref=e360]
+      - generic [ref=e361]:
+        - paragraph [ref=e362]: Medinova Studio projects — Published on the App Store
+        - generic [ref=e363]:
+          - generic [ref=e364]:
+            - 'img "Pharaoh''s Guardian: Mummies" [ref=e366]'
+            - paragraph [ref=e367]: "Pharaoh's Guardian: Mummies"
+          - generic [ref=e368]:
+            - 'img "Chameleon Outbreak: Camo Hunt" [ref=e370]'
+            - paragraph [ref=e371]: "Chameleon Outbreak: Camo Hunt"
+          - generic [ref=e372]:
+            - img "Sniper Elimination Challenge" [ref=e374]
+            - paragraph [ref=e375]: Sniper Elimination Challenge
+          - generic [ref=e376]:
+            - img "Blitz Combat Race" [ref=e378]
+            - paragraph [ref=e379]: Blitz Combat Race
+      - link "Explore the studio's full portfolio" [ref=e381] [cursor=pointer]:
+        - /url: /en/game-development
+    - generic [ref=e386]:
+      - generic [ref=e387]:
+        - generic [ref=e388]: Simple, transparent pricing
+        - heading "Live 1h sessions in small groups — 1 or 2 per week" [level=2] [ref=e389]
+        - paragraph [ref=e390]: The same price for every course. Choose 1 or 2 live sessions per week, pay monthly, or prepay 3 months and save up to $60.
+        - paragraph [ref=e391]: "No fixed duration: learners continue at their own pace until they master the skill. The 3-month option is a discounted prepaid block — not a fixed course length."
+      - generic [ref=e392]:
+        - article [ref=e393]:
+          - generic [ref=e394]:
+            - heading "1 session per week" [level=3] [ref=e396]
+            - paragraph [ref=e397]: Steady progress with one live session every week.
+            - generic [ref=e398]:
+              - generic [ref=e399]: Session length
+              - generic [ref=e400]: 1h
+            - generic [ref=e401]:
+              - generic [ref=e402]:
+                - generic [ref=e403]: Monthly
+                - generic [ref=e406]:
+                  - generic [ref=e407]: $79
+                  - generic [ref=e408]: /month
+                - paragraph [ref=e409]: 4 live sessions of 1h
+                - paragraph [ref=e410]: "Effective price per session: $19.75"
+                - link "Start monthly" [ref=e411] [cursor=pointer]:
+                  - /url: "#cta"
+              - generic [ref=e412]:
+                - generic [ref=e413]:
+                  - generic [ref=e414]: 3 months
+                  - generic [ref=e415]: Save $30
+                - generic [ref=e416]:
+                  - generic [ref=e417]:
+                    - generic [ref=e418]: $207
+                    - generic [ref=e419]: for 3 months
+                  - paragraph [ref=e420]: $69/month equivalent $237
+                - paragraph [ref=e421]: 12 live sessions of 1h
+                - paragraph [ref=e422]: "Effective price per session: $17.25"
+                - link "Start 3 months" [ref=e423] [cursor=pointer]:
+                  - /url: "#cta"
+        - article [ref=e424]:
+          - generic [ref=e425]:
+            - generic [ref=e426]:
+              - heading "2 sessions per week" [level=3] [ref=e427]
+              - generic [ref=e428]: Best value
+            - paragraph [ref=e429]: Faster progress with two live sessions every week — better value per session.
+            - generic [ref=e430]:
+              - generic [ref=e431]: Session length
+              - generic [ref=e432]: 1h
+            - generic [ref=e433]:
+              - generic [ref=e434]:
+                - generic [ref=e435]: Monthly
+                - generic [ref=e438]:
+                  - generic [ref=e439]: $119
+                  - generic [ref=e440]: /month
+                - paragraph [ref=e441]: 8 live sessions of 1h
+                - paragraph [ref=e442]: "Effective price per session: $14.88"
+                - link "Start monthly" [ref=e443] [cursor=pointer]:
+                  - /url: "#cta"
+              - generic [ref=e444]:
+                - generic [ref=e445]:
+                  - generic [ref=e446]: 3 months
+                  - generic [ref=e447]: Save $60
+                - generic [ref=e448]:
+                  - generic [ref=e449]:
+                    - generic [ref=e450]: $297
+                    - generic [ref=e451]: for 3 months
+                  - paragraph [ref=e452]: $99/month equivalent $357
+                - paragraph [ref=e453]: 24 live sessions of 1h
+                - paragraph [ref=e454]: "Effective price per session: $12.38"
+                - link "Start 3 months" [ref=e455] [cursor=pointer]:
+                  - /url: "#cta"
+      - generic [ref=e456]:
+        - heading "Every plan includes" [level=3] [ref=e457]
+        - list [ref=e458]:
+          - listitem [ref=e459]: Live 1h sessions in small groups
+          - listitem [ref=e462]: Choose 1 or 2 sessions per week
+          - listitem [ref=e465]: English, French & Arabic
+          - listitem [ref=e468]: Learning materials and exercises
+          - listitem [ref=e471]: Community support
+          - listitem [ref=e474]: Certificate of completion
+          - listitem [ref=e477]: Learn at your own pace until mastery
+        - paragraph [ref=e480]: Questions about choosing a course or a plan? Message us on WhatsApp or email contact@medinovastudio.com.
+    - generic [ref=e483]:
+      - generic [ref=e484]:
+        - generic [ref=e485]: Frequently Asked Questions
+        - heading "Have questions?" [level=2] [ref=e486]
+        - paragraph [ref=e487]: Answers to the most asked questions from parents and learners.
+      - generic [ref=e488]:
+        - generic [ref=e489]:
+          - button "What age can my child start?" [expanded] [ref=e490] [cursor=pointer]
+          - region "What age can my child start?" [ref=e494]:
+            - paragraph [ref=e496]: Our Academy starts from age 7+. Each course has its own recommended age range, so learners can choose a program suited to their age and experience.
+        - generic [ref=e497]:
+          - button "Does my child need previous experience?" [ref=e498] [cursor=pointer]
+          - region "Does my child need previous experience?":
+            - paragraph [ref=e502]: No. Several courses are designed for complete beginners. For more advanced courses, previous knowledge may be recommended.
+        - generic [ref=e503]:
+          - button "Which languages are the classes available in?" [ref=e504] [cursor=pointer]
+          - region "Which languages are the classes available in?":
+            - paragraph [ref=e508]: Classes are available in English, French and Arabic, depending on the learner's language level and the course group.
+        - generic [ref=e509]:
+          - button "Are the classes online or in person?" [ref=e510] [cursor=pointer]
+          - region "Are the classes online or in person?":
+            - paragraph [ref=e514]: Classes are live online with an instructor, in small groups, for learners anywhere in the world. Each session lasts 1h, and you choose 1 or 2 sessions per week with times agreed together.
+        - generic [ref=e515]:
+          - button "How long does my child need to finish a course?" [ref=e516] [cursor=pointer]
+          - region "How long does my child need to finish a course?":
+            - paragraph [ref=e520]: "There is no fixed duration: learners continue at their own pace until they master the skill. Billing is monthly, or you can prepay 3 months as a discounted block."
+        - generic [ref=e521]:
+          - button "What will my child actually learn?" [ref=e522] [cursor=pointer]
+          - region "What will my child actually learn?":
+            - paragraph [ref=e526]: Our courses focus on practical technology skills, problem-solving, logical thinking and creativity. Students learn by building projects rather than simply watching lessons.
+        - generic [ref=e527]:
+          - button "Will my child receive a certificate?" [ref=e528] [cursor=pointer]
+          - region "Will my child receive a certificate?":
+            - paragraph [ref=e532]: Yes. Students receive a Certificate of Completion after successfully completing their course and final project.
+        - generic [ref=e533]:
+          - button "Will my child have projects to show?" [ref=e534] [cursor=pointer]
+          - region "Will my child have projects to show?":
+            - paragraph [ref=e538]: Yes. Students build projects throughout their course and finish with work they can keep as part of their digital portfolio.
+        - generic [ref=e539]:
+          - button "What support is available outside the live class?" [ref=e540] [cursor=pointer]
+          - region "What support is available outside the live class?":
+            - paragraph [ref=e544]: Students receive learning materials, exercises and support through the Academy community, where they can ask questions and receive guidance.
+        - generic [ref=e545]:
+          - button "How much do the courses cost?" [ref=e546] [cursor=pointer]
+          - region "How much do the courses cost?":
+            - paragraph [ref=e550]: "The same price for every course. 1 session per week: $79 per month, or $207 for 3 months (saving $30). 2 sessions per week: $119 per month, or $297 for 3 months (saving $60). Each live session lasts 1h. Pay monthly and continue until mastery, or prepay 3 months for a discount."
+        - generic [ref=e551]:
+          - button "How do I enroll?" [ref=e552] [cursor=pointer]
+          - region "How do I enroll?":
+            - paragraph [ref=e556]: Fill in the enrollment form or click any pricing option and continue on WhatsApp. You can also email us at contact@medinovastudio.com. We'll confirm the course, schedule and language for your child.
+    - generic [ref=e559]:
+      - generic [ref=e560]:
+        - generic [ref=e561]: Enrollment
+        - heading "Enroll your child at Medinova Academy" [level=2] [ref=e562]
+        - paragraph [ref=e563]: Share your details and choose the course, sessions per week and billing option. We'll open WhatsApp with your request ready to send in one tap.
+        - paragraph [ref=e564]:
+          - generic [ref=e568]:
+            - text: Prefer email? Write to us at
+            - link "contact@medinovastudio.com" [ref=e569] [cursor=pointer]:
+              - /url: mailto:contact@medinovastudio.com
+      - generic [ref=e570]:
+        - generic [ref=e571]:
+          - generic [ref=e572]: Your name
+          - textbox "Your name" [ref=e573]:
+            - /placeholder: Parent or guardian name
+        - generic [ref=e574]:
+          - generic [ref=e575]: Your child's age
+          - spinbutton "Your child's age" [ref=e576]
+        - generic [ref=e577]:
+          - generic [ref=e578]: Course
+          - combobox "Course" [ref=e579]:
+            - option "Choose a course" [selected]
+            - option "Digital Essentials"
+            - option "Scratch"
+            - option "Python"
+            - option "Roblox Game Development"
+            - option "Unity & C# Game Development"
+            - option "Web Development"
+            - option "Creative Design"
+        - generic [ref=e580]:
+          - generic [ref=e581]:
+            - generic [ref=e582]: Sessions per week
+            - combobox "Sessions per week" [ref=e583]:
+              - option "1 session per week" [selected]
+              - option "2 sessions per week"
+          - generic [ref=e584]:
+            - generic [ref=e585]: Billing
+            - combobox "Billing" [ref=e586]:
+              - option "Monthly — $79/month" [selected]
+              - option "3 months — $207 (Save $30)"
+        - button "Continue on WhatsApp" [ref=e587] [cursor=pointer]
+        - paragraph [ref=e590]: We don't save your details on this website. They will appear in a WhatsApp draft; review it and tap Send to contact us.
+  - contentinfo [ref=e591]:
+    - generic [ref=e593]:
+      - generic [ref=e594]:
+        - link "Medinova Studio" [ref=e595] [cursor=pointer]:
+          - /url: /en
+          - img "Medinova Studio logo" [ref=e596]
+        - paragraph [ref=e597]: High-converting digital systems, custom game development, and tech education.
+        - paragraph [ref=e598]: Rabat, Morocco 🇲🇦
+        - 'link "Contact & Support: contact@medinovastudio.com" [ref=e602] [cursor=pointer]':
+          - /url: mailto:contact@medinovastudio.com
+      - generic [ref=e606]:
+        - heading "B2B Growth Agency" [level=3] [ref=e607]
+        - list [ref=e608]:
+          - listitem [ref=e609]:
+            - link "High-Converting Web Platforms" [ref=e610] [cursor=pointer]:
+              - /url: /en/agency#solutions
+          - listitem [ref=e611]:
+            - link "AI & Autonomous Acquisition Systems" [ref=e612] [cursor=pointer]:
+              - /url: /en/agency#growth-framework
+          - listitem [ref=e613]:
+            - link "Meta Ads & Performance Marketing" [ref=e614] [cursor=pointer]:
+              - /url: /en/agency#packages
+          - listitem [ref=e615]:
+            - link "Diagnostic Frameworks & Retainers" [ref=e616] [cursor=pointer]:
+              - /url: /en/agency#faq
+        - link "Book a Strategy Call" [ref=e617] [cursor=pointer]:
+          - /url: /en/agency#contact
+      - generic [ref=e620]:
+        - heading "Game Dev & Interactive Tech" [level=3] [ref=e621]
+        - list [ref=e622]:
+          - listitem [ref=e623]:
+            - link "Commercial Titles & WebGL Games" [ref=e624] [cursor=pointer]:
+              - /url: /en/game-development#portfolio
+          - listitem [ref=e625]:
+            - link "Custom AR/VR & Spatial Tech" [ref=e626] [cursor=pointer]:
+              - /url: /en/game-development#services
+          - listitem [ref=e627]:
+            - link "Serious Games & Educational Simulations" [ref=e628] [cursor=pointer]:
+              - /url: /en/game-development#portfolio
+          - listitem [ref=e629]:
+            - link "Web Portal Publishing" [ref=e630] [cursor=pointer]:
+              - /url: /en#contact
+      - generic [ref=e631]:
+        - heading "Medinova Academy" [level=3] [ref=e632]
+        - list [ref=e633]:
+          - listitem [ref=e634]:
+            - link "Youth & Adult Coding Tracks" [ref=e635] [cursor=pointer]:
+              - /url: /en/academy#courses
+          - listitem [ref=e636]:
+            - link "Scratch, Python & Unity C# Curricula" [ref=e637] [cursor=pointer]:
+              - /url: /en/academy#work
+          - listitem [ref=e638]:
+            - link "Printable Certified Modules & QR Verification" [ref=e639] [cursor=pointer]:
+              - /url: /en/academy#courses
+          - listitem [ref=e640]:
+            - link "Student Project Showcase" [ref=e641] [cursor=pointer]:
+              - /url: /en/academy#faq
+          - listitem [ref=e642]:
+            - link "Blog" [ref=e643] [cursor=pointer]:
+              - /url: /en/blog
+      - generic [ref=e644]:
+        - heading "Trust, Legal & Compliance" [level=3] [ref=e645]
+        - list [ref=e646]:
+          - listitem [ref=e647]:
+            - link "Privacy Policy" [ref=e648] [cursor=pointer]:
+              - /url: /en/privacy
+          - listitem [ref=e649]:
+            - link "Terms of Service" [ref=e650] [cursor=pointer]:
+              - /url: /en/terms
+        - paragraph [ref=e651]: Tarifs indiqués Hors Taxes (HT). TVA (20%) applicable selon la réglementation en vigueur.
+        - generic [ref=e652]:
+          - link "LinkedIn" [ref=e653] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/medinova-studio/
+          - link "Instagram" [ref=e656] [cursor=pointer]:
+            - /url: https://www.instagram.com/medinova.studio
+          - link "YouTube" [ref=e659] [cursor=pointer]:
+            - /url: https://www.youtube.com/@MedinovaStudio
+          - link "itch.io" [ref=e662] [cursor=pointer]:
+            - /url: https://medinova.itch.io/
+    - generic [ref=e666]:
+      - paragraph [ref=e667]: © 2026 Medinova Studio. All rights reserved.
+      - paragraph [ref=e668]: Rabat, Morocco 🇲🇦
+  - dialog "Choose your language" [active] [ref=e671]:
+    - button "Close" [ref=e672] [cursor=pointer]
+    - paragraph [ref=e675]: Choose your language · Choisissez votre langue · اختر لغتك
+    - paragraph [ref=e676]: You can change it anytime from the menu.
+    - generic [ref=e677]:
+      - button "Continue in Français" [ref=e678] [cursor=pointer]:
+        - generic [ref=e680]: Français
+      - button "Continue in English" [ref=e681] [cursor=pointer]:
+        - generic [ref=e683]: English
+      - button "Continue in العربية" [ref=e684] [cursor=pointer]:
+        - generic [ref=e686]: العربية
+  - alert [ref=e688]

@@ -60,10 +60,10 @@ export function ogCardContent(
     return {
       badge:
         lang === "ar"
-          ? "أكاديمية برمجة عبر الإنترنت · المغرب"
+          ? "أكاديمية برمجة عبر الإنترنت · من أي مكان في العالم"
           : lang === "fr"
-            ? "ACADÉMIE DE CODE EN LIGNE · MAROC"
-            : "ONLINE CODING ACADEMY · MOROCCO",
+            ? "ACADÉMIE DE CODE EN LIGNE · PARTOUT DANS LE MONDE"
+            : "ONLINE CODING ACADEMY · WORLDWIDE",
       title:
         lang === "ar"
           ? "بُن مهارات. أنجز مشاريع. شكّل المستقبل."
@@ -72,10 +72,10 @@ export function ogCardContent(
             : "Build Skills. Create Projects. Shape the Future.",
       sub:
         lang === "ar"
-          ? "تعليم عملي في التكنولوجيا والبرمجة للمتعلمين من سن 7 سنوات، يُقدَّم مباشرة عبر الإنترنت بواسطة مؤسس Medinova Studio — من الرباط والدار البيضاء وكل المغرب."
+          ? "تعليم عملي في التكنولوجيا والبرمجة للمتعلمين من سن 7 سنوات، يُقدَّم مباشرة عبر الإنترنت بواسطة مؤسس Medinova Studio — للمتعلمين من جميع أنحاء العالم."
           : lang === "fr"
-            ? "Une formation pratique en technologie et en code pour les apprenants dès 7 ans, animée en ligne par le fondateur de Medinova Studio — depuis Rabat, Casablanca et partout au Maroc."
-            : "Practical technology and coding education for learners aged 7+, taught live online by the founder of Medinova Studio — from Rabat, Casablanca and all of Morocco.",
+            ? "Une formation pratique en technologie et en code pour les apprenants dès 7 ans, animée en ligne par le fondateur de Medinova Studio — pour les apprenants partout dans le monde."
+            : "Practical technology and coding education for learners aged 7+, taught live online by the founder of Medinova Studio — for learners anywhere in the world.",
       site: `${base}/academy`,
     };
   }
@@ -141,20 +141,20 @@ export function ogCardContent(
             : "The Studio Behind Games, Growth Systems & Coding Education",
       sub:
         lang === "ar"
-          ? "استوديو نشط لتطوير الألعاب وأكاديمية برمجة عبر الإنترنت مقره المغرب — ألعاب Unity C# وأنظمة نمو B2B ودورات برمجة مباشرة."
+          ? "استوديو ألعاب نشط وأكاديمية برمجة عبر الإنترنت — ألعاب Unity C# وأنظمة نمو B2B ودورات برمجة مباشرة للمتعلمين حول العالم."
           : lang === "fr"
-            ? "Un studio de développement de jeux actif et une académie de code en ligne basés au Maroc — jeux Unity C#, systèmes de croissance B2B et parcours de code en direct."
-            : "An active game development studio and online coding academy based in Morocco — Unity C# games, B2B growth systems, and live coding tracks.",
+            ? "Un studio de développement de jeux actif et une académie de code en ligne — jeux Unity C#, systèmes de croissance B2B et parcours de code en direct pour le monde entier."
+            : "An active game development studio and online coding academy — Unity C# games, B2B growth systems, and live coding tracks for learners worldwide.",
       site: `${base}/who-we-are`,
     };
   }
   return {
     badge:
       lang === "ar"
-        ? "استوديو ألعاب مستقل مغربي"
+        ? "استوديو ألعاب مستقل وأكاديمية برمجة عبر الإنترنت"
         : lang === "fr"
-          ? "STUDIO DE JEUX INDÉPENDANT MAROCAIN"
-          : "MOROCCAN INDEPENDENT GAME STUDIO",
+          ? "STUDIO DE JEUX INDÉPENDANT & ACADÉMIE DE CODE EN LIGNE"
+          : "INDEPENDENT GAME STUDIO & ONLINE CODING ACADEMY",
     title:
       lang === "ar"
         ? "هندسة ألعاب عالية الإثارة وتجارب 3D تفاعلية ومكانية"
@@ -163,10 +163,10 @@ export function ogCardContent(
           : "Engineering High-Octane Games, Interactive 3D & Spatial Experiences",
     sub:
       lang === "ar"
-        ? "خطوط إنتاج Unity C# مخصصة وبوابات WebGL ومحاكاة AR/VR وأنظمة نمو B2B — صُنعت من المغرب وقدّمها عالميًا."
+        ? "خطوط إنتاج Unity C# مخصصة وبوابات WebGL ومحاكاة AR/VR وأنظمة نمو B2B — يقدّمها فريقنا للعملاء في جميع أنحاء العالم."
         : lang === "fr"
-          ? "Pipelines Unity C# sur mesure, portails WebGL, simulations AR/VR et systèmes de croissance B2B — construits depuis le Maroc et livrés dans le monde entier."
-          : "Custom Unity C# pipelines, WebGL portals, AR/VR simulations, and B2B growth systems — built from Morocco and delivered worldwide.",
+          ? "Pipelines Unity C# sur mesure, portails WebGL, simulations AR/VR et systèmes de croissance B2B — livrés à des clients dans le monde entier."
+          : "Custom Unity C# pipelines, WebGL portals, AR/VR simulations, and B2B growth systems — delivered to clients worldwide.",
     site: `${base}`,
   };
 }

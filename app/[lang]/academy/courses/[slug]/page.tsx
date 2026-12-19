@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
   ArrowLeft,
+  ArrowRight,
   Award,
   CalendarClock,
   GraduationCap,
@@ -16,12 +17,14 @@ import Pricing from "@/components/academy/Pricing";
 import FAQ from "@/components/academy/FAQ";
 import FinalCta from "@/components/academy/FinalCta";
 import StickyCta from "@/components/academy/StickyCta";
+import { AcademyEnrollProvider } from "@/components/academy/AcademyEnrollContext";
 import ViewContent from "@/components/analytics/ViewContent";
-import { PRICING } from "@/lib/pricing";
+import { currencyFor, planPrice } from "@/lib/pricing";
 import { courseSchema, breadcrumbSchema } from "@/lib/jsonLd";
 import { alternatesFor } from "@/lib/metadata";
 import { translations, type Lang } from "@/lib/i18n";
 import { COURSE_CATALOG, COURSE_SLUGS, isCourseSlug } from "@/lib/courses";
+import { BLOG_POSTS } from "@/lib/blog";
 
 const COURSE_IMAGES: Record<string, string> = {
   "digital-essentials": "/images/academy/digital-essentials.webp",
@@ -95,6 +98,17 @@ export default async function CoursePage({ params }: PageProps) {
 
   const crumb = `/${l}/academy/courses/${slug}`;
   const otherCourses = COURSE_SLUGS.filter((s) => s !== slug);
+  const relatedGuides = BLOG_POSTS[l]
+    .filter((post) => post.course?.slug === slug)
+    .slice(0, 3);
+  const guidesTitle =
+    l === "fr"
+      ? "Guides associés"
+      : l === "ar"
+        ? "أدلة ذات صلة"
+        : "Related guides from our blog";
+  const readGuideLabel =
+    l === "fr" ? "Lire le guide" : l === "ar" ? "اقرأ الدليل" : "Read the guide";
 
   return (
     <main className="min-h-screen">
@@ -241,16 +255,53 @@ export default async function CoursePage({ params }: PageProps) {
         </div>
       </section>
 
-      <Pricing courseName={localizedName} leadCapture />
-      <Teaching />
-      <FAQ />
-      <FinalCta courseName={localizedName} leadCapture />
+      <AcademyEnrollProvider>
+        <Pricing courseName={localizedName} />
+        <Teaching />
+        <FAQ />
+        <FinalCta courseSlug={slug} />
+      </AcademyEnrollProvider>
       <StickyCta />
       <ViewContent
         contentName={localizedName}
         contentId={slug}
-        value={PRICING.monthly}
+        value={planPrice(l, "one", "monthly")}
+        currency={currencyFor(l)}
       />
+
+      {/* Related blog guides */}
+      {relatedGuides.length > 0 && (
+        <section className="relative border-t border-hairline">
+          <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8 py-16 sm:py-20">
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-ink tracking-tight">
+              {guidesTitle}
+            </h2>
+            <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {relatedGuides.map((post) => (
+                <Link
+                  key={post.slug}
+                  href={`/${l}/blog/${post.slug}`}
+                  className="group flex flex-col rounded-xl border border-hairline bg-surface-1 p-5 transition-all duration-300 hover:border-hairline-strong hover:-translate-y-0.5"
+                >
+                  <span className="text-xs font-semibold uppercase tracking-wider text-primary">
+                    {post.category}
+                  </span>
+                  <h3 className="mt-2 font-display text-lg font-bold text-ink leading-snug group-hover:text-primary transition-colors">
+                    {post.title}
+                  </h3>
+                  <p className="mt-2 line-clamp-3 text-sm text-ink-subtle leading-relaxed">
+                    {post.description}
+                  </p>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
+                    {readGuideLabel}
+                    <ArrowRight className="w-4 h-4 rtl:rotate-180" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Other courses */}
       <section className="relative border-t border-hairline">

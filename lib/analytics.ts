@@ -133,8 +133,10 @@ export function trackViewContent(params: {
   contentId?: string;
   contentType?: string;
   value?: number;
+  currency?: string;
 }) {
-  const { contentName, contentId, contentType, value } = params;
+  const { contentName, contentId, contentType, value, currency } = params;
+  const currencyCode = currency ?? "MAD";
   try {
     if (typeof window === "undefined") return;
     if (typeof window.fbq === "function") {
@@ -143,7 +145,7 @@ export function trackViewContent(params: {
       if (contentType) fbParams.content_type = contentType;
       if (typeof value === "number") {
         fbParams.value = value;
-        fbParams.currency = "MAD";
+        fbParams.currency = currencyCode;
       }
       window.fbq("track", "ViewContent", fbParams);
     }
@@ -154,7 +156,7 @@ export function trackViewContent(params: {
         isProduct ? "view_item" : "view_item_list",
         isProduct
           ? {
-              currency: "MAD",
+              currency: currencyCode,
               value,
               items: [
                 { item_id: contentId, item_name: contentName, price: value },
@@ -170,16 +172,19 @@ export function trackViewContent(params: {
 
 /**
  * Meta `InitiateCheckout` + GA4 `begin_checkout` when a visitor commits to a
- * billing plan. `contentId` is the plan key (`monthly`/`term`), `value` the
- * plan's price in MAD, `numItems` the live sessions it covers.
+ * billing option. `contentId` is the plan key (e.g. `one-monthly`,
+ * `two-term`), `value` the plan's price in the locale's currency (USD for
+ * en/fr, MAD for ar), `numItems` the live sessions it covers.
  */
 export function trackInitiateCheckout(params: {
   contentName: string;
   contentId: string;
   value: number;
   numItems: number;
+  currency?: string;
 }) {
-  const { contentName, contentId, value, numItems } = params;
+  const { contentName, contentId, value, numItems, currency } = params;
+  const currencyCode = currency ?? "MAD";
   try {
     if (typeof window === "undefined") return;
     if (typeof window.fbq === "function") {
@@ -189,12 +194,12 @@ export function trackInitiateCheckout(params: {
         content_name: contentName,
         num_items: numItems,
         value,
-        currency: "MAD",
+        currency: currencyCode,
       });
     }
     if (typeof window.gtag === "function") {
       window.gtag("event", "begin_checkout", {
-        currency: "MAD",
+        currency: currencyCode,
         value,
         num_items: numItems,
         items: [

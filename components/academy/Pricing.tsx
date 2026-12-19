@@ -1,101 +1,71 @@
 "use client";
 
 import { Check } from "lucide-react";
-import WhatsAppIcon from "@/components/WhatsAppIcon";
-import WhatsAppCta from "@/components/analytics/WhatsAppCta";
 import { useLang } from "@/lib/LanguageContext";
-import { academyPlanWhatsAppUrl } from "@/lib/academy";
 import { trackInitiateCheckout } from "@/lib/analytics";
 import {
+  CADENCES,
+  currencyFor,
   fill,
   formatPrice,
   formatSessionLength,
-  PER_SESSION_MONTHLY,
-  PER_SESSION_TERM,
-  PRICING,
-  TERM_LIST_COST,
-  TERM_SAVING,
-  TERM_SESSIONS,
-  type PricingPlan,
+  INTENSITIES,
+  perSessionPrice,
+  planKey,
+  planPrice,
+  sessionsPerMonth,
+  termListCost,
+  termMonthlyEquivalent,
+  termSaving,
+  termSessions,
+  type Cadence,
+  type Intensity,
 } from "@/lib/pricing";
+import { useAcademyEnroll } from "@/components/academy/AcademyEnrollContext";
 
 /**
- * Optional `courseName` scopes every CTA and every WhatsApp message to the course
- * being viewed. On the academy index it is omitted, so the CTAs fall back to a
- * general academy enquiry.
+ * Optional `courseName` scopes analytics to the course being viewed. Pricing is
+ * identical for every course; on the academy index it is omitted.
  */
-export default function Pricing({
-  courseName,
-  leadCapture = false,
-}: {
-  courseName?: string;
-  leadCapture?: boolean;
-}) {
+export default function Pricing({ courseName }: { courseName?: string }) {
   const { t, lang } = useLang();
   const { pricing } = t.academy;
+  const { select } = useAcademyEnroll();
 
   const length = formatSessionLength(lang);
-  const saving = formatPrice(TERM_SAVING, lang);
-  const termTotal = formatPrice(PRICING.term, lang);
-  const monthlyTotal = formatPrice(PRICING.monthly, lang);
+  const maxSaving = formatPrice(termSaving(lang, "two"), lang);
+
+  const intensityMeta: Record<
+    Intensity,
+    { label: string; note: string; featured: boolean }
+  > = {
+    one: {
+      label: pricing.intensityOne,
+      note: pricing.intensityOneNote,
+      featured: false,
+    },
+    two: {
+      label: pricing.intensityTwo,
+      note: pricing.intensityTwoNote,
+      featured: true,
+    },
+  };
 
   /**
-   * Reports plan intent to the Meta pixel and GA4. Fires on both CTA variants:
-   * the WhatsApp hand-off and the in-page scroll to the lead form, since both
-   * are the visitor committing to a billing cadence.
+   * Reports plan intent to the Meta pixel and GA4. Fires when the visitor picks
+   * an intensity + cadence, since that is the commitment to a specific plan.
    */
-  function trackCheckout(plan: PricingPlan) {
-    const isTerm = plan === "term";
+  function trackCheckout(intensity: Intensity, cadence: Cadence) {
+    const sessions =
+      cadence === "term" ? termSessions(intensity) : sessionsPerMonth(intensity);
     trackInitiateCheckout({
       contentName: courseName ?? "Medinova Academy",
-      contentId: plan,
-      value: isTerm ? PRICING.term : PRICING.monthly,
-      numItems: isTerm ? TERM_SESSIONS : PRICING.sessionsPerMonth,
+      contentId: planKey(intensity, cadence),
+      value: planPrice(lang, intensity, cadence),
+      numItems: sessions,
+      currency: currencyFor(lang),
     });
   }
-
-  const plans: {
-    key: PricingPlan;
-    label: string;
-    total: string;
-    suffix: string;
-    sessions: string;
-    perSessionPrice: string;
-    cta: string;
-    featured: boolean;
-    badges: string[];
-  }[] = [
-    {
-      key: "monthly",
-      label: pricing.monthlyLabel,
-      total: monthlyTotal,
-      suffix: pricing.perMonth,
-      sessions: fill(pricing.monthlySessions, {
-        count: PRICING.sessionsPerMonth,
-        length,
-      }),
-      perSessionPrice: formatPrice(PER_SESSION_MONTHLY, lang),
-      cta: pricing.ctaMonthly,
-      featured: false,
-      // Nothing to advertise: the saving only applies to the term plan, and a
-      // "Save 100 MAD" badge here would contradict the monthly price shown.
-      badges: [],
-    },
-    {
-      key: "term",
-      label: pricing.termLabel,
-      total: termTotal,
-      suffix: pricing.termTotal,
-      sessions: fill(pricing.termSessions, {
-        count: TERM_SESSIONS,
-        length,
-      }),
-      perSessionPrice: formatPrice(PER_SESSION_TERM, lang),
-      cta: pricing.ctaTerm,
-      featured: true,
-      badges: [pricing.featured, fill(pricing.saveBadge, { saving })],
-    },
-  ];
 
   return (
     <section
@@ -113,116 +83,148 @@ export default function Pricing({
             {fill(pricing.title, { length })}
           </h2>
           <p className="text-sm sm:text-base text-ink-subtle max-w-2xl mx-auto mt-4 leading-relaxed">
-            {fill(pricing.subtitle, {
-              saving,
-              list: formatPrice(TERM_LIST_COST, lang),
-            })}
+            {fill(pricing.subtitle, { saving: maxSaving })}
           </p>
           <p className="mt-5 mx-auto max-w-3xl rounded-xl border border-primary/20 bg-primary-soft px-5 py-4 text-sm leading-relaxed text-ink-muted">
-            {pricing.academicYearNote}
+            {pricing.billingNote}
           </p>
         </div>
 
         <div className="grid sm:grid-cols-2 gap-6 lg:gap-8 items-stretch">
-          {plans.map((plan) => (
-            <article
-              key={plan.key}
-              className={`rounded-xl border border-hairline border-t-[3px] bg-surface-1 shadow-[0_12px_32px_rgba(20,21,26,0.06)] ${
-                plan.featured ? "border-t-accent" : "border-t-primary"
-              }`}
-            >
-              <div
-                className="h-full flex flex-col rounded-b-xl p-6 sm:p-8"
+          {INTENSITIES.map((intensity) => {
+            const meta = intensityMeta[intensity];
+            return (
+              <article
+                key={intensity}
+                className={`rounded-xl border border-hairline border-t-[3px] bg-surface-1 shadow-[0_12px_32px_rgba(20,21,26,0.06)] ${
+                  meta.featured ? "border-t-accent" : "border-t-primary"
+                }`}
               >
-                <div className="mb-5 flex flex-wrap items-start justify-between gap-2">
-                  <h3 className="font-display text-xl font-semibold text-ink tracking-tight">
-                    {plan.label}
-                  </h3>
-                  {plan.badges.map((badge, i) => (
-                    <span
-                      key={badge}
-                      className={`shrink-0 rounded-full px-3 py-1 text-[10px] font-bold tracking-wide uppercase ${
-                        plan.featured
-                          ? "bg-accent-soft text-accent-ink border border-accent/40"
-                          : i === 0
-                          ? "bg-primary text-white"
-                          : "bg-success/10 text-success border border-success/25"
-                      }`}
-                    >
-                      {badge}
-                    </span>
-                  ))}
-                </div>
+                <div className="h-full flex flex-col rounded-b-xl p-6 sm:p-8">
+                  <div className="mb-2 flex flex-wrap items-start justify-between gap-2">
+                    <h3 className="font-display text-xl font-semibold text-ink tracking-tight">
+                      {meta.label}
+                    </h3>
+                    {meta.featured && (
+                      <span className="shrink-0 rounded-full px-3 py-1 text-[10px] font-bold tracking-wide uppercase bg-accent-soft text-accent-ink border border-accent/40">
+                        {pricing.featured}
+                      </span>
+                    )}
+                  </div>
+                  <p className="mb-5 text-sm text-ink-subtle leading-relaxed">
+                    {meta.note}
+                  </p>
 
-                <div className="mb-5">
-                  <span className="flex items-baseline gap-2">
-                    <span className="font-display text-4xl sm:text-5xl font-bold text-primary tracking-tight">
-                      {plan.total}
-                    </span>
-                    <span className="text-sm text-ink-subtle">
-                      {plan.suffix}
-                    </span>
-                  </span>
-                  {plan.featured && (
-                    <p className="mt-2 text-xs text-ink-tertiary line-through">
-                      {formatPrice(TERM_LIST_COST, lang)}
-                    </p>
-                  )}
-                </div>
-
-                <dl className="mb-6 space-y-3 rounded-xl border border-hairline bg-canvas/40 p-4">
-                  <div className="flex items-baseline justify-between gap-3">
-                    <dt className="text-xs font-medium uppercase tracking-wide text-ink-subtle">
+                  <div className="mb-5 flex items-center justify-between gap-3 rounded-lg border border-hairline bg-canvas/40 px-4 py-3">
+                    <span className="text-xs font-medium uppercase tracking-wide text-ink-subtle">
                       {pricing.sessionLengthLabel}
-                    </dt>
-                    <dd className="text-sm font-semibold text-ink">
+                    </span>
+                    <span className="text-sm font-semibold text-ink">
                       {length}
-                    </dd>
+                    </span>
                   </div>
-                  <div className="h-px bg-hairline" />
-                  <div className="flex items-baseline justify-between gap-3">
-                    <dt className="text-xs font-medium uppercase tracking-wide text-ink-subtle">
-                      {pricing.frequencyLabel}
-                    </dt>
-                    <dd className="text-sm font-semibold text-ink">
-                      {plan.sessions}
-                    </dd>
-                  </div>
-                  <div className="h-px bg-hairline" />
-                  <div className="flex items-baseline justify-between gap-3">
-                    <dt className="text-xs font-medium uppercase tracking-wide text-ink-subtle">
-                      {pricing.perSessionLabel}
-                    </dt>
-                    <dd className="text-sm font-semibold text-ink">
-                      {plan.perSessionPrice}
-                    </dd>
-                  </div>
-                </dl>
 
-                {leadCapture ? (
-                  <a
-                    href="#cta"
-                    onClick={() => trackCheckout(plan.key)}
-                    className="mt-auto inline-flex min-h-11 w-full items-center justify-center rounded-md bg-primary px-6 py-3 text-sm font-semibold text-white shadow-[0_4px_14px_rgba(36,85,230,0.28)] transition-colors hover:bg-primary-hover"
-                  >
-                    {plan.featured
-                      ? pricing.ctaTermLead
-                      : pricing.ctaMonthlyLead}
-                  </a>
-                ) : (
-                  <WhatsAppCta
-                    href={academyPlanWhatsAppUrl(lang, plan.key, courseName)}
-                    source={`pricing-${plan.key}${courseName ? `-${courseName}` : ""}`}
-                    onClick={() => trackCheckout(plan.key)}
-                    className="mt-auto inline-flex w-full items-center justify-center gap-2 rounded-md bg-whatsapp px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-black/15 transition-all hover:bg-whatsapp-hover active:scale-[0.98]"
-                  >
-                    <WhatsAppIcon className="w-5 h-5" />
-                    {plan.cta}
-                  </WhatsAppCta>
-                )}
-              </div>
-            </article>
-          ))}
+                  <div className="flex flex-1 flex-col gap-4">
+                    {CADENCES.map((cadence) => {
+                      const isTerm = cadence === "term";
+                      const total = formatPrice(
+                        planPrice(lang, intensity, cadence),
+                        lang
+                      );
+                      const saving = formatPrice(
+                        termSaving(lang, intensity),
+                        lang
+                      );
+                      const sessions = fill(
+                        isTerm ? pricing.sessionsTerm : pricing.sessionsPerMonth,
+                        {
+                          count: isTerm
+                            ? termSessions(intensity)
+                            : sessionsPerMonth(intensity),
+                          length,
+                        }
+                      );
+                      const perSession = formatPrice(
+                        perSessionPrice(lang, intensity, cadence),
+                        lang
+                      );
+
+                      return (
+                        <div
+                          key={cadence}
+                          className={`flex flex-1 flex-col rounded-xl border p-4 sm:p-5 ${
+                            isTerm
+                              ? "border-primary/30 bg-primary-soft/60"
+                              : "border-hairline bg-canvas/40"
+                          }`}
+                        >
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <span className="text-xs font-semibold uppercase tracking-wide text-ink-subtle">
+                              {isTerm ? pricing.termLabel : pricing.monthlyLabel}
+                            </span>
+                            {isTerm && (
+                              <span className="rounded-full bg-success/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-success border border-success/25">
+                                {fill(pricing.saveBadge, { saving })}
+                              </span>
+                            )}
+                          </div>
+
+                          <div className="mt-3">
+                            <span className="flex items-baseline gap-1.5">
+                              <span className="font-display text-3xl sm:text-4xl font-bold text-primary tracking-tight">
+                                {total}
+                              </span>
+                              <span className="text-sm text-ink-subtle">
+                                {isTerm ? pricing.termTotal : pricing.perMonth}
+                              </span>
+                            </span>
+                            {isTerm && (
+                              <p className="mt-1.5 text-xs text-ink-subtle">
+                                {fill(pricing.monthlyEquivalent, {
+                                  price: formatPrice(
+                                    termMonthlyEquivalent(lang, intensity),
+                                    lang
+                                  ),
+                                })}{" "}
+                                <span className="text-ink-tertiary line-through">
+                                  {formatPrice(termListCost(lang, intensity), lang)}
+                                </span>
+                              </p>
+                            )}
+                          </div>
+
+                          <p className="mt-3 text-sm font-medium text-ink-muted">
+                            {sessions}
+                          </p>
+                          <p className="mt-1 text-xs text-ink-subtle">
+                            {pricing.perSessionLabel}:{" "}
+                            <span className="font-semibold text-ink">
+                              {perSession}
+                            </span>
+                          </p>
+
+                          <a
+                            href="#cta"
+                            onClick={() => {
+                              select(intensity, cadence);
+                              trackCheckout(intensity, cadence);
+                            }}
+                            className={`mt-4 inline-flex min-h-11 w-full items-center justify-center rounded-md px-5 py-3 text-sm font-semibold transition-colors ${
+                              meta.featured
+                                ? "bg-primary text-white shadow-[0_4px_14px_rgba(36,85,230,0.28)] hover:bg-primary-hover"
+                                : "bg-surface-1 border border-hairline-strong text-ink hover:bg-surface-2"
+                            }`}
+                          >
+                            {isTerm ? pricing.ctaTerm : pricing.ctaMonthly}
+                          </a>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              </article>
+            );
+          })}
         </div>
 
         <div className="mt-10 rounded-2xl border border-hairline bg-surface-1 p-6 sm:p-8">
@@ -241,7 +243,7 @@ export default function Pricing({
             ))}
           </ul>
           <p className="mt-6 border-t border-hairline pt-5 text-sm text-ink-subtle">
-            {pricing.trialNote}
+            {pricing.contactNote}
           </p>
         </div>
       </div>

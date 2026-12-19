@@ -42,7 +42,7 @@ export default async function AgencyPage({
       <FAQ />
       <CTABanner />
       <ContactSection />
-      <JsonLd data={serviceSchema()} />
+      <JsonLd data={serviceSchema(l)} />
       <JsonLd data={faqSchema(translations[l].agency.faq.items)} />
       <JsonLd
         data={breadcrumbSchema([

@@ -3,7 +3,12 @@
 import { useEffect, useState } from "react";
 import { trackEvent } from "@/lib/analytics";
 import { useLang } from "@/lib/LanguageContext";
-import { fill, formatPrice, formatSessionLength, PRICING } from "@/lib/pricing";
+import {
+  fill,
+  formatPrice,
+  formatSessionLength,
+  planPrice,
+} from "@/lib/pricing";
 
 /** Past the hero, the pricing pitch is on screen and the bar earns its space. */
 const SCROLL_THRESHOLD = 600;
@@ -46,7 +51,7 @@ export default function StickyCta() {
       <div className="mx-auto flex max-w-5xl flex-col gap-2 px-5 py-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:px-6">
         <p className="text-xs leading-snug text-ink-muted sm:text-sm">
           {fill(pricing.stickyNote, {
-            price: formatPrice(PRICING.monthly, lang),
+            price: formatPrice(planPrice(lang, "one", "monthly"), lang),
             length: formatSessionLength(lang),
           })}
         </p>
